@@ -1,0 +1,22 @@
+{
+  "total_pairs": 86.0,
+  "matched": 76.0,
+  "review": 1.0,
+  "unmatched": 9.0,
+  "auto_match_rate": 0.8837,
+  "acceptance_rate": 0.9884,
+  "Auto-match rate": 0.8941,
+  "Precision": 0.9737,
+  "Recall": 0.8605,
+  "False Positive Rate": 0.0263,
+  "Latency_500rows": 2.3,
+  "Recall@3": 0.8941,
+  "Candidate Diversity": 3.0,
+  "Acceptance Rate": 0.9,
+  "Explanation Consistency": 1.0,
+  "QA Answer Accuracy": 0.0,
+  "Throughput": 217.39,
+  "Automation Health Score": 0.8959,
+  "Gold_added_count": 0.0,
+  "Gold_updated_count": 5.0
+}

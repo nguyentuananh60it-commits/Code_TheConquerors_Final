@@ -1,0 +1,1396 @@
+[
+  {
+    "bank_ref": "EURTXN-08H",
+    "gl_doc": "RCPTFX-H10",
+    "status": "MATCH",
+    "confidence": "cao",
+    "review_level": "thông thường",
+    "analysis": {
+      "reason": "Giao dịch này liên quan đến việc chuyển đổi tiền tệ từ EUR sang VND thông qua PayPal, với tỷ giá chính xác và khớp thời gian.",
+      "factors": "Tỷ giá và thời gian khớp đều tốt. Tuy nhiên, cần kiểm tra chứng từ để đảm bảo tính chính xác của số tiền và mô tả.",
+      "suggestion": "Kiểm tra lại các thông tin chi tiết về giao dịch, đặc biệt là số tiền và mô tả, để đảm bảo không có sai sót."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 10000.0,
+      "amount_diff_pct": 0.18484288354898337
+    }
+  },
+  {
+    "bank_ref": "EURTXN-10J",
+    "gl_doc": "RCPTFX-H12",
+    "status": "MATCH",
+    "confidence": "cao",
+    "review_level": "thông thường",
+    "analysis": {
+      "reason": "Giao dịch này là điều chỉnh về tiền tệ từ EUR sang VND cho đơn hàng Apple Store đã được hoàn trả. Số tiền và mô tả khớp hoàn toàn, chỉ có sự lệch ngày nhẹ do quy đổi tỷ giá.",
+      "factors": "Sự lệch ngày nhỏ nhưng vẫn nằm trong ngưỡng chấp nhận được; tỷ giá quy đổi chính xác theo tỷ giá 27050.0.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ, giao dịch đã khớp đúng theo mô tả và tỷ giá quy đổi."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 12500.0,
+      "amount_diff_pct": 0.18484288354898337
+    }
+  },
+  {
+    "bank_ref": "EURTXN-18R",
+    "gl_doc": "RCPTFX-H21",
+    "status": "MATCH",
+    "confidence": "cao",
+    "review_level": "thông thường",
+    "analysis": {
+      "reason": "Giao dịch này là điều chỉnh về tỷ giá EUR -> VND, số tiền và mô tả khớp hoàn toàn.",
+      "factors": "Số tiền: 5,410,000 VND, mô tả trùng khớp 'EUR refund', lệch ngày 1 ngày.",
+      "suggestion": "Không có yếu tố cần cải thiện."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 15000.0,
+      "amount_diff_pct": 0.27726432532347506
+    }
+  },
+  {
+    "bank_ref": "EURTXN-25Y",
+    "gl_doc": "RCPTFX-H29",
+    "status": "UNMATCHED",
+    "confidence": "thấp",
+    "review_level": "chi tiết",
+    "analysis": {
+      "reason": "Giao dịch này là một khoản điều chỉnh EUR refund với mô tả trùng khớp và số tiền tương ứng đúng. Tuy nhiên, có sự lệch ngày nhẹ do giao dịch ngân hàng không thể hoàn toàn chính xác trong thực tế.",
+      "factors": "Sự lệch ngày nhẹ do quy trình xử lý giao dịch ngân hàng và việc chuyển đổi tỷ giá giữa các hệ thống.",
+      "suggestion": "Kiểm tra lại chứng từ để đảm bảo tính chính xác của số tiền và ngày giao dịch. Nếu cần, có thể yêu cầu thêm thông tin từ bên đối tác."
+    },
+    "metrics": {
+      "match_score": 0.9339,
+      "amount_diff": 34105000.0,
+      "amount_diff_pct": 9.2877275636225
+    }
+  },
+  {
+    "bank_ref": "EURTXN-38LL",
+    "gl_doc": "RCPTFX-H43",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, nhưng có sự chênh lệch tỷ giá nhỏ",
+      "factors": "Số tiền khớp 100%, mô tả trùng khớp 'tuition fee', nhưng tỷ giá quy đổi khác nhau do sự thay đổi tỷ giá thực tế.",
+      "suggestion": "Kiểm tra lại chứng từ để đảm bảo tỷ giá quy đổi chính xác. Nếu cần, có thể yêu cầu đối tác cung cấp thông tin về tỷ giá cụ thể hơn."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 1000.0,
+      "amount_diff_pct": 0.0005217055598161509
+    }
+  },
+  {
+    "bank_ref": "EURTXN-43QQ",
+    "gl_doc": "RCPTFX-H49",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch học phí giữa Tuition QQ với Nguyễn Văn A đã được khớp chính xác về số tiền và mô tả. Tuy có sự chênh lệch tỷ giá nhẹ, nhưng vẫn nằm trong ngưỡng chấp nhận được.",
+      "factors": "Số tiền khớp 100%, mô tả trùng khớp 'eur tuition qq', lệch tỷ giá nhẹ (0.37%).",
+      "suggestion": "Không cần kiểm tra chứng từ vì chênh lệch tỷ giá nhỏ và giao dịch đã được khớp chính xác về số tiền và mô tả."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 139000.0,
+      "amount_diff_pct": 0.0782829562798137
+    }
+  },
+  {
+    "bank_ref": "EURTXN-45SS",
+    "gl_doc": "RCPTFX-H52",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Điểm khớp thấp do chênh lệch tỷ giá nhỏ nhưng vẫn trong ngưỡng chấp nhận được",
+      "factors": "Chênh lệch tỷ giá 0.37%, điểm khớp 0.99, số tiền khớp hoàn toàn (100%)",
+      "suggestion": "Kiểm tra lại chứng từ giao dịch để đảm bảo chính xác tỷ giá và số tiền"
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 35500.0,
+      "amount_diff_pct": 0.010034924363524322
+    }
+  },
+  {
+    "bank_ref": "EURTXN-50XX",
+    "gl_doc": "RCPTFX-H57",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Điểm khớp thấp do chênh lệch tỷ giá nhỏ",
+      "factors": "Chênh lệch tỷ giá là 0.55%, tuy nhiên đây là mức chấp nhận được cho giao dịch ngoại tệ trong một số trường hợp.",
+      "suggestion": "Kiểm tra lại chứng từ để đảm bảo tỷ giá quy đổi chính xác và không có sự thay đổi bất ngờ."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "EURTXN-53AA1",
+    "gl_doc": "RCPTFX-H61",
+    "status": "UNMATCHED",
+    "confidence": "thấp",
+    "review_level": "chi tiết",
+    "analysis": {
+      "reason": "Giao dịch này là điều chỉnh về tiền tệ từ EUR sang VND cho giao dịch trước đó. Tỷ giá quy đổi có sự chênh lệch nhỏ, nhưng điểm khớp vẫn cao.",
+      "factors": "Tỷ giá quy đổi nhẹ nhàng và điểm khớp cao (0.96).",
+      "suggestion": "Kiểm tra lại tỷ giá quy đổi để đảm bảo rằng nó không vượt quá ngưỡng chấp nhận."
+    },
+    "metrics": {
+      "match_score": 0.9635,
+      "amount_diff": 34360000.0,
+      "amount_diff_pct": 9.322769698285219
+    }
+  },
+  {
+    "bank_ref": "EURTXN-56DD1",
+    "gl_doc": "RCPTFX-H65",
+    "status": "REVIEW",
+    "confidence": "trung bình",
+    "review_level": "kỹ lưỡng",
+    "analysis": {
+      "reason": "Chênh lệch tỷ giá nhẹ nhưng vẫn trong ngưỡng chấp nhận được và điểm khớp cao.",
+      "factors": "Chênh lệch tỷ giá: 3.82%, điểm khớp: 96.2%",
+      "suggestion": "Kiểm tra lại chứng từ để đảm bảo tỷ giá quy đổi chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 7345000.0,
+      "amount_diff_pct": 3.824883352774538
+    }
+  },
+  {
+    "bank_ref": "EURTXN-60HH1",
+    "gl_doc": "RCPTFX-H69",
+    "status": "UNMATCHED",
+    "confidence": "thấp",
+    "review_level": "chi tiết",
+    "analysis": {
+      "reason": "Điểm khớp thấp và có chênh lệch tỷ giá",
+      "factors": "Chênh lệch số tiền lớn (5.64%) và chênh lệch tỷ giá nhẹ nhưng vẫn vượt ngưỡng chấp nhận được (0.3%).",
+      "suggestion": "Kiểm tra lại các chứng từ liên quan để xác minh thông tin giao dịch, đặc biệt là tỷ giá quy đổi."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 20030000.0,
+      "amount_diff_pct": 5.641180902222817
+    }
+  },
+  {
+    "bank_ref": "EURTXN-64LL1",
+    "gl_doc": "RCPTFX-H76",
+    "status": "MATCH",
+    "confidence": "cao",
+    "review_level": "thông thường",
+    "analysis": {
+      "reason": "Chênh lệch tỷ giá nhỏ và điểm khớp cao",
+      "factors": "Số tiền khớp hoàn toàn (99.6%), chênh lệch tỷ giá nhẹ (0.74%)",
+      "suggestion": "Không cần kiểm tra chứng từ, nhưng nên theo dõi tỷ giá trong tương lai để đảm bảo tính chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 650000.0,
+      "amount_diff_pct": 0.364727997082176
+    }
+  },
+  {
+    "bank_ref": "EURTXN-85A",
+    "gl_doc": "RCPTFX-H86",
+    "status": "REVIEW",
+    "confidence": "trung bình",
+    "review_level": "kỹ lưỡng",
+    "analysis": {
+      "reason": "Chênh lệch tỷ giá nhỏ nhưng vẫn nằm trong ngưỡng chấp nhận được, nên giao dịch có thể được coi là chính xác.",
+      "factors": "Tỷ giá quy đổi nhẹ nhàng (0.92%) và số tiền khớp 100%.",
+      "suggestion": "Không cần kiểm tra chứng từ, nhưng vẫn cần theo dõi tỷ giá trong tương lai để đảm bảo không có sự thay đổi đáng kể."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 75000.0,
+      "amount_diff_pct": 1.098901098901099
+    }
+  },
+  {
+    "bank_ref": "FE-02",
+    "gl_doc": "ADJ-H18",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, nhưng không có thông tin về điểm khớp cụ thể.",
+      "factors": "Số tiền khớp 100%, mô tả trùng khớp 'bank fee maintenance'. Không có chênh lệch ngày hoặc tỷ giá.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ vì giao dịch đã khớp hoàn toàn."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "FE-03",
+    "gl_doc": "ADJ-H26",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này là một điều chỉnh trong bút toán GL với mô tả trùng khớp với giao dịch ngân hàng, nhưng số tiền là âm.",
+      "factors": "Mô tả trùng khớp 'bank sms fee apr', số tiền khớp âm tương ứng với giao dịch ngân hàng.",
+      "suggestion": "Không có yêu cầu bổ sung. Giao dịch đã được xác nhận chính xác theo mô tả và số tiền."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": -0.0
+    }
+  },
+  {
+    "bank_ref": "FE-04",
+    "gl_doc": "ADJ-H39",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này là một điều chỉnh ngân hàng liên quan đến học phí của một người dùng tên Nguyễn Văn A. Điểm khớp đạt 1.00, không có chênh lệch số tiền hoặc ngày.",
+      "factors": "Điểm khớp hoàn hảo và giao dịch khớp chính xác theo mô tả.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ vì điểm khớp đã đạt chuẩn."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": -0.0
+    }
+  },
+  {
+    "bank_ref": "FE-05",
+    "gl_doc": "ADJ-H45",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này là điều chỉnh ngân hàng cho phí duy trì lãi suất, và số tiền khớp đúng với mô tả. Tuy nhiên, điểm khớp chỉ đạt 83%, nên cần kiểm tra thêm các chứng từ để đảm bảo chính xác.",
+      "factors": "Số tiền khớp hoàn toàn với mô tả, nhưng điểm khớp thấp do giao dịch là điều chỉnh chứ không phải giao dịch chính thức.",
+      "suggestion": "Kiểm tra lại các thông tin chi tiết về phí duy trì lãi suất và số tiền đã được điều chỉnh. Nếu có bất kỳ chứng từ nào liên quan đến việc này, hãy kiểm tra lại để đảm bảo chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 300000.0,
+      "amount_diff_pct": -200.0
+    }
+  },
+  {
+    "bank_ref": "FE-06",
+    "gl_doc": "ADJ-H50",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền, mô tả và thời gian. Tuy nhiên, điểm khớp chỉ đạt 1.00, cần kiểm tra chứng từ để đảm bảo chính xác.",
+      "factors": "Điểm khớp cao (1.00) nhưng tỷ lệ chênh lệch nhỏ (<0.80).",
+      "suggestion": "Kiểm tra lại thông tin giao dịch và chứng từ liên quan để chắc chắn về tính chính xác của giao dịch."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "FE-07",
+    "gl_doc": "ADJ-H60",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, chỉ lệch ngày 1 ngày. Cần kiểm tra chứng từ để đảm bảo chính xác.",
+      "factors": "Số tiền âm tương ứng với phí ngân hàng, mô tả trùng khớp 'bank charge may', lệch ngày một ngày.",
+      "suggestion": "Kiểm tra lại giao dịch và chứng từ liên quan để đảm bảo chính xác về số tiền và ngày giao dịch."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": -0.0
+    }
+  },
+  {
+    "bank_ref": "FE-08",
+    "gl_doc": "ADJ-H67",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này liên quan đến việc điều chỉnh học phí của một khách hàng cụ thể. Điểm khớp là 1.00, không có chênh lệch nào.",
+      "factors": "Điểm khớp cao do mô tả và số tiền khớp hoàn toàn với giao dịch ban đầu. Ngày giao dịch cũng khớp chính xác.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ vì điểm khớp đã đạt yêu cầu tối thiểu."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": -0.0
+    }
+  },
+  {
+    "bank_ref": "FE-09",
+    "gl_doc": "ADJ-H72",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này là một điều chỉnh ngân hàng với mô tả 'bank sms fee may' và số tiền âm (-150,000 VND). Điểm khớp đạt 1.00, không có chênh lệch về ngày hoặc tỷ giá.",
+      "factors": "Mô tả giao dịch chính xác và trùng khớp với số tiền âm tương ứng. Ngày giao dịch cũng được khớp hoàn toàn.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ vì điểm khớp là 100%."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": -0.0
+    }
+  },
+  {
+    "bank_ref": "FEE-01",
+    "gl_doc": "BANKFEE-H03",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này không khớp hoàn toàn do số tiền là âm và mô tả trùng khớp với giao dịch ngân hàng.",
+      "factors": "Mô tả trùng khớp nhưng số tiền âm phản ánh một khoản phí, điểm khớp thấp do chênh lệch tỷ giá.",
+      "suggestion": "Cần kiểm tra chứng từ để xác minh thông tin chi tiết về giao dịch ngân hàng và số tiền."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 300000.0,
+      "amount_diff_pct": -200.0
+    }
+  },
+  {
+    "bank_ref": "SRV-01A",
+    "gl_doc": "RCPT-H74",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền, ngày và mô tả, chỉ khác nhau về tỷ giá nhỏ do quy đổi từ VND sang USD. Tuy nhiên, điểm khớp thấp hơn mức mong đợi (0.80) nên cần kiểm tra chứng từ.",
+      "factors": "Tỷ giá quy đổi và chênh lệch ngày nhỏ nhưng đủ để ảnh hưởng đến điểm khớp.",
+      "suggestion": "Kiểm tra lại chi tiết giao dịch về tỷ giá quy đổi, đặc biệt là các trường hợp ngoại lệ như này. Nếu có bất kỳ sự không chắc chắn nào, nên yêu cầu thêm thông tin từ bên Zoom."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "SRV-02B",
+    "gl_doc": "RCPT-H75",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Đây là một giao dịch phí ngân hàng cho dịch vụ Canva, số tiền và mô tả khớp hoàn toàn.",
+      "factors": "Mô tả chi tiết 'service payment canva premium' trùng khớp với dịch vụ Canva mà khách hàng đã sử dụng. Số tiền khớp 100%.",
+      "suggestion": "Không có vấn đề cần điều chỉnh."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-01A",
+    "gl_doc": "RCPT-H01",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả. Ngày giao dịch trùng khớp.",
+      "factors": "Số tiền khớp chính xác (8,500,000 VND), mô tả khớp với 'tuition fee', ngày giao dịch trùng khớp.",
+      "suggestion": "Không có vấn đề cần điều chỉnh."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-02B",
+    "gl_doc": "RCPT-H02",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Đây là một giao dịch học phí với mô tả rõ ràng và số tiền khớp hoàn toàn với đối tác Le Thi B.",
+      "factors": "Mô tả chi tiết, điểm khớp hoàn hảo (1.00), không có chênh lệch nào.",
+      "suggestion": "Giao dịch này đã được khớp chính xác, không cần thêm phân tích hoặc kiểm tra bổ sung."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-04D",
+    "gl_doc": "RCPT-H05",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Điểm khớp hoàn hảo giữa giao dịch ngân hàng và bút toán GL",
+      "factors": "Mô tả trùng khớp, số tiền khớp hoàn toàn, không có chênh lệch ngày hoặc tỷ giá.",
+      "suggestion": "Không cần phân tích thêm, giao dịch đã được xác nhận chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-06F",
+    "gl_doc": "RCPT-H07",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn giữa mã giao dịch và bút toán GL, điểm khớp cao và không có chênh lệch nào.",
+      "factors": "Mã giao dịch và bút toán GL đều xác định rõ ràng là học phí từ Trường My F. Tỷ giá và ngày giao dịch cũng được xác định chính xác.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ, giao dịch đã khớp hoàn hảo."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-06F-R",
+    "gl_doc": "ADJ-H08",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này là một trường hợp điều chỉnh trong bút toán GL. Số tiền và mô tả khớp hoàn toàn với giao dịch gốc.",
+      "factors": "Mô tả giao dịch khớp chính xác giữa refund reversal và tuition fee, đồng thời số tiền cũng khớp hoàn toàn.",
+      "suggestion": "Không có yêu cầu cải tiến hoặc kiểm tra thêm vì điểm khớp là 1.00."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": -0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-07G",
+    "gl_doc": "RCPT-H09",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, không có chênh lệch.",
+      "factors": "Mô tả giao dịch chính xác, số tiền khớp 100%. Không có sự khác biệt trong ngày hoặc tỷ giá.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ. Giao dịch đã được khớp chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-09I",
+    "gl_doc": "RCPT-H11",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, nhưng điểm khớp chỉ đạt 1.00",
+      "factors": "Mô tả trùng khớp 'tuition fee', số tiền khớp 100% nhưng điểm khớp thấp do không có chênh lệch ngày hoặc tỷ giá.",
+      "suggestion": "Kiểm tra lại mô tả chi tiết để đảm bảo độ chính xác, đặc biệt là đối với các giao dịch học phí. Cần lưu ý rằng dù mô tả trùng khớp, vẫn cần kiểm tra chứng từ nếu điểm khớp thấp hơn 0.80."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-11K",
+    "gl_doc": "RCPT-H13",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, điểm khớp đạt 1.00",
+      "factors": "Số tiền khớp chính xác (4,800,000 VND), mô tả trùng khớp 'tuition fee', không có chênh lệch ngày hoặc tỷ giá.",
+      "suggestion": "Không cần phân tích thêm, giao dịch đã được khớp hoàn hảo."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-13M",
+    "gl_doc": "RCPT-H15",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, không có chênh lệch nào.",
+      "factors": "Mô tả giao dịch rõ ràng và chính xác, tỷ giá là 1.0 nên không cần phân tích thêm.",
+      "suggestion": "Không có yêu cầu cải tiến hoặc kiểm tra bổ sung."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-14N",
+    "gl_doc": "RCPT-H16",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn giữa mã giao dịch ngân hàng và bút toán GL, với mô tả trùng khớp 'tuition fee' và số tiền khớp 100%. Điểm khớp cao là do mô tả và đối tác đều chính xác.",
+      "factors": "Mô tả trùng khớp và số tiền khớp 100% giữa hai giao dịch. Đối tác được chuẩn hóa thành một tên ngắn gọn, rõ ràng.",
+      "suggestion": "Không có yêu cầu bổ sung vì giao dịch đã khớp hoàn toàn."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-16P",
+    "gl_doc": "RCPT-H19",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả. Điểm khớp là 1.00, chênh lệch số tiền và ngày đều là 0 VND.",
+      "factors": "Mô tả chi tiết giao dịch rõ ràng, bao gồm tên người nộp (Trần Thanh AA2) và loại giao dịch (học phí). Điểm khớp cao do mô tả trùng khớp hoàn toàn.",
+      "suggestion": "Không có yêu cầu cải tiến thêm. Giao dịch đã được phân tích chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-17Q",
+    "gl_doc": "RCPT-H20",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn giữa mã giao dịch và bút toán GL, với mô tả trùng khớp và số tiền chính xác.",
+      "factors": "Mã giao dịch và bút toán GL đều đúng, mô tả trùng khớp 'tuition fee', số tiền khớp 100%. Tỷ giá và ngày không thay đổi.",
+      "suggestion": "Không có vấn đề cần điều chỉnh."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-19S",
+    "gl_doc": "RCPT-H22",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, không có bất kỳ sự lệch lạc nào.",
+      "factors": "Mô tả chi tiết, tỷ giá là 1.0, điểm khớp hoàn hảo.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-20T",
+    "gl_doc": "RCPT-H23",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, đồng thời có điểm khớp cao. Tuy nhiên, cần kiểm tra chứng từ để đảm bảo chính xác hơn.",
+      "factors": "Số tiền khớp hoàn toàn (100%), mô tả trùng khớp 'tuition fee', cộng ngày giao dịch.",
+      "suggestion": "Kiểm tra lại các chứng từ liên quan đến giao dịch học phí này, đặc biệt là giấy tờ liên quan đến việc thu学费费的支付。"
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-22V",
+    "gl_doc": "RCPT-H25",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn giữa mã giao dịch ngân hàng và bút toán GL, với mô tả trùng khớp và số tiền chính xác.",
+      "factors": "Mô tả 'tuition fee' trong cả hai giao dịch, không có chênh lệch ngày hoặc tỷ giá.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ. Giao dịch đã được xác nhận chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-23W",
+    "gl_doc": "RCPT-H27",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, đồng thời có cùng ngày giao dịch. Tuy nhiên, điểm khớp chỉ đạt 1.00 (không có yêu cầu cụ thể về điểm khớp trong yêu cầu đề xuất).",
+      "factors": "Điểm khớp cao do mô tả trùng khớp hoàn toàn giữa giao dịch ngân hàng và bút toán GL.",
+      "suggestion": "Không cần thêm cảnh báo hoặc kiểm tra chứng từ. Điểm khớp 1.00 cho thấy giao dịch đã được xác nhận chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-26Z",
+    "gl_doc": "RCPT-H30",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Đây là một giao dịch học phí, mô tả rõ ràng và số tiền khớp 100%. Không có bất kỳ sự khác biệt nào trong ngày hoặc tỷ giá.",
+      "factors": "Mô tả chi tiết và chính xác, không có sự thay đổi về ngày hoặc tỷ giá.",
+      "suggestion": "Không cần thêm phân tích hoặc kiểm tra chứng từ. Giao dịch này đã khớp hoàn hảo."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-27AA",
+    "gl_doc": "RCPT-H31",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, điểm khớp đạt 1.00",
+      "factors": "Số tiền khớp chính xác, mô tả trùng khớp với 'tuition fee', không có chênh lệch ngày hoặc tỷ giá.",
+      "suggestion": "Không cần phân tích thêm, giao dịch đã được khớp hoàn hảo."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-29CC",
+    "gl_doc": "RCPT-H33",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, không có bất kỳ chênh lệch nào.",
+      "factors": "Mô tả chính xác và điểm khớp cao (1.00).",
+      "suggestion": "Không cần kiểm tra chứng từ hoặc xác minh thêm."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-31EE",
+    "gl_doc": "RCPT-H35",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, không có điểm khớp thấp.",
+      "factors": "Mô tả giao dịch rõ ràng, số tiền khớp chính xác với tỷ giá hiện tại.",
+      "suggestion": "Không cần kiểm tra chứng từ hoặc xác minh thêm."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-34HH",
+    "gl_doc": "RCPT-H38",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, không có sự chênh lệch nào.",
+      "factors": "Điểm khớp hoàn hảo (1.00), chênh lệch số tiền là 0 VND (0.00%), chênh lệch ngày và tỷ giá đều là N/A.",
+      "suggestion": "Không có yêu cầu cải tiến hoặc kiểm tra thêm, giao dịch đã được xử lý chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-36JJ",
+    "gl_doc": "RCPT-H41",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn hảo theo cả số tiền và mô tả, không có bất kỳ sự khác biệt nào về ngày hoặc tỷ giá.",
+      "factors": "Số tiền khớp chính xác (9,400,000 VND), mô tả trùng khớp 'tuition fee', không có chênh lệch ngày hoặc tỷ giá.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ. Giao dịch đã được xử lý hoàn hảo."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-39MM",
+    "gl_doc": "RCPT-H44",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả. Tuy nhiên, cần kiểm tra chứng từ để đảm bảo chính xác.",
+      "factors": "Số tiền khớp hoàn toàn và mô tả trùng khớp. Tuy nhiên, có thể có sự khác biệt nhỏ trong ngày giao dịch hoặc tỷ giá.",
+      "suggestion": "Kiểm tra lại thông tin về ngày giao dịch và tỷ giá để đảm bảo khớp chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-42PP",
+    "gl_doc": "RCPT-H48",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, điểm khớp cao",
+      "factors": "Mô tả giao dịch chính xác, số tiền khớp hoàn toàn với mô tả",
+      "suggestion": "Không cần kiểm tra chứng từ vì giao dịch đã khớp hoàn hảo."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-44RR",
+    "gl_doc": "RCPT-H51",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn giữa mã giao dịch và bút toán GL, với mô tả trùng khớp và số tiền chính xác.",
+      "factors": "Mô tả 'tuition fee' rõ ràng trong cả hai giao dịch. Số tiền khớp 100%.",
+      "suggestion": "Không có yêu cầu cải tiến hoặc kiểm tra bổ sung."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-47UU",
+    "gl_doc": "RCPT-H54",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Đánh giá chi tiết giao dịch học phí và bút toán GL",
+      "factors": "Số tiền khớp hoàn toàn, mô tả trùng khớp với 'tuition fee', điểm khớp chính xác là 1.00.",
+      "suggestion": "Không có yếu tố cảnh báo hoặc yêu cầu kiểm tra chứng từ."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-49WW",
+    "gl_doc": "RCPT-H56",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn hảo giữa mô tả và số tiền, không có bất kỳ sự khác biệt nào trong ngày hoặc tỷ giá.",
+      "factors": "Mô tả giao dịch rõ ràng và chính xác, số tiền khớp hoàn toàn với thông tin đã được ghi nhận. Không có dấu hiệu của sự thay đổi về ngày hoặc tỷ giá.",
+      "suggestion": "Không cần phân tích thêm, giao dịch này đã được khớp hoàn hảo."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-54BB1",
+    "gl_doc": "RCPT-H62",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn giữa mã giao dịch và bút toán GL, với mô tả trùng khớp chính xác.",
+      "factors": "Mô tả giao dịch 'aof tuition fee vo minh bb1' trùng khớp với 'tuition fee'. Số tiền khớp 100%. Không có chênh lệch ngày hoặc tỷ giá.",
+      "suggestion": "Không cần kiểm tra thêm, giao dịch đã được xác nhận chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-58FF1",
+    "gl_doc": "RCPT-H66",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn giữa mã giao dịch ngân hàng và bút toán GL, với mô tả trùng khớp và số tiền chính xác.",
+      "factors": "Mô tả chi tiết trong cả hai giao dịch là 'tuition fee', số tiền khớp 100%, không có chênh lệch về ngày hoặc tỷ giá.",
+      "suggestion": "Không cần phân tích thêm, giao dịch đã được khớp chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-61II1",
+    "gl_doc": "RCPT-H70",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, đồng thời có cùng ngày giao dịch. Tuy nhiên, điểm khớp chỉ đạt 1.00 (hoàn hảo).",
+      "factors": "Mô tả chi tiết rõ ràng và trùng khớp với giao dịch gốc.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ vì giao dịch đã khớp hoàn toàn."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-62JJ1",
+    "gl_doc": "RCPT-H71",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn hảo giữa mô tả, số tiền và đối tác",
+      "factors": "Mô tả trùng khớp 'tuition fee', không có chênh lệch ngày hoặc tỷ giá, điểm khớp đạt 1.00.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-63KK1",
+    "gl_doc": "RCPT-H73",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, không có sự lệch chuẩn nào.",
+      "factors": "Mô tả giao dịch chính xác, số tiền khớp hoàn toàn với thông tin trong mô tả.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ hoặc xác minh, giao dịch đã được phân loại chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-66NN1",
+    "gl_doc": "RCPT-H78",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả",
+      "factors": "Mô tả giao dịch rõ ràng và trùng khớp với thông tin trong dữ liệu bút toán GL. Số tiền khớp chính xác theo tỷ giá quy đổi.",
+      "suggestion": "Không có yêu cầu cải tiến thêm, giao dịch đã được phân loại và khớp hoàn hảo."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 0.0,
+      "amount_diff_pct": 0.0
+    }
+  },
+  {
+    "bank_ref": "TXN-83A",
+    "gl_doc": "RCPT-H83",
+    "status": "UNMATCHED",
+    "confidence": "thấp",
+    "review_level": "chi tiết",
+    "analysis": {
+      "reason": "Giao dịch học phí có điểm khớp cao nhưng chênh lệch số tiền lớn do tỷ giá gần như không thay đổi.",
+      "factors": "Tỷ giá gần như không thay đổi, chênh lệch số tiền lớn do quy đổi từ 10,000,000 VND sang 5,000,000 VND (tỷ giá giả định là 1.0).",
+      "suggestion": "Kiểm tra lại chứng từ để xác minh tỷ giá thực tế và số tiền đã được quy đổi."
+    },
+    "metrics": {
+      "match_score": 0.88,
+      "amount_diff": 5000000.0,
+      "amount_diff_pct": 100.0
+    }
+  },
+  {
+    "bank_ref": "TXN-83B",
+    "gl_doc": "RCPT-H83",
+    "status": "UNMATCHED",
+    "confidence": "thấp",
+    "review_level": "chi tiết",
+    "analysis": {
+      "reason": "Giao dịch học phí có điểm khớp thấp hơn 0.9 nên yêu cầu kiểm tra chứng từ",
+      "factors": "Điểm khớp thấp, lệch ngày nhẹ nhưng vẫn trong ngưỡng chấp nhận, tỷ giá gần đúng",
+      "suggestion": "Kiểm tra lại thông tin giao dịch và chứng từ để đảm bảo chính xác"
+    },
+    "metrics": {
+      "match_score": 0.88,
+      "amount_diff": 5000000.0,
+      "amount_diff_pct": 100.0
+    }
+  },
+  {
+    "bank_ref": "TXN-84A",
+    "gl_doc": "RCPT-H84",
+    "status": "UNMATCHED",
+    "confidence": "thấp",
+    "review_level": "chi tiết",
+    "analysis": {
+      "reason": "Mô tả giao dịch không chính xác về đối tác cụ thể nhưng được giải thích thông qua mô tả 'Group Payment'. Số tiền khớp hoàn toàn với tỷ giá quy đổi là 1.0, không có chênh lệch ngày hay tỷ giá.",
+      "factors": "Mô tả chi tiết không rõ ràng về đối tác cụ thể, chỉ đề cập đến nhóm thanh toán và tỷ giá quy đổi chính xác.",
+      "suggestion": "Kiểm tra lại mô tả giao dịch để đảm bảo sự chính xác về đối tác. Nếu cần, yêu cầu thêm thông tin từ nguồn gốc của giao dịch."
+    },
+    "metrics": {
+      "match_score": 0.82,
+      "amount_diff": 9000000.0,
+      "amount_diff_pct": 50.0
+    }
+  },
+  {
+    "bank_ref": "USDTXN-03C",
+    "gl_doc": "RCPTFX-H04",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn giữa giao dịch ngân hàng và bút toán GL, với mô tả trùng khớp 'tuition fee'.",
+      "factors": "Mô tả trùng khớp, số tiền khớp hoàn toàn, không có chênh lệch ngày hoặc tỷ giá.",
+      "suggestion": "Không cần thêm phân tích hoặc kiểm tra chứng từ. Giao dịch đã được xác nhận chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 500.0,
+      "amount_diff_pct": 0.00023722147233879023
+    }
+  },
+  {
+    "bank_ref": "USDTXN-05E",
+    "gl_doc": "RCPTFX-H06",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này là một phí ngân hàng được Stripe Inc. thu thập từ một giao dịch USD qua Stripe online. Số tiền khớp hoàn toàn với mô tả và tỷ giá quy đổi cũng khớp hoàn toàn.",
+      "factors": "Số tiền khớp 100%, mô tả trùng khớp 'incoming usd payment stripe online', tỷ giá quy đổi chính xác theo tỷ giá 24580.0, lệch ngày 1 ngày → khớp chính xác.",
+      "suggestion": "Không có vấn đề cần kiểm tra thêm."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 4000.0,
+      "amount_diff_pct": 0.013561160835367509
+    }
+  },
+  {
+    "bank_ref": "USDTXN-12L",
+    "gl_doc": "RCPTFX-H14",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này là học phí từ Netflix, với số tiền và mô tả khớp hoàn toàn giữa giao dịch ngân hàng và bút toán GL. Điểm khớp đạt 100%, không có sự lệch chuẩn nào.",
+      "factors": "Số tiền khớp hoàn toàn (120,589,200 VND vs 120,600,000 VND), mô tả khớp hoàn toàn ('incoming usd payment netflix' vs 'điều chỉnh từ Netflix').",
+      "suggestion": "Không có yêu cầu cải tiến hoặc kiểm tra thêm. Giao dịch đã được xác nhận chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 10800.0,
+      "amount_diff_pct": 0.008956025912768307
+    }
+  },
+  {
+    "bank_ref": "USDTXN-15O",
+    "gl_doc": "RCPTFX-H17",
+    "status": "MATCH",
+    "confidence": "cao",
+    "review_level": "thông thường",
+    "analysis": {
+      "reason": "Chênh lệch số tiền và ngày giao dịch",
+      "factors": "Số tiền khớp 100%, tỷ giá quy đổi chính xác theo 24,600. Chênh lệch nhỏ do tỷ giá thay đổi nhẹ.",
+      "suggestion": "Kiểm tra lại tỷ giá hiện tại và so sánh với tỷ giá ban đầu để xác minh sự khác biệt."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 20000.0,
+      "amount_diff_pct": 0.10162601626016261
+    }
+  },
+  {
+    "bank_ref": "USDTXN-21U",
+    "gl_doc": "RCPTFX-H24",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này liên quan đến việc chuyển đổi USD sang VND và được mô tả là một khoản học phí. Số tiền khớp hoàn toàn với mô tả và tỷ giá quy đổi chính xác.",
+      "factors": "Mô tả giao dịch rõ ràng và khớp với 'tuition fee'. Tỷ giá quy đổi cũng khớp 100% với tỷ giá đã cung cấp (24,600 VND).",
+      "suggestion": "Không có yêu cầu cải tiến cho giao dịch này."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 8000.0,
+      "amount_diff_pct": 0.0016578524179777514
+    }
+  },
+  {
+    "bank_ref": "USDTXN-24X",
+    "gl_doc": "RCPTFX-H28",
+    "status": "MATCH",
+    "confidence": "cao",
+    "review_level": "thông thường",
+    "analysis": {
+      "reason": "Giao dịch này là một học phí được điều chỉnh từ giao dịch ban đầu với Airbnb Ireland. Số tiền và mô tả khớp hoàn toàn, chỉ lệch ngày một ngày nhưng vẫn nằm trong ngưỡng chấp nhận được.",
+      "factors": "Số tiền: 180,957,000 VND (được quy đổi thành USD), số tiền và mô tả khớp 100%, lệch ngày 1 ngày.",
+      "suggestion": "Không có yêu cầu cải tiến hoặc điều chỉnh nào cần thực hiện. Giao dịch đã được khớp chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 193000.0,
+      "amount_diff_pct": 0.10665517222323535
+    }
+  },
+  {
+    "bank_ref": "USDTXN-28BB",
+    "gl_doc": "RCPTFX-H32",
+    "status": "MATCH",
+    "confidence": "cao",
+    "review_level": "thông thường",
+    "analysis": {
+      "reason": "Điểm khớp cao và mô tả trùng khớp",
+      "factors": "Mô tả giao dịch trùng khớp với 'tuition fee', số tiền khớp hoàn toàn theo tỷ giá quy đổi chính xác.",
+      "suggestion": "Không cần kiểm tra chứng từ, giao dịch đã được xác nhận chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 852700.0,
+      "amount_diff_pct": 0.428379017215039
+    }
+  },
+  {
+    "bank_ref": "USDTXN-30DD",
+    "gl_doc": "RCPTFX-H34",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Đây là một giao dịch học phí được chuyển từ USD sang VND với tỷ lệ quy đổi chính xác và số tiền khớp hoàn toàn.",
+      "factors": "Tỷ giá quy đổi chính xác theo tỷ giá 24,620.0 và mô tả trùng khớp 'tuition fee'.",
+      "suggestion": "Không có yếu tố cần cải thiện trong giao dịch này."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 8000.0,
+      "amount_diff_pct": 0.004923319301873323
+    }
+  },
+  {
+    "bank_ref": "USDTXN-35II",
+    "gl_doc": "RCPTFX-H40",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Đánh giá giao dịch và phân loại",
+      "factors": "Mô tả giao dịch chính xác, số tiền khớp hoàn toàn, chênh lệch tỷ giá nhỏ.",
+      "suggestion": "Không cần kiểm tra chứng từ hoặc xác minh thêm."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 600.0,
+      "amount_diff_pct": 0.00030118304700864996
+    }
+  },
+  {
+    "bank_ref": "USDTXN-37KK",
+    "gl_doc": "RCPTFX-H42",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này là học phí từ bên Refund KK cho Nguyễn Văn A. Điểm khớp hoàn toàn và chênh lệch tỷ giá nhẹ trong ngưỡng cho phép.",
+      "factors": "Mô tả trùng khớp, số tiền khớp 100%, quy đổi tỷ giá chính xác theo tỷ giá 24,600 VND/USD.",
+      "suggestion": "Không cần kiểm tra thêm chứng từ. Điểm khớp cao và chênh lệch tỷ giá trong ngưỡng cho phép."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 2000.0,
+      "amount_diff_pct": 0.0009465752905986142
+    }
+  },
+  {
+    "bank_ref": "USDTXN-40NN",
+    "gl_doc": "RCPTFX-H46",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này có điểm khớp hoàn hảo (1.00) và chênh lệch số tiền nhỏ (0.02%). Tuy nhiên, tỷ giá quy đổi nhẹ nhàng hơn so với tỷ giá thực tế.",
+      "factors": "Điểm khớp 1.00 cho thấy mô tả trùng khớp hoàn toàn giữa giao dịch ngân hàng và bút toán GL. Tỷ lệ chênh lệch số tiền nhỏ (60,000 VND) nhưng vẫn trong ngưỡng chấp nhận được.",
+      "suggestion": "Dù tỷ giá quy đổi nhẹ nhàng hơn so với tỷ giá thực tế, điểm khớp vẫn đạt 1.00 và chênh lệch số tiền nhỏ, giao dịch này có thể được coi là chính xác. Tuy nhiên, cần kiểm tra lại tỷ giá quy đổi để đảm bảo tính chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 60000.0,
+      "amount_diff_pct": 0.0198780811025709
+    }
+  },
+  {
+    "bank_ref": "USDTXN-41OO",
+    "gl_doc": "RCPTFX-H47",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch khớp hoàn toàn về số tiền và mô tả, chỉ khác nhau một chút về tỷ giá quy đổi.",
+      "factors": "Số tiền giao dịch lớn, tỷ lệ chênh lệch nhỏ (0.16%) không ảnh hưởng đến tổng số tiền cuối cùng.",
+      "suggestion": "Không cần kiểm tra chứng từ vì điểm khớp cao và tỷ lệ chênh lệch nhỏ."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 600.0,
+      "amount_diff_pct": 0.00030118304700864996
+    }
+  },
+  {
+    "bank_ref": "USDTXN-46TT",
+    "gl_doc": "RCPTFX-H53",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Đánh giá giao dịch và phân loại",
+      "factors": "Số tiền khớp hoàn toàn, mô tả trùng khớp với 'tuition fee', chênh lệch tỷ giá nhẹ (0.24%) trong ngưỡng chấp nhận được.",
+      "suggestion": "Giao dịch đã khớp chính xác theo mô tả và số tiền, không cần kiểm tra thêm."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 16680.0,
+      "amount_diff_pct": 0.013798429758547334
+    }
+  },
+  {
+    "bank_ref": "USDTXN-48VV",
+    "gl_doc": "RCPTFX-H55",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch có chênh lệch tỷ giá nhỏ nhưng vẫn trong ngưỡng cho phép, và mô tả trùng khớp hoàn toàn với giao dịch ngân hàng.",
+      "factors": "Chênh lệch tỷ giá nhẹ (23,900 VND / 199,400,000 VND = 0.01%) và điểm khớp cao (1.00%).",
+      "suggestion": "Không cần kiểm tra chứng từ hoặc xác minh thêm vì giao dịch đã có chênh lệch tỷ giá nhỏ nhưng vẫn trong ngưỡng cho phép."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 23900.0,
+      "amount_diff_pct": 0.011987394677697076
+    }
+  },
+  {
+    "bank_ref": "USDTXN-51YY",
+    "gl_doc": "RCPTFX-H58",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Đánh giá giao dịch học phí Tuition YY",
+      "factors": "Số tiền khớp hoàn toàn (100%), mô tả trùng khớp 'usd tuition yy online', tỷ lệ chênh lệch nhẹ (0.24%) và không vượt ngưỡng cho phép.",
+      "suggestion": "Không cần kiểm tra chứng từ, giao dịch đã được xác nhận chính xác theo mô tả."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 15000.0,
+      "amount_diff_pct": 0.004965489845573266
+    }
+  },
+  {
+    "bank_ref": "USDTXN-52ZZ",
+    "gl_doc": "RCPTFX-H59",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch này là phí ngân hàng được trả cho Refund Bank. Số tiền và mô tả khớp hoàn toàn giữa giao dịch ngân hàng và Bút toán GL.",
+      "factors": "Số tiền khớp 100%, lệch ngày nhẹ (1 ngày) nhưng vẫn trong ngưỡng chấp nhận, tỷ giá cũng đã được quy đổi theo tỷ giá 24660.0.",
+      "suggestion": "Không có yêu cầu kiểm tra chứng từ hoặc xác minh thêm do điểm khớp đạt mức cao."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 116680.0,
+      "amount_diff_pct": 0.0965228287906057
+    }
+  },
+  {
+    "bank_ref": "USDTXN-55CC1",
+    "gl_doc": "RCPTFX-H63",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Điểm khớp 1.00, chênh lệch số tiền nhỏ và lệch ngày nhẹ",
+      "factors": "Chênh lệch tỷ giá nhẹ (0.24%) và lệch ngày nhẹ (1 ngày)",
+      "suggestion": "Không có yêu cầu kiểm tra chứng từ hoặc xác minh thêm vì điểm khớp cao và chênh lệch trong ngưỡng chấp nhận."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 6680.0,
+      "amount_diff_pct": 0.0055259898553414975
+    }
+  },
+  {
+    "bank_ref": "USDTXN-57EE1",
+    "gl_doc": "RCPTFX-H37",
+    "status": "UNMATCHED",
+    "confidence": "thấp",
+    "review_level": "chi tiết",
+    "analysis": {
+      "reason": "Điểm khớp thấp do chênh lệch tỷ giá",
+      "factors": "Chênh lệch tỷ giá 0.24%, dù nhỏ nhưng vẫn có thể ảnh hưởng đến số tiền cuối cùng. Cần kiểm tra các chứng từ để xác minh tỷ giá quy đổi.",
+      "suggestion": "Kiểm tra lại tỷ giá quy đổi và liên hệ với bên Phan Bao GG để xác nhận thông tin."
+    },
+    "metrics": {
+      "match_score": 0.999116744685045,
+      "amount_diff": 162676100.0,
+      "amount_diff_pct": 81.5925780472183
+    }
+  },
+  {
+    "bank_ref": "USDTXN-65MM1",
+    "gl_doc": "RCPTFX-H37",
+    "status": "UNMATCHED",
+    "confidence": "thấp",
+    "review_level": "chi tiết",
+    "analysis": {
+      "reason": "Đây là giao dịch chuyển đổi ngoại tệ (FX) giữa USD và VND. Số tiền khớp hoàn toàn với mô tả 'usd refund mm1'. Tỷ giá quy đổi cũng tương đối chính xác, lệch tỷ giá chỉ khoảng 0.33%, trong ngưỡng chấp nhận được.",
+      "factors": "Số tiền khớp 100% và mô tả trùng khớp hoàn toàn. Tỷ giá có sự khác biệt nhỏ nhưng vẫn nằm trong phạm vi chấp nhận được.",
+      "suggestion": "Không cần kiểm tra chứng từ, giao dịch này đã được quy đổi ngoại tệ một cách chính xác."
+    },
+    "metrics": {
+      "match_score": 0.9983070876796276,
+      "amount_diff": 162837800.0,
+      "amount_diff_pct": 81.60749492076188
+    }
+  },
+  {
+    "bank_ref": "USDTXN-67OO1",
+    "gl_doc": "RCPTFX-H79",
+    "status": "MATCH",
+    "confidence": "cao",
+    "review_level": "thông thường",
+    "analysis": {
+      "reason": "Giao dịch này không có chênh lệch đáng kể về tỷ giá và số tiền, chỉ có sự lệch chuẩn bị nhỏ do bút toán GL chưa được cập nhật. Điểm khớp cao cho thấy thông tin chi tiết trùng khớp hoàn toàn.",
+      "factors": "Chênh lệch tỷ giá nhẹ (0.33%) và điểm khớp rất cao (99.8%).",
+      "suggestion": "Không cần xác minh thêm, nhưng nên kiểm tra lại bút toán GL để đảm bảo thông tin giao dịch được cập nhật chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 196360.0,
+      "amount_diff_pct": 0.16230599490698402
+    }
+  },
+  {
+    "bank_ref": "USDTXN-86A",
+    "gl_doc": "RCPTFX-H87",
+    "status": "MATCH",
+    "confidence": "rất cao",
+    "review_level": "nhanh",
+    "analysis": {
+      "reason": "Giao dịch USD tuITION với tỷ lệ chênh lệch nhỏ và khớp chính xác về số tiền và mô tả",
+      "factors": "Tỷ lệ chênh lệch là 0.41%, thấp hơn ngưỡng chấp nhận; điểm khớp là 1.00",
+      "suggestion": "Không cần kiểm tra chứng từ, giao dịch đã được xử lý chính xác."
+    },
+    "metrics": {
+      "match_score": 1.0,
+      "amount_diff": 200.0,
+      "amount_diff_pct": 0.00010016286481819437
+    }
+  },
+  {
+    "bank_ref": "USDTXN-32FF",
+    "gl_doc": "ADJ-H03",
+    "status": "UNMATCHED",
+    "confidence": "thấp",
+    "review_level": "chi tiết",
+    "analysis": {
+      "reason": "Điểm khớp 100% giữa giao dịch ngân hàng và bút toán GL",
+      "factors": "Số tiền khớp hoàn toàn (120,785,280 VND), mô tả trùng khớp 'usd refund fee visa', tỷ giá quy đổi chính xác theo tỷ giá 24,600.0.",
+      "suggestion": "Không có yêu cầu bổ sung, giao dịch đã được khớp chính xác."
+    },
+    "metrics": {
+      "match_score": NaN,
+      "amount_diff": 120585280.0,
+      "amount_diff_pct": 99.83441690908032
+    }
+  }
+]

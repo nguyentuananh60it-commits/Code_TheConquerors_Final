@@ -1,0 +1,40 @@
+=== PIPELINE STARTED ===
+Time: 2025-11-15 20:59:59
+Python: python
+Script: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\run_full_pipeline.py
+Working Dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+=======================
+
+
+================================================================================
+🎯 CHẠY TOÀN BỘ PIPELINE TỪ BƯỚC 1 ĐẾN BƯỚC 12 (AUDIT & MONITORING)
+================================================================================
+📁 Thư mục script: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+📁 Thư mục root: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Thư mục output: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+⏰ Bắt đầu: 2025-11-16 02:59:59
+================================================================================
+
+================================================================================
+🔥 KIỂM TRA MODEL WARMUP SERVICE
+================================================================================
+🔥 Đang khởi động model warmup service (background, keep-alive 20 phút)...
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\run_full_pipeline.py", line 241, in ensure_warmup_service
+    warmup_result = subprocess.run(
+                    ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'subprocess' where it is not associated with a value
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\run_full_pipeline.py", line 412, in <module>
+    main()
+    ~~~~^^
+  File "C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\run_full_pipeline.py", line 303, in main
+    ensure_warmup_service()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\run_full_pipeline.py", line 268, in ensure_warmup_service
+    except subprocess.TimeoutExpired:
+           ^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'subprocess' where it is not associated with a value

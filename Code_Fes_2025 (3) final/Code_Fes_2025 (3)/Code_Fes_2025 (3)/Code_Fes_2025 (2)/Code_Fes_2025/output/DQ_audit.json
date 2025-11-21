@@ -1,0 +1,18 @@
+{
+  "run_id": "2025-11-21_13",
+  "input_hash": "edcadef3",
+  "records_bank": 60,
+  "records_gl": 63,
+  "records_fx": 26,
+  "detected_currencies": [
+    "USD",
+    "VND"
+  ],
+  "kpi": {
+    "data_completeness_pct": 99.34,
+    "currency_consistency_pct": 100.0,
+    "negative_rate_pct": 4.88,
+    "pending_flag_pct": 0.0
+  },
+  "timestamp": "2025-11-21T13:39:09.455644"
+}

@@ -1,0 +1,62 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "model_fallback": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 3,
+  "version": "3.0",
+  "timestamp": "2025-11-16T13:54:06.047934",
+  "queries_processed": 6,
+  "avg_latency_per_query": 0.0127,
+  "recall@3": 0.1667,
+  "recall@3_before": 0.3333,
+  "auto_match_rate_gain": "+-16.7%",
+  "index_size": 10,
+  "adaptive_weight_used": 6,
+  "fallback_used": 4,
+  "rescored_unmatched": 6,
+  "alias_suggestions": [
+    {
+      "text1": "USD REFUND FEE - VISA",
+      "text2": "-",
+      "similarity": 0.914391279220581,
+      "suggestion": "\"USD REFUND FEE - VISA\" ≈ \"-\""
+    },
+    {
+      "text1": "AOF TUITION FEE - Phan Bao GG",
+      "text2": "Visa Refund",
+      "similarity": 0.9155958294868469,
+      "suggestion": "\"AOF TUITION FEE - Phan Bao GG\" ≈ \"Visa Refund\""
+    },
+    {
+      "text1": "AOF TUITION FEE - Phan Bao GG",
+      "text2": "Tuition GG1",
+      "similarity": 0.9527257084846497,
+      "suggestion": "\"AOF TUITION FEE - Phan Bao GG\" ≈ \"Tuition GG1\""
+    },
+    {
+      "text1": "AOF TUITION FEE - Phan Bao GG",
+      "text2": "Tuition DD1",
+      "similarity": 0.9399893283843994,
+      "suggestion": "\"AOF TUITION FEE - Phan Bao GG\" ≈ \"Tuition DD1\""
+    },
+    {
+      "text1": "USD TUITION REFUND - GG1",
+      "text2": "Visa Refund",
+      "similarity": 0.9416166543960571,
+      "suggestion": "\"USD TUITION REFUND - GG1\" ≈ \"Visa Refund\""
+    },
+    {
+      "text1": "USD TUITION REFUND - GG1",
+      "text2": "Tuition GG1",
+      "similarity": 0.9692361950874329,
+      "suggestion": "\"USD TUITION REFUND - GG1\" ≈ \"Tuition GG1\""
+    },
+    {
+      "text1": "USD TUITION REFUND - GG1",
+      "text2": "Tuition DD1",
+      "similarity": 0.9545718431472778,
+      "suggestion": "\"USD TUITION REFUND - GG1\" ≈ \"Tuition DD1\""
+    }
+  ],
+  "input_checksum": "b66f064d3c72e09da026880135952171",
+  "cache_timestamp": "2025-11-16T13:55:38.495163"
+}

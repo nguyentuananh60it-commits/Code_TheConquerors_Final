@@ -1,0 +1,25 @@
+/smart-ai/
+│
+├── /assets/
+│   ├── /css/style.css
+│   ├── /js/script.js
+│   └── /img/
+│
+├── /includes/
+│   ├── header.php
+│   ├── sidebar.php
+│   ├── footer.php
+│
+├── /pages/
+│   ├── dashboard.php
+│   ├── upload.php
+│   ├── report.php
+│   ├── history.php
+│   ├── users.php
+│   ├── ai_chat.php
+│   ├── login.php
+│   ├── signup.php
+│   └── permission.php
+│
+├── index.php
+└── config.php

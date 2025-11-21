@@ -1,0 +1,16 @@
+﻿layer,metric,value,target,comment
+Core,Auto-match rate,0.9882,0.85,Đạt
+Core,Precision,0.9643,0.9,Đạt
+Core,Recall,0.931,0.88,Đạt
+Core,False Positive Rate,0.0357,0.1,Đạt
+Core,Latency_500rows,2.3,3.0,Đạt
+Silver,Recall@3,0.9765,0.85,Đạt
+Silver,MRR@3,1.0,0.88,Đạt
+Silver,Candidate Diversity,3.0,3.0,Đạt
+Gold,Acceptance Rate,0.9,0.9,Đạt
+Gold,Explanation Consistency,0.4146,0.95,Chưa đạt
+Gold,QA Answer Accuracy,0.0,0.9,Chưa đạt
+Ops,Throughput,217.39,100.0,Đạt
+Summary,Automation Health Score,0.9594,0.85,Đạt
+Summary,Gold_added_count,0.0,,Info
+Summary,Gold_updated_count,0.0,,Info

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tính năng OTP - The Conquerors</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            animation: fadeInDown 0.8s ease;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 15px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.8s ease;
+            animation-fill-mode: both;
+        }
+        
+        .card:nth-child(1) { animation-delay: 0.1s; }
+        .card:nth-child(2) { animation-delay: 0.2s; }
+        .card:nth-child(3) { animation-delay: 0.3s; }
+        .card:nth-child(4) { animation-delay: 0.4s; }
+        .card:nth-child(5) { animation-delay: 0.5s; }
+        .card:nth-child(6) { animation-delay: 0.6s; }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 36px;
+        }
+        
+        .card.success .card-icon {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+        
+        .card.info .card-icon {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+        }
+        
+        .card.warning .card-icon {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+        
+        .card h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 24px;
+        }
+        
+        .card p {
+            color: #6c757d;
+            text-align: center;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-success {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+        }
+        
+        .btn-success:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.4);
+        }
+        
+        .btn-info {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            color: white;
+        }
+        
+        .btn-info:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(59, 130, 246, 0.4);
+        }
+        
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background: #5a6268;
+        }
+        
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            opacity: 0.9;
+        }
+        
+        .footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: 500;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+        
+        .feature-list li {
+            padding: 8px 0;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .feature-list li i {
+            color: #10b981;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎉 HOÀN THÀNH!</h1>
+            <p>Tính năng Quên mật khẩu với OTP qua Email</p>
+            <span class="status-badge">
+                <i class="fas fa-check-circle"></i> Sẵn sàng sử dụng
+            </span>
+        </div>
+        
+        <div class="grid">
+            <!-- Card 1: Hướng dẫn -->
+            <div class="card info">
+                <div class="card-icon">
+                    <i class="fas fa-book"></i>
+                </div>
+                <h2>Hướng dẫn sử dụng</h2>
+                <p>Xem hướng dẫn đầy đủ về cách sử dụng tính năng OTP</p>
+                <a href="HUONG_DAN_SU_DUNG.html" class="btn btn-info">
+                    <i class="fas fa-arrow-right"></i> Xem hướng dẫn
+                </a>
+            </div>
+            
+            <!-- Card 2: Cấu hình Email -->
+            <div class="card success">
+                <div class="card-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h2>Cấu hình Email</h2>
+                <p>Thiết lập Gmail để gửi OTP qua email thật</p>
+                <a href="setup_email.php" class="btn btn-success">
+                    <i class="fas fa-cog"></i> Cấu hình ngay
+                </a>
+            </div>
+            
+            <!-- Card 3: Thử nghiệm -->
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fas fa-key"></i>
+                </div>
+                <h2>Thử Quên mật khẩu</h2>
+                <p>Test tính năng quên mật khẩu với OTP</p>
+                <a href="forgot_password.php" class="btn btn-primary">
+                    <i class="fas fa-play"></i> Thử ngay
+                </a>
+            </div>
+            
+            <!-- Card 4: Kiểm tra Database -->
+            <div class="card warning">
+                <div class="card-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h2>Kiểm tra Database</h2>
+                <p>Xem trạng thái database và các cột</p>
+                <a href="check_and_update_db.php" class="btn btn-secondary">
+                    <i class="fas fa-search"></i> Kiểm tra
+                </a>
+            </div>
+            
+            <!-- Card 5: Đăng nhập -->
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fas fa-sign-in-alt"></i>
+                </div>
+                <h2>Đăng nhập</h2>
+                <p>Quay lại trang đăng nhập hệ thống</p>
+                <a href="login.php" class="btn btn-primary">
+                    <i class="fas fa-arrow-right"></i> Đăng nhập
+                </a>
+            </div>
+            
+            <!-- Card 6: Dashboard -->
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h2>Dashboard</h2>
+                <p>Vào trang quản trị hệ thống</p>
+                <a href="page/dashboard.php" class="btn btn-primary">
+                    <i class="fas fa-arrow-right"></i> Vào Dashboard
+                </a>
+            </div>
+        </div>
+        
+        <!-- Thông tin tóm tắt -->
+        <div class="card" style="animation-delay: 0.7s;">
+            <h2 style="text-align: center; margin-bottom: 20px;">
+                <i class="fas fa-info-circle"></i> Thông tin hệ thống
+            </h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                <div>
+                    <h3 style="color: #667eea; margin-bottom: 10px;">
+                        <i class="fas fa-check-circle"></i> Đã hoàn thành
+                    </h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Database đã cập nhật</li>
+                        <li><i class="fas fa-check"></i> PHPMailer đã cài đặt</li>
+                        <li><i class="fas fa-check"></i> Tất cả file sẵn sàng</li>
+                        <li><i class="fas fa-check"></i> Hệ thống hoạt động</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: #667eea; margin-bottom: 10px;">
+                        <i class="fas fa-users"></i> Tài khoản mẫu
+                    </h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-user-shield"></i> admin / admin</li>
+                        <li><i class="fas fa-user-tie"></i> giamdoc / 1111</li>
+                        <li><i class="fas fa-user"></i> user1 / 1234</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: #667eea; margin-bottom: 10px;">
+                        <i class="fas fa-envelope"></i> Email mẫu
+                    </h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-at"></i> admin@theconquerors.com</li>
+                        <li><i class="fas fa-at"></i> giamdoc@theconquerors.com</li>
+                        <li><i class="fas fa-at"></i> user1@theconquerors.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>
+                <i class="fas fa-heart" style="color: #ef4444;"></i>
+                Tạo bởi The Conquerors Team
+            </p>
+            <p style="margin-top: 10px;">
+                <a href="README_OTP.md" target="_blank">
+                    <i class="fas fa-file-alt"></i> Đọc README
+                </a>
+                |
+                <a href="HUONG_DAN_CAI_DAT_EMAIL.md" target="_blank">
+                    <i class="fas fa-book"></i> Hướng dẫn chi tiết
+                </a>
+                |
+                <a href="index.php">
+                    <i class="fas fa-home"></i> Trang chủ
+                </a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+

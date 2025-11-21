@@ -1,0 +1,13 @@
+{
+  "run_id": "2025-11-09_clean23",
+  "input_file": "bank_stmt.csv",
+  "input_hash": "fec22cb7",
+  "total_rows": 63,
+  "ref_extracted": 63,
+  "chars_removed": 0,
+  "transliteration_applied": 0,
+  "ner_classified": 58,
+  "model_version": "SLM_v1.0_local",
+  "pipeline_stage": "Gold_B2_Normalize",
+  "created_at": "2025-11-09T23:06:39.768918"
+}

@@ -1,0 +1,12 @@
+﻿metric,baseline,current,delta,delta_pct,target,meets_target,improved,evaluation,improvement_note
+Auto-match rate,0.8941,0.9882,0.0941,10.52,0.85,True,True,✨ Cải thiện rõ rệt & Đạt KPI,Sau khi áp dụng hybrid BM25 + embedding
+Precision,0.9737,0.9643,-0.0094,-0.97,0.9,True,False,ℹ️ Ổn định,Cải thiện nhờ fine-tuning threshold và scoring
+Recall,0.8605,0.931,0.0705,8.19,0.88,True,True,✅ Cải thiện & Đạt KPI,Tăng nhờ mở rộng text matching patterns
+False Positive Rate,0.0263,0.0357,0.0094,35.74,0.1,True,False,ℹ️ Ổn định,Giảm nhờ kiểm tra chéo nhiều thuộc tính
+Latency_500rows,2.3,2.3,0.0,0.0,3.0,True,False,ℹ️ Ổn định,
+Recall@3,0.8941,0.9765,0.0824,9.22,0.85,True,True,✅ Cải thiện & Đạt KPI,Cải tiến tokenizer + stemming
+Candidate Diversity,3.0,3.0,0.0,0.0,3.0,True,False,ℹ️ Ổn định,Tăng nhờ mở rộng tìm kiếm fuzzy
+Acceptance Rate,0.9,0.9,0.0,0.0,0.9,True,False,ℹ️ Ổn định,Sau khi chuyển sang SLM local closed-set
+Explanation Consistency,1.0,0.4146,-0.5854,-58.54,0.95,False,False,⚠️ Cần cải thiện,Áp dụng template chuẩn cho SLM
+QA Answer Accuracy,0.0,0.0,0.0,0.0,0.9,False,False,⚠️ Cần cải thiện,Fine-tune prompt template cho QA
+Throughput,217.39,217.39,0.0,0.0,100.0,True,False,ℹ️ Ổn định,

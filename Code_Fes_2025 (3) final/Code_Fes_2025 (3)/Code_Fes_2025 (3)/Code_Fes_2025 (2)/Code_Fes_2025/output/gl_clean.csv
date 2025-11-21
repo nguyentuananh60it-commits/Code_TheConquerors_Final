@@ -1,0 +1,64 @@
+doc_no,doc_root,post_date,amount,amount_abs,sign_flag,currency,account,account_group,partner,partner_clean,desc_clean,desc_no_accent,txn_category,explain_note
+RCPT-0001N,0001N,2025-01-05,10000000,10000000,POSITIVE,VND,5111,OTHER,Student A,student a,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0002K,0002K,2025-01-06,9800000,9800000,POSITIVE,VND,5111,OTHER,Student B,student b,,,TUITION,normalized partner + account_map + txn_category
+BANKFEE-0003G,0003G,2025-01-06,55000,55000,POSITIVE,VND,6421,OTHER,UNKNOWN,,,,FEE,normalized partner + account_map + txn_category
+RCPT-0004U,0004U,2025-01-07,12000000,12000000,POSITIVE,VND,5111,OTHER,Student Nguyen Van A,student nguyen van a,,,TUITION,normalized partner + account_map + txn_category
+ADJ-111,111,2025-01-08,200000,200000,POSITIVE,VND,3381,OTHER,UNKNOWN,,,,ADJUSTMENT,normalized partner + account_map + txn_category
+RCPT-0005P,0005P,2025-01-08,8000000,8000000,POSITIVE,VND,5111,OTHER,Student C,student c,,,TUITION,normalized partner + account_map + txn_category
+RCPTFX-0006F,0006F,2025-01-08,11038500,11038500,POSITIVE,USD,5111,OTHER,Student Overseas 01,student overseas 01,,,FX_RECEIPT,normalized partner + account_map + txn_category
+RCPTFX-0007C,0007C,2025-01-08,10057350,10057350,POSITIVE,USD,5111,OTHER,Student Overseas 02,student overseas 02,,,FX_RECEIPT,normalized partner + account_map + txn_category
+RFND-0008A,0008A,2025-01-09,-2000000,2000000,NEGATIVE,VND,3381,OTHER,Student Cancelled,student cancelled,,,REFUND,normalized partner + account_map + txn_category
+RCPT-0009W,0009W,2025-01-10,7500000,7500000,POSITIVE,VND,5111,OTHER,Student D,student d,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0010Q,0010Q,2025-01-11,7800000,7800000,POSITIVE,VND,5111,OTHER,Program Cba,program cba,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0011L,0011L,2025-01-11,8100000,8100000,POSITIVE,VND,5111,OTHER,Student 23456,student 23456,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0012E,0012E,2025-01-12,15000000,15000000,POSITIVE,VND,5111,OTHER,Cty A,cty a,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0013D,0013D,2025-01-12,7000000,7000000,POSITIVE,VND,5111,OTHER,Cty A Partial,cty a partial,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0014S,0014S,2025-01-13,8500000,8500000,POSITIVE,VND,5111,OTHER,Student E,student e,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0015G,0015G,2025-01-13,8200000,8200000,POSITIVE,VND,5111,OTHER,Student F,student f,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0016V,0016V,2025-01-14,9000000,9000000,POSITIVE,VND,5111,OTHER,Student B,student b,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0017T,0017T,2025-01-14,3000000,3000000,POSITIVE,VND,1312,OTHER,Online Visa,online visa,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0018O,0018O,2025-01-15,7800000,7800000,POSITIVE,VND,5111,OTHER,Student G,student g,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0019K,0019K,2025-01-15,7900000,7900000,POSITIVE,VND,5111,OTHER,Cty C,cty c,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0020J,0020J,2025-01-15,2500000,2500000,POSITIVE,VND,1312,OTHER,Dormitory,dormitory,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0021Y,0021Y,2025-01-16,8200000,8200000,POSITIVE,VND,5111,OTHER,Student H,student h,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0022L,0022L,2025-01-16,8500000,8500000,POSITIVE,VND,5111,OTHER,Student I,student i,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0023Q,0023Q,2025-01-16,4000000,4000000,POSITIVE,VND,5111,OTHER,Student J,student j,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0024Z,0024Z,2025-01-17,9500000,9500000,POSITIVE,VND,5111,OTHER,Student C,student c,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0025D,0025D,2025-01-17,9600000,9600000,POSITIVE,VND,5111,OTHER,Student D,student d,,,TUITION,normalized partner + account_map + txn_category
+ADJ-101,101,2025-01-17,220000,220000,POSITIVE,VND,3381,OTHER,UNKNOWN,,,,ADJUSTMENT,normalized partner + account_map + txn_category
+RCPT-0026W,0026W,2025-01-17,9400000,9400000,POSITIVE,VND,5111,OTHER,Student E,student e,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0027Z,0027Z,2025-01-18,8800000,8800000,POSITIVE,VND,5111,OTHER,Program Finance,program finance,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0028Q,0028Q,2025-01-18,9100000,9100000,POSITIVE,VND,5111,OTHER,Bba Program,bba program,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0029W,0029W,2025-01-18,9050000,9050000,POSITIVE,VND,5111,OTHER,Student H Discount,student h discount,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0030,0030,2025-01-19,8700000,8700000,POSITIVE,VND,5111,OTHER,Student K,student k,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0031,0031,2025-01-19,9200000,9200000,POSITIVE,VND,5111,OTHER,Student L,student l,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0032,0032,2025-01-19,8900000,8900000,POSITIVE,VND,5111,OTHER,Student M,student m,,,TUITION,normalized partner + account_map + txn_category
+RCPTFX-0033,0033,2025-01-20,9367500,9367500,POSITIVE,USD,5111,OTHER,Student Foreign 03,student foreign 03,,,FX_RECEIPT,normalized partner + account_map + txn_category
+RCPTFX-0034,0034,2025-01-20,8627500,8627500,POSITIVE,USD,5111,OTHER,Student Foreign 04,student foreign 04,,,FX_RECEIPT,normalized partner + account_map + txn_category
+RFND-0035,0035,2025-01-21,-1500000,1500000,NEGATIVE,VND,3381,OTHER,Student N,student n,,,REFUND,normalized partner + account_map + txn_category
+RFND-0036,0036,2025-01-21,-2000000,2000000,NEGATIVE,VND,3381,OTHER,Student O,student o,,,REFUND,normalized partner + account_map + txn_category
+RCPT-0037,0037,2025-01-22,9800000,9800000,POSITIVE,VND,5111,OTHER,Student F,student f,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0038,0038,2025-01-22,10200000,10200000,POSITIVE,VND,5111,OTHER,Student G,student g,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0039,0039,2025-01-22,2500000,2500000,POSITIVE,VND,5111,OTHER,Cty D Fee,cty d fee,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0040,0040,2025-01-23,2700000,2700000,POSITIVE,VND,5111,OTHER,Cty E Fee,cty e fee,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0041,0041,2025-01-23,8700000,8700000,POSITIVE,VND,5111,OTHER,Student P,student p,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0042,0042,2025-01-23,8800000,8800000,POSITIVE,VND,5111,OTHER,Student Q,student q,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0043,0043,2025-01-23,9100000,9100000,POSITIVE,VND,5111,OTHER,Student R,student r,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0044,0044,2025-01-24,9400000,9400000,POSITIVE,VND,5111,OTHER,Student X,student x,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0045,0045,2025-01-24,8900000,8900000,POSITIVE,VND,5111,OTHER,Finance Major,finance major,,,TUITION,normalized partner + account_map + txn_category
+ADJ-108,108,2025-01-24,225000,225000,POSITIVE,VND,3381,OTHER,UNKNOWN,,,,ADJUSTMENT,normalized partner + account_map + txn_category
+RCPT-0046,0046,2025-01-24,9100000,9100000,POSITIVE,VND,5111,OTHER,Student Y,student y,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0047,0047,2025-01-25,9300000,9300000,POSITIVE,VND,5111,OTHER,Program K,program k,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0048,0048,2025-01-25,9400000,9400000,POSITIVE,VND,5111,OTHER,Program L,program l,,,TUITION,normalized partner + account_map + txn_category
+BANKFEE-0049,0049,2025-01-25,55000,55000,POSITIVE,VND,6421,OTHER,UNKNOWN,,,,FEE,normalized partner + account_map + txn_category
+RCPT-0050,0050,2025-01-26,8700000,8700000,POSITIVE,VND,5111,OTHER,Student M,student m,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0051,0051,2025-01-26,9000000,9000000,POSITIVE,VND,5111,OTHER,Student N,student n,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0052,0052,2025-01-26,9200000,9200000,POSITIVE,VND,5111,OTHER,Cty G,cty g,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0053,0053,2025-01-27,8800000,8800000,POSITIVE,VND,5111,OTHER,Student O,student o,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0054,0054,2025-01-27,9100000,9100000,POSITIVE,VND,5111,OTHER,Student P,student p,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0055,0055,2025-01-27,9300000,9300000,POSITIVE,VND,5111,OTHER,Student Q,student q,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0056,0056,2025-01-28,9400000,9400000,POSITIVE,VND,5111,OTHER,Student R,student r,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0057,0057,2025-01-28,9600000,9600000,POSITIVE,VND,5111,OTHER,Student S,student s,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0058,0058,2025-01-28,9500000,9500000,POSITIVE,VND,5111,OTHER,Student T,student t,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0059,0059,2025-01-29,9200000,9200000,POSITIVE,VND,5111,OTHER,Student U,student u,,,TUITION,normalized partner + account_map + txn_category
+RCPT-0060,0060,2025-01-29,8700000,8700000,POSITIVE,VND,5111,OTHER,Student V,student v,,,TUITION,normalized partner + account_map + txn_category

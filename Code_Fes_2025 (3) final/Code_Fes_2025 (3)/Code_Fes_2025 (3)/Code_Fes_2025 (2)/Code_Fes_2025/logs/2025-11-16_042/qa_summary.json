@@ -1,0 +1,13 @@
+{
+  "review_count": 1,
+  "qa_answers": [
+    {
+      "bank_ref": "USDTXN-32FF",
+      "gl_doc": "ADJ-H03",
+      "match_score": 0.0,
+      "explanation": "Cặp USDTXN-32FF - ADJ-H03 có điểm 0.00, trong vùng review (threshold: 0.65-0.75). Cần xác nhận chứng từ và kiểm tra lại.",
+      "qa_status": "UNMATCHED"
+    }
+  ],
+  "note": "Tổng 1 cặp cần REVIEW, hiển thị top 1"
+}

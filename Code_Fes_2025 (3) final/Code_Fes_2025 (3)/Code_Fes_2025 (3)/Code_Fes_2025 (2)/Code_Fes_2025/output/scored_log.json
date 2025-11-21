@@ -1,0 +1,53 @@
+{
+  "pipeline_stage": "Step 5 - Scoring",
+  "created_at": "2025-11-21T13:39:24.202263Z",
+  "parameters": {
+    "TH_MATCH": 0.75,
+    "TH_REVIEW": 0.65,
+    "WEIGHTS": {
+      "f_amt": 0.35,
+      "f_date": 0.2,
+      "f_text": 0.25,
+      "f_ref": 0.15,
+      "f_partner": 0.05
+    }
+  },
+  "summary": {
+    "total_pairs": 95,
+    "label_distribution": {
+      "MATCHED": 72,
+      "UNMATCHED": 14,
+      "REVIEW": 9
+    },
+    "score_stats": {
+      "min": 0.306,
+      "q25": 0.753,
+      "median": 0.92,
+      "q75": 1.0,
+      "max": 1.0
+    }
+  },
+  "feature_stats": {
+    "f_amt": {
+      "mean": 0.8664105263157894,
+      "std": 0.33867854886674764
+    },
+    "f_date": {
+      "mean": 0.7684210526315789,
+      "std": 0.3669202353734934
+    },
+    "f_text": {
+      "mean": 0.7743157894736844,
+      "std": 0.30218232002430984
+    },
+    "f_ref": {
+      "mean": 0.9578947368421052,
+      "std": 0.20189472049435525
+    },
+    "f_partner": {
+      "mean": 0.9666315789473684,
+      "std": 0.16024323616565572
+    }
+  },
+  "notes": "Scoring dùng công thức chuẩn: 0.35*f_amt + 0.20*f_date + 0.25*f_text + 0.15*f_ref + 0.05*f_partner"
+}

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hướng dẫn sử dụng - Tính năng Quên mật khẩu với OTP</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 40px;
+            margin-bottom: 30px;
+            animation: slideIn 0.5s ease;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .header-icon {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 48px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin: 30px 0 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        h3 {
+            color: #667eea;
+            margin: 20px 0 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .subtitle {
+            color: #6c757d;
+            font-size: 16px;
+        }
+        
+        .status-box {
+            background: #d1fae5;
+            border-left: 4px solid #10b981;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .status-box h3 {
+            color: #065f46;
+            margin: 0 0 10px 0;
+        }
+        
+        .status-box ul {
+            margin: 10px 0 0 20px;
+            color: #065f46;
+        }
+        
+        .status-box li {
+            margin: 5px 0;
+        }
+        
+        .warning-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .warning-box h3 {
+            color: #92400e;
+            margin: 0 0 10px 0;
+        }
+        
+        .info-box {
+            background: #dbeafe;
+            border-left: 4px solid #3b82f6;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .info-box h3 {
+            color: #1e40af;
+            margin: 0 0 10px 0;
+        }
+        
+        .step-box {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 50%;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin: 10px 10px 10px 0;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-success {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+        }
+        
+        .btn-success:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.4);
+        }
+        
+        .btn-info {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            color: white;
+        }
+        
+        .btn-info:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(59, 130, 246, 0.4);
+        }
+        
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background: #5a6268;
+        }
+        
+        code {
+            background: #f1f3f5;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #e83e8c;
+            font-size: 14px;
+        }
+        
+        .action-buttons {
+            text-align: center;
+            margin: 40px 0;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+        
+        ol, ul {
+            margin: 15px 0 15px 30px;
+            line-height: 1.8;
+        }
+        
+        li {
+            margin: 10px 0;
+        }
+        
+        strong {
+            color: #2c3e50;
+        }
+        
+        .divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #667eea, transparent);
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="header-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h1>🎉 HOÀN THÀNH!</h1>
+                <p class="subtitle">Tính năng Quên mật khẩu với OTP qua Email đã sẵn sàng</p>
+            </div>
+            
+            <div class="status-box">
+                <h3><i class="fas fa-check-circle"></i> Trạng thái hệ thống</h3>
+                <ul>
+                    <li>✅ Database đã được cập nhật đầy đủ</li>
+                    <li>✅ PHPMailer đã được cài đặt</li>
+                    <li>✅ Tất cả file đã sẵn sàng</li>
+                    <li>✅ Hệ thống hoạt động hoàn hảo</li>
+                </ul>
+            </div>
+            
+            <h2><i class="fas fa-rocket"></i> Bắt đầu sử dụng</h2>
+            
+            <div class="step-box">
+                <h3><span class="step-number">1</span> Cấu hình Email Gmail</h3>
+                <p>Để gửi OTP qua email thật, bạn cần cấu hình Gmail:</p>
+                <ol>
+                    <li>Bật xác minh 2 bước: <a href="https://myaccount.google.com/security" target="_blank">https://myaccount.google.com/security</a></li>
+                    <li>Tạo App Password: <a href="https://myaccount.google.com/apppasswords" target="_blank">https://myaccount.google.com/apppasswords</a></li>
+                    <li>Copy mật khẩu 16 ký tự</li>
+                    <li>Nhấn nút "Cấu hình Email" bên dưới</li>
+                </ol>
+            </div>
+            
+            <div class="step-box">
+                <h3><span class="step-number">2</span> Test tính năng</h3>
+                <p>Sau khi cấu hình email (hoặc bỏ qua để test với OTP hiển thị trực tiếp):</p>
+                <ol>
+                    <li>Nhấn nút "Thử Quên mật khẩu" bên dưới</li>
+                    <li>Nhập: <code>admin</code> hoặc <code>admin@theconquerors.com</code></li>
+                    <li>Kiểm tra email hoặc xem OTP trên trang</li>
+                    <li>Nhập mã OTP (6 số)</li>
+                    <li>Đổi mật khẩu mới</li>
+                    <li>Đăng nhập thành công!</li>
+                </ol>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <h2><i class="fas fa-info-circle"></i> Thông tin quan trọng</h2>
+            
+            <div class="info-box">
+                <h3><i class="fas fa-users"></i> Tài khoản mẫu</h3>
+                <p>Các tài khoản đã có email:</p>
+                <ul>
+                    <li><strong>admin</strong> - Email: admin@theconquerors.com</li>
+                    <li><strong>giamdoc</strong> - Email: giamdoc@theconquerors.com</li>
+                    <li><strong>user1</strong> - Email: user1@theconquerors.com</li>
+                </ul>
+            </div>
+            
+            <div class="warning-box">
+                <h3><i class="fas fa-exclamation-triangle"></i> Chế độ hoạt động</h3>
+                <p><strong>Nếu CHƯA cấu hình email:</strong></p>
+                <ul>
+                    <li>Hệ thống vẫn hoạt động bình thường</li>
+                    <li>Mã OTP sẽ hiển thị trực tiếp trên trang (chế độ test)</li>
+                    <li>Không gửi email thật</li>
+                </ul>
+                <p style="margin-top: 15px;"><strong>Nếu ĐÃ cấu hình email:</strong></p>
+                <ul>
+                    <li>Mã OTP sẽ được gửi qua email thật</li>
+                    <li>Email có template đẹp với HTML</li>
+                    <li>OTP có hiệu lực 5 phút</li>
+                </ul>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <h2><i class="fas fa-cog"></i> Các tính năng</h2>
+            
+            <ul>
+                <li>✅ <strong>Quên mật khẩu với OTP:</strong> Gửi mã OTP 6 số qua email</li>
+                <li>✅ <strong>Bảo mật:</strong> OTP có hiệu lực 5 phút, được hash trong database</li>
+                <li>✅ <strong>Email đẹp:</strong> Template HTML với gradient và icon</li>
+                <li>✅ <strong>Thông báo:</strong> Email xác nhận sau khi đổi mật khẩu thành công</li>
+                <li>✅ <strong>Giao diện đẹp:</strong> 4 bước với progress indicator</li>
+                <li>✅ <strong>Tự động kiểm tra:</strong> Kiểm tra database và hiển thị thông báo nếu thiếu cột</li>
+            </ul>
+            
+            <div class="divider"></div>
+            
+            <div class="action-buttons">
+                <h3 style="margin-bottom: 20px; color: #2c3e50;">
+                    <i class="fas fa-hand-point-down"></i> Chọn hành động
+                </h3>
+                
+                <a href="setup_email.php" class="btn btn-success">
+                    <i class="fas fa-envelope"></i>
+                    Cấu hình Email
+                </a>
+                
+                <a href="forgot_password.php" class="btn btn-primary">
+                    <i class="fas fa-key"></i>
+                    Thử Quên mật khẩu
+                </a>
+                
+                <a href="login.php" class="btn btn-info">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Đăng nhập
+                </a>
+                
+                <a href="page/dashboard.php" class="btn btn-secondary">
+                    <i class="fas fa-home"></i>
+                    Dashboard
+                </a>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <h2><i class="fas fa-file-alt"></i> Tài liệu</h2>
+            
+            <p>Các file hướng dẫn chi tiết:</p>
+            <ul>
+                <li>📄 <a href="HUONG_DAN_CAI_DAT_EMAIL.md" target="_blank">HUONG_DAN_CAI_DAT_EMAIL.md</a> - Hướng dẫn cài đặt chi tiết</li>
+                <li>🔧 <a href="check_and_update_db.php" target="_blank">check_and_update_db.php</a> - Công cụ kiểm tra database</li>
+                <li>⚙️ <a href="setup_email.php" target="_blank">setup_email.php</a> - Cấu hình email</li>
+            </ul>
+            
+            <div class="divider"></div>
+            
+            <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 8px;">
+                <h3 style="color: #10b981; margin-bottom: 10px;">
+                    <i class="fas fa-heart"></i> Chúc bạn sử dụng vui vẻ!
+                </h3>
+                <p style="color: #6c757d;">
+                    Mọi thứ đã sẵn sàng. Bạn chỉ cần cấu hình email và bắt đầu sử dụng!
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

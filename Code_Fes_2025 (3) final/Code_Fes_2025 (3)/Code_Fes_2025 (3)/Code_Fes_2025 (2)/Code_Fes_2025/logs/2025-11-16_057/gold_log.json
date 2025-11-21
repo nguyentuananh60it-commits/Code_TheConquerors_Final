@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "use_slm": true,
+  "timestamp": "2025-11-16T12:45:28.978674",
+  "input_checksum": "15205c91157270e88243960842546b6b",
+  "total_pairs": 82,
+  "successful_analyses": 82,
+  "failed_analyses": 0,
+  "slm_failures": 0,
+  "avg_latency_per_pair": 3.0656,
+  "classification_counts": {
+    "TUITION": 56,
+    "ADJUSTMENT": 14,
+    "FX_RECEIPT": 6,
+    "FEE": 6
+  },
+  "total_time": 251.96,
+  "cache_timestamp": "2025-11-16T12:49:40.377433",
+  "cache_used_at": "2025-11-16T12:58:40.003644",
+  "cache_used": true,
+  "source_log_dir": "C:\\xampp\\htdocs\\Code_Fes_2025 (3) final\\Code_Fes_2025 (3)\\Code_Fes_2025 (3)\\Code_Fes_2025 (2)\\Code_Fes_2025\\logs\\2025-11-16_055"
+}

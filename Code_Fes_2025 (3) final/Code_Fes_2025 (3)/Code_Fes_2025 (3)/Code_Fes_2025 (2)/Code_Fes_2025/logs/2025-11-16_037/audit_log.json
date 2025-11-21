@@ -1,0 +1,46 @@
+{
+  "run_id": "2025-11-16_037",
+  "model": "intfloat/multilingual-e5-small",
+  "pipeline_stage": "Gold",
+  "input_hash": "bd9ebc8aff3c2d4dec6af07783b05c30315d85808a39ea6a6896d9d4a9ab782a",
+  "input_files_hash": {
+    "bank_stmt.csv": "5b630b92512265ae95148a23629f046e49a70fbadce980dbd14e22238a2ad430",
+    "gl_entries.csv": "0ad56ac5121b49406d1f23dff15dc1fb7feb7c06eef9766dfb9a1596d745f03f",
+    "fx_rates.csv": "8f2e961e5dfbc6127a2fdfc63ab2a9cf6999361fa630dc69cdeca58ef7c0d8c6"
+  },
+  "data_pack": "scenario3_hard",
+  "latency": "2.30s",
+  "auto_match_rate": 0.9882,
+  "precision": 0.9643,
+  "recall": 0.931,
+  "thresholds": {
+    "match": 0.75,
+    "review": 0.65
+  },
+  "drift_alert": false,
+  "drift_reasons": [],
+  "explainability_version": "v1.3",
+  "created_at": "2025-11-16T10:56:18.713553Z",
+  "kpi": {
+    "total_pairs": 86.0,
+    "matched": 85.0,
+    "review": 0.0,
+    "unmatched": 1.0,
+    "auto_match_rate": 0.9884,
+    "acceptance_rate": 1.0,
+    "Auto-match rate": 0.9882,
+    "Precision": 0.9643,
+    "Recall": 0.931,
+    "False Positive Rate": 0.0357,
+    "Latency_500rows": 2.3,
+    "Recall@3": 0.9647,
+    "Candidate Diversity": 3.0,
+    "Acceptance Rate": 0.9,
+    "Explanation Consistency": 0.0,
+    "QA Answer Accuracy": 0.0,
+    "Throughput": 217.39,
+    "Automation Health Score": 0.957,
+    "Gold_added_count": 0.0,
+    "Gold_updated_count": 1.0
+  }
+}

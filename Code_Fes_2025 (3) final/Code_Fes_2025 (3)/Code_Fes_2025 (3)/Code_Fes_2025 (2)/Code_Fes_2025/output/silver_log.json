@@ -1,0 +1,7 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "index_size": 10,
+  "avg_latency": "0.0s/query",
+  "avg_recall@3": 0.167,
+  "auto_match_rate_gain": "+-16.7%"
+}

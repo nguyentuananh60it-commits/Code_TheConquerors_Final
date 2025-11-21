@@ -1,0 +1,21 @@
+{
+  "generated_at": "2025-11-16T05:12:42.251580Z",
+  "kpi": {
+    "total_pairs": 86,
+    "matched": 85,
+    "review": 0,
+    "unmatched": 1,
+    "auto_match_rate": 0.9884,
+    "acceptance_rate": 1.0
+  },
+  "answer_key_metrics": {
+    "precision_vs_key": 0.9647,
+    "recall_vs_key": 0.9647,
+    "answer_key_size": 85,
+    "true_positive_pairs": 82
+  },
+  "totals": {
+    "rows": 95,
+    "gl_only_rows": 9
+  }
+}

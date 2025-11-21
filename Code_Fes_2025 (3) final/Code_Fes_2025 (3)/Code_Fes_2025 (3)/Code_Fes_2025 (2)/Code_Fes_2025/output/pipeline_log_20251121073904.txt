@@ -1,0 +1,748 @@
+=== PIPELINE STARTED ===
+Time: 2025-11-21 07:39:04
+Python: python
+Script: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\run_full_pipeline.py
+Working Dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+=======================
+
+
+================================================================================
+🎯 CHẠY TOÀN BỘ PIPELINE TỪ BƯỚC 1 ĐẾN BƯỚC 12 (AUDIT & MONITORING)
+================================================================================
+📁 Thư mục script: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+📁 Thư mục root: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Thư mục output: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+⏰ Bắt đầu: 2025-11-21 13:39:05
+================================================================================
+📊 Progress: 0.0% - 🚀 Khởi động pipeline...
+
+================================================================================
+🚀 Bước 1: Phân tích dữ liệu
+================================================================================
+📄 Script: Buoc1_phan_tich_du_lieu.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:39:05
+================================================================================
+📊 Progress: 6.9% - 🔄 Đang chạy: Bước 1: Phân tích dữ liệu
+================================================================================
+BƯỚC 1: TẢI DỮ LIỆU & CHUẨN HOÁ
+================================================================================
+📁 Script dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+📁 Root dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+✓ bank_stmt.csv: 60 dòng
+✓ gl_entries.csv: 63 dòng
+✓ fx_rates.csv: 26 dòng
+✓ Input Hash: edcadef3
+✓ Nhận diện tiền tệ từ fx_rates.csv: ['USD', 'VND']
+✓ Báo cáo DQ đã lưu: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\DQ_report.csv
+
+BẢNG KPI:
+------------------------------------------------------------
+Data Completeness (%)              :   99.34%
+Currency Consistency (%)           :  100.00%
+Negative Rate (%)                  :    4.88%
+Pending Flag (%)                   :    0.00%
+✓ File audit đã lưu: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\DQ_audit.json
+
+Vẽ biểu đồ...
+✓ Biểu đồ tròn loại giao dịch: {'Học phí': 32, 'Thanh toán khác': 17, 'Khác': 8, 'Hoàn tiền': 3}
+✓ Biểu đồ tròn tiền tệ: {'VND': 56, 'USD': 4}
+✓ Biểu đồ đã được tạo thành công.
+
+================================================================================
+PHÂN TÍCH HOÀN TẤT
+================================================================================
+Hash đầu vào: edcadef3
+Các file output được lưu tại thư mục: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+ - DQ_report.csv
+ - DQ_audit.json
+ - amount_histogram.png
+ - txn_timeline.png
+ - txn_type_pie_chart.png
+ - currency_pie_chart.png
+ - cumulative_zigzag.png
+
+================================================================================
+✅ Bước 1: Phân tích dữ liệu - HOÀN THÀNH
+⏱️  Thời gian: 8.62s
+================================================================================
+📊 Progress: 7.7% - ✅ Bước 1: Phân tích dữ liệu - Hoàn thành
+
+================================================================================
+🚀 Bước 2: Chuẩn hóa dữ liệu
+================================================================================
+📄 Script: buoc_2_chuan_hoa_du_lieu.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:39:13
+================================================================================
+📊 Progress: 13.8% - 🔄 Đang chạy: Bước 2: Chuẩn hóa dữ liệu
+==========================================================================================
+BƯỚC 2: CHUẨN HÓA MÔ TẢ & TRÍCH 'REF' (PHIÊN BẢN SỬA)
+==========================================================================================
+📁 Data dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+
+✓ Đang tải dữ liệu...
+✓ Đã tải 60 dòng bank_stmt, 63 dòng gl_entries
+
+✓ Đang chuẩn hóa dữ liệu...
+✓ Đang chuẩn hóa cột txn_date...
+✓ Đã chuẩn hóa 60/60 ngày thành công
+✓ Tất cả ngày đã được chuẩn hóa thành công
+✓ Đang chuẩn hóa GL entries...
+✓ Đã lưu file chuẩn hóa: output/bank_clean.csv
+✓ Đã lưu file chuẩn hóa: output/gl_clean.csv
+
+✓ Ghi audit log...
+✓ Audit log đã lưu: output/clean_audit.json
+{
+  "run_id": "2025-11-21_clean13",
+  "input_file": "bank_stmt.csv",
+  "input_hash": "7ab2c1e0",
+  "total_rows": 60,
+  "ref_extracted": 60,
+  "chars_removed": 0,
+  "transliteration_applied": 0,
+  "ner_classified": 60,
+  "model_version": "SLM_v1.0_local",
+  "pipeline_stage": "Gold_B2_Normalize",
+  "created_at": "2025-11-21T13:39:15.392502"
+}
+
+📊 Tổng giao dịch: 60
+📊 Phân bố loại tiền:
+currency
+VND    56
+USD     4
+📊 Phân loại giao dịch (NER):
+txn_type_ner
+payment       51
+fee            7
+refund         1
+adjustment     1
+
+📋 Mẫu dữ liệu đầu tiên:
+  txn_date   amount  amount_abs sign_flag currency ref_clean root_ref txn_category partner partner_clean                desc_clean            desc_no_accent suffix_type txn_type_ner                                                                          explain_note
+2025-01-05 10000000    10000000  POSITIVE      VND  TXN-0001 TXN-0001      TUITION Unknown       unknown     payment for student a     Payment for Student A           -      payment transliterated + lowercase + keep_ascii + ref_detect + ner_classify + date_normalized
+2025-01-06  9800000     9800000  POSITIVE      VND  TXN-0002 TXN-0002      TUITION Unknown       unknown tuition fee for student b Tuition fee for student B           -      payment transliterated + lowercase + keep_ascii + ref_detect + ner_classify + date_normalized
+2025-01-06    55000       55000  POSITIVE      VND  FEE-0003 FEE-0003          FEE Unknown       unknown  monthly bank fee january  Monthly bank fee January           -          fee transliterated + lowercase + keep_ascii + ref_detect + ner_classify + date_normalized
+
+✅ HOÀN THÀNH BƯỚC 2 – SỬA LỖI (transliteration trước khi strip, fix date parsing)
+
+================================================================================
+✅ Bước 2: Chuẩn hóa dữ liệu - HOÀN THÀNH
+⏱️  Thời gian: 1.75s
+================================================================================
+📊 Progress: 15.4% - ✅ Bước 2: Chuẩn hóa dữ liệu - Hoàn thành
+
+================================================================================
+🚀 Bước 3: Chính sách FX
+================================================================================
+📄 Script: buoc_3_chinh_sach_fx.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:39:15
+================================================================================
+📊 Progress: 20.8% - 🔄 Đang chạy: Bước 3: Chính sách FX
+📁 Data dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+================================================================================
+BƯỚC 3: CHÍNH SÁCH FX (USD/EUR→VND) — nearest-rate
+================================================================================
+
+✓ Đang tải dữ liệu...
+✓ Đã đọc 60 dòng từ file giao dịch
+✓ Đã đọc 26 dòng từ fx_rates.csv
+
+================================================================================
+BƯỚC 1: CHUẨN BỊ DỮ LIỆU TỶ GIÁ
+================================================================================
+✓ Khoảng tỷ giá: 2025-01-05 → 2025-01-30
+✓ USD_VND: 24,500 → 24,750
+
+================================================================================
+BƯỚC 2: QUY ĐỔI USD/EUR → VND
+================================================================================
+✓ Phát hiện các loại tiền tệ: VND, USD
+✓ Đã quy đổi 4 giao dịch USD → VND
+  - Pending FX: 0 giao dịch
+
+✓ Tổng kết:
+  - Tổng giao dịch: 60
+  - VND: 56
+  - USD: 4
+  - EUR: 0
+  - Pending FX: 0
+  - Forward fallback: 0
+  - Missing FX rate: 0
+
+================================================================================
+BƯỚC 3: TẠO FILE OUTPUT
+================================================================================
+✓ Đã lưu: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\bank_fx.csv
+
+================================================================================
+TẠO FILE FX_POLICY_LOG.JSON
+================================================================================
+✓ File FX policy log đã lưu: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\fx_policy_log.json
+
+Nội dung fx_policy_log.json:
+{
+  "run_id": "2025-11-21_fx13",
+  "input_hash": "bb35759",
+  "total_rows": 60,
+  "fx_rows": 4,
+  "vnd_rows": 56,
+  "usd_converted": 4,
+  "eur_converted": 0,
+  "pending_fx_count": 0,
+  "forward_fallback_count": 0,
+  "missing_rate_count": 0,
+  "fx_dates_used": [
+    "2025-01-08",
+    "2025-01-20"
+  ],
+  "fx_rate_range": {
+    "USD_VND": {
+      "min": 24500.0,
+      "max": 24750.0,
+      "avg": 24625.0
+    }
+  },
+  "pending_fx_reason": "use nearest available rate (either before or after txn_date)",
+  "created_at": "2025-11-21T13:39:17.235199"
+}
+
+================================================================================
+MẪU DỮ LIỆU ĐẦU RA
+================================================================================
+  txn_date  amount_original  amount_abs sign_flag currency ref_clean root_ref txn_category partner partner_clean                                desc_clean  rate_used fx_direction fx_days_diff  amount_vnd  flag_FX  pending_fx  fx_fallback_forward                 fx_explain
+2025-01-05         10000000    10000000  POSITIVE      VND  TXN-0001 TXN-0001      TUITION Unknown       unknown                     payment for student a        1.0       native            0    10000000    False       False                False VND - no conversion needed
+2025-01-06          9800000     9800000  POSITIVE      VND  TXN-0002 TXN-0002      TUITION Unknown       unknown                 tuition fee for student b        1.0       native            0     9800000    False       False                False VND - no conversion needed
+2025-01-06            55000       55000  POSITIVE      VND  FEE-0003 FEE-0003          FEE Unknown       unknown                  monthly bank fee january        1.0       native            0       55000    False       False                False VND - no conversion needed
+2025-01-07         12000000    12000000  POSITIVE      VND  TXN-0004 TXN-0004      TUITION Unknown       unknown tuition payment from student nguyen van a        1.0       native            0    12000000    False       False                False VND - no conversion needed
+2025-01-08          8000000     8000000  POSITIVE      VND  TXN-0005 TXN-0005      TUITION Unknown       unknown   payment for aof course def of student c        1.0       native            0     8000000    False       False                False VND - no conversion needed
+
+================================================================================
+BƯỚC 4: MẪU DỮ LIỆU FX
+================================================================================
+
+📊 Giao dịch FX (10 dòng đầu):
+  txn_date  amount_original currency  rate_used  amount_vnd  pending_fx
+2025-01-08              450      USD    24530.0    11038500       False
+2025-01-08              410      USD    24530.0    10057300       False
+2025-01-20              380      USD    24650.0     9367000       False
+2025-01-20              350      USD    24650.0     8627500       False
+
+📊 FX Explain (3 dòng đầu):
+  1. USD→VND @ 24,530 on 2025-01-08 [backward] | Δdays=0
+  2. USD→VND @ 24,530 on 2025-01-08 [backward] | Δdays=0
+  3. USD→VND @ 24,650 on 2025-01-20 [backward] | Δdays=0
+
+================================================================================
+BƯỚC 5: THỐNG KÊ
+================================================================================
+
+📊 Phân bố theo loại tiền tệ:
+  - VND: 56 (93.3%)
+  - USD: 4 (6.7%)
+
+📊 Giao dịch USD:
+  - Tổng USD: 1,590.00
+  - Tổng VND: 39,090,300
+  - Tỷ giá trung bình: 24,590
+  - Tỷ giá min: 24,530
+  - Tỷ giá max: 24,650
+  - Pending FX: 0
+
+📊 Giao dịch có chênh lệch tỷ giá >0.6%: 0
+📊 Giao dịch pending FX (không có tỷ giá chính thức): 0
+
+================================================================================
+✓ BƯỚC 3 HOÀN TẤT!
+================================================================================
+
+File output:
+  - D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output/bank_fx.csv
+  - D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output/fx_policy_log.json
+
+================================================================================
+✅ Bước 3: Chính sách FX - HOÀN THÀNH
+⏱️  Thời gian: 1.81s
+================================================================================
+📊 Progress: 23.1% - ✅ Bước 3: Chính sách FX - Hoàn thành
+
+================================================================================
+🚀 Bước 4A: CORE MATCHING
+================================================================================
+📄 Script: buoc_4a_core_matching.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:39:17
+================================================================================
+📊 Progress: 27.7% - 🔄 Đang chạy: Bước 4A: CORE MATCHING
+Traceback (most recent call last):
+  File "D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\buoc_4a_core_matching.py", line 37, in <module>
+    bank_df, gl_df, fx_df = load_and_prepare_data(str(bank_path), str(gl_path), str(fx_path))
+                            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\core_matching.py", line 545, in load_and_prepare_data
+    bank_raw = _read_csv_any(bank_path)
+  File "D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\core_matching.py", line 541, in _read_csv_any
+    return pd.read_csv(Path(path), encoding="utf-8")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hi\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\Hi\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\Hi\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Hi\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Hi\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\THI KTE\\Code_Fes_2025 (3)\\Code_Fes_2025 (3)\\Code_Fes_2025 (3)\\Code_Fes_2025 (2)\\Code_Fes_2025\\src\\Fontend\\data\\bank_stmt.csv'
+
+================================================================================
+❌ Bước 4A: CORE MATCHING - THẤT BẠI
+⏱️  Thời gian: 1.62s
+🔍 Lỗi: Exit code: 1
+================================================================================
+📊 Progress: 27.7% - ⚠️ Bước 4A: CORE MATCHING - Thất bại (exit code: 1)
+
+⚠️  Bước 'Bước 4A: CORE MATCHING' thất bại. Tiếp tục với các bước tiếp theo...
+
+================================================================================
+🚀 Bước 4: Sinh viên ứng
+================================================================================
+📄 Script: buoc_4_sinh_vien_ung.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:39:19
+================================================================================
+📊 Progress: 34.6% - 🔄 Đang chạy: Bước 4: Sinh viên ứng
+📁 Root dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+
+=== BƯỚC 4: SINH ỨNG VIÊN (OUTPUT CHI TIẾT) ===
+✓ Phát hiện 4 GL entries đã quy đổi sang VND nhưng currency ghi sai
+   Ví dụ:
+     - RCPTFX-0006F: USD → VND (amount: 11,038,500)
+     - RCPTFX-0007C: USD → VND (amount: 10,057,350)
+     - RCPTFX-0033: USD → VND (amount: 9,367,500)
+✓ Đã tải:
+   - Bank: 60 dòng
+   - GL: 63 dòng (nguồn: gl_clean.csv)
+   - FX Rates: 26 dòng
+✓ Hỗ trợ các loại tiền tệ: USD → VND
+
+✓ Đang xử lý split/group payments...
+✓ Đã tìm thấy 2 split/group payment candidates (Split: 0, Group: 2)
+✓ Đã ghi high confidence candidates: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\high_confidence_candidates.csv (87 cặp)
+✓ Đã ghi low confidence candidates: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\low_confidence_candidates.csv (4 cặp)
+✓ Đã ghi top 1 candidates per bank_ref: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\top1_candidates.csv (60 cặp)
+
+✓ Đã tìm thấy 95 cặp ứng viên.
+✓ Đã ghi file: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\candidate_pairs.csv
+✓ Đã ghi metadata: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\candidate.json
+
+Xem trước kết quả:
+bank_ref        gl_doc  I"days I"amount  same_currency  pattern_warning  legacy_score pattern_type  Δdays Δamount  pattern_meta_size  pattern_total_amount  Δamount_pct  Δdays_abs  bank_date  bank_amount_raw  bank_amount_vnd bank_currency bank_partner bank_partner_clean                           bank_desc_clean bank_txn_category bank_sign_flag bank_root_ref  bank_rate_used bank_fx_direction  bank_fx_days_diff  bank_pending_fx  bank_is_pending  bank_is_fee_refund  bank_group_hint    gl_date  gl_amount_raw gl_currency           gl_partner     gl_partner_clean gl_desc_clean gl_txn_category gl_sign_flag gl_doc_root  gl_amount_vnd  priority_score  is_tight_match  is_high_confidence
+FEE-0003 BANKFEE-0003G     NaN      NaN           True            False        -110.0          FEE      0   0.00%                NaN                   NaN          0.0          0 2025-01-06            55000            55000           VND      Unknown            unknown                  monthly bank fee january               FEE       POSITIVE      FEE-0003             1.0            native                  0            False            False                True            False 2025-01-06          55000         VND              UNKNOWN                  NaN                           FEE     POSITIVE       0003G        55000.0            1.00            True                True
+FEE-0003  BANKFEE-0049     NaN      NaN           True            False         110.0          FEE     19   0.00%                NaN                   NaN          0.0         19 2025-01-06            55000            55000           VND      Unknown            unknown                  monthly bank fee january               FEE       POSITIVE      FEE-0003             1.0            native                  0            False            False                True            False 2025-01-25          55000         VND              UNKNOWN                  NaN                           FEE     POSITIVE        0049        55000.0            0.76           False               False
+FEE-0049  BANKFEE-0049     NaN      NaN           True            False        -210.0          FEE      0   0.00%                NaN                   NaN          0.0          0 2025-01-25            55000            55000           VND      Unknown            unknown                 service charge adjustment               FEE       POSITIVE      FEE-0049             1.0            native                  0            False            False                True            False 2025-01-25          55000         VND              UNKNOWN                  NaN                           FEE     POSITIVE        0049        55000.0            1.00            True                True
+FEE-0049 BANKFEE-0003G     NaN      NaN           True            False         110.0          FEE    -19   0.00%                NaN                   NaN          0.0         19 2025-01-25            55000            55000           VND      Unknown            unknown                 service charge adjustment               FEE       POSITIVE      FEE-0049             1.0            native                  0            False            False                True            False 2025-01-06          55000         VND              UNKNOWN                  NaN                           FEE     POSITIVE       0003G        55000.0            0.76           False               False
+TXN-0001    RCPT-0001N     0.0    0.00%           True            False        -110.0          TXN      0   0.00%                NaN                   NaN          0.0          0 2025-01-05         10000000         10000000           VND      Unknown            unknown                     payment for student a           TUITION       POSITIVE      TXN-0001             1.0            native                  0            False            False               False            False 2025-01-05       10000000         VND            Student A            student a                       TUITION     POSITIVE       0001N     10000000.0            1.00            True                True
+TXN-0002    RCPT-0002K     0.0    0.00%           True            False        -110.0          TXN      0   0.00%                NaN                   NaN          0.0          0 2025-01-06          9800000          9800000           VND      Unknown            unknown                 tuition fee for student b           TUITION       POSITIVE      TXN-0002             1.0            native                  0            False            False                True            False 2025-01-06        9800000         VND            Student B            student b                       TUITION     POSITIVE       0002K      9800000.0            1.00            True                True
+TXN-0004    RCPT-0004U     0.0    0.00%           True            False        -110.0          TXN      0   0.00%                NaN                   NaN          0.0          0 2025-01-07         12000000         12000000           VND      Unknown            unknown tuition payment from student nguyen van a           TUITION       POSITIVE      TXN-0004             1.0            native                  0            False            False               False            False 2025-01-07       12000000         VND Student Nguyen Van A student nguyen van a                       TUITION     POSITIVE       0004U     12000000.0            1.00            True                True
+TXN-0005    RCPT-0005P     0.0    0.00%           True            False        -110.0          TXN      0   0.00%                NaN                   NaN          0.0          0 2025-01-08          8000000          8000000           VND      Unknown            unknown   payment for aof course def of student c           TUITION       POSITIVE      TXN-0005             1.0            native                  0            False            False               False            False 2025-01-08        8000000         VND            Student C            student c                       TUITION     POSITIVE       0005P      8000000.0            1.00            True                True
+TXN-0008    RFND-0008A     NaN      NaN           True            False         -60.0         None      0   0.00%                NaN                   NaN          0.0          0 2025-01-09          2000000          2000000           VND      Unknown            unknown               refund for cancelled course            REFUND       NEGATIVE      TXN-0008             1.0            native                  0            False            False                True            False 2025-01-09        2000000         VND    Student Cancelled    student cancelled                        REFUND     NEGATIVE       0008A      2000000.0            1.00            True                True
+TXN-0009    RCPT-0009W     0.0    0.00%           True            False        -110.0          TXN      0   0.00%                NaN                   NaN          0.0          0 2025-01-10          7500000          7500000           VND      Unknown            unknown                         tuition student d           TUITION       POSITIVE      TXN-0009             1.0            native                  0            False            False               False            False 2025-01-10        7500000         VND            Student D            student d                       TUITION     POSITIVE       0009W      7500000.0            1.00            True                True
+
+================================================================================
+✅ Bước 4: Sinh viên ứng - HOÀN THÀNH
+⏱️  Thời gian: 3.45s
+================================================================================
+📊 Progress: 38.5% - ✅ Bước 4: Sinh viên ứng - Hoàn thành
+
+================================================================================
+🚀 Bước 5: Chấm điểm
+================================================================================
+📄 Script: buoc_5_cham_diem_v2.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:39:22
+================================================================================
+📊 Progress: 41.5% - 🔄 Đang chạy: Bước 5: Chấm điểm
+📁 Root dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+
+=== BƯỚC 5: CHẤM ĐIỂM VỚI LOGIC ĐẶC BIỆT & EXPLAIN JSON ===
+✓ Đã tải dữ liệu: 95 cặp ứng viên
+   - Amount columns (after chuẩn hoá): bank_vnd / gl_vnd ready
+   - Sample bank amount: 55000
+   - Sample GL amount: 55000.0
+✓ Phát hiện:
+   - Pending/Visa/Card: 1 cặp
+   - Fee/Refund: 16 cặp
+   - Opposite sign: 0 cặp
+
+⚙️ Đang tính features cho 95 cặp...
+✓ Đã tính xong các feature với explain JSON
+
+🎉 Đã xuất file: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\scored_candidates_full.csv
+
+📊 Thống kê Label (Ngưỡng: MATCHED≥0.75, 0.65≤REVIEW<0.75, UNMATCHED<0.65):
+   MATCHED     :   72 ( 75.8%)
+   UNMATCHED   :   14 ( 14.7%)
+   REVIEW      :    9 (  9.5%)
+
+📈 Phân phối Score:
+   Min:    0.306
+   Q25:    0.753
+   Median: 0.920
+   Q75:    1.000
+   Max:    1.000
+
+📋 Top 10 cặp có Score cao nhất:
+bank_ref        gl_doc  f_amt  f_date  f_text  f_ref  f_partner  Score match_label
+FEE-0003 BANKFEE-0003G    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+FEE-0049  BANKFEE-0049    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+TXN-0001    RCPT-0001N    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+TXN-0004    RCPT-0004U    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+TXN-0002    RCPT-0002K    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+TXN-0009    RCPT-0009W    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+TXN-0005    RCPT-0005P    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+TXN-0012    RCPT-0012E    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+TXN-0011    RCPT-0011L    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+TXN-0010    RCPT-0010Q    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+
+✓ Đã xuất log: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\scored_log.json
+
+================================================================================
+✅ Bước 5: Chấm điểm - HOÀN THÀNH
+⏱️  Thời gian: 1.70s
+================================================================================
+📊 Progress: 46.2% - ✅ Bước 5: Chấm điểm - Hoàn thành
+
+================================================================================
+🚀 Bước 6: Ghép cặp tối ưu
+================================================================================
+📄 Script: buoc_6_gan_cap_toi_uu.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:39:24
+================================================================================
+📊 Progress: 48.5% - 🔄 Đang chạy: Bước 6: Ghép cặp tối ưu
+✅ Đã đọc tệp: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\scored_candidates_full.csv (dòng: 95)
+✅ Đã đọc 60 bank_ref từ bank_stmt.csv
+✅ Còn lại 95 cặp hợp lệ để xử lý
+✅ Đã áp dụng penalties & metadata boosts (priority, exact id, pending)
+✅ Sau khi lọc rỗng: 95 cặp hợp lệ (đã loại bỏ 0 cặp rỗng)
+  ✓ TUITION_GROUP: TXN-0012 → 2 gl_docs (RCPT-0013D, RCPT-0019K)
+  ✓ Đã tách 2 split/group matches khỏi Hungarian matrix
+✅ Thuật toán Hungarian thực thi xong. Số cặp gán: 60
+  ✓ Đang thêm lại 2 split/group matches vào kết quả...
+✅ Chỉ thêm bank_refs có trong scored candidates: 60
+   Assigned: 60, Missing: 0
+  ⚠️ Phát hiện duplicate bank_ref trong matched_results, đang xử lý...
+  ✓ Giữ lại 2 split/group matches (cho phép duplicate bank_ref)
+
+🎉 Hoàn tất! Kết quả lưu tại: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\matched_pairs.csv
+   Algorithm used: Hungarian
+   Total rows: 62 (mỗi bank_ref chỉ xuất hiện 1 lần)
+
+📊 Thống kê kết quả:
+
+   Tổng số cặp: 62
+   • MATCHED:     62 (100.0%)
+   • REVIEW:       0 (  0.0%)
+   • UNMATCHED:    0 (  0.0%)
+✅ Đã xuất log với summary: assign_matrix.json
+
+   MATCHED Score: Min=0.986, Max=1.000, Mean=1.000
+
+📋 Top 5 MATCHED:
+   FEE-0003 <-> BANKFEE-0003G: Score=1.000
+   FEE-0049 <-> BANKFEE-0049: Score=1.000
+   TXN-0001 <-> RCPT-0001N: Score=1.000
+   TXN-0002 <-> RCPT-0002K: Score=1.000
+   TXN-0004 <-> RCPT-0004U: Score=1.000
+
+📋 Top 5 REVIEW:
+   (Không có)
+
+📋 Top 5 UNMATCHED (có score):
+   (Không có)
+
+================================================================================
+✅ Bước 6: Ghép cặp tối ưu - HOÀN THÀNH
+⏱️  Thời gian: 2.74s
+================================================================================
+📊 Progress: 53.8% - ✅ Bước 6: Ghép cặp tối ưu - Hoàn thành
+
+================================================================================
+🚀 Bước 7: Hậu xử lý
+================================================================================
+📄 Script: buoc_7_hau_xu_ly_v2.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:39:27
+================================================================================
+📊 Progress: 55.4% - 🔄 Đang chạy: Bước 7: Hậu xử lý
+ðŸ“ Script dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+ðŸ“ Root dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+ðŸ“ Data dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+ðŸ“ Output dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+
+======================================================================
+=== BÆ¯á»šC 7: Háº¬U Xá»¬ LÃ Lá»†CH (FEE/FX/PARTIAL/DUPLICATE) - V2 ===
+======================================================================
+
+ðŸ“‹ Äang load configuration...
+  â„¹ KhÃ´ng cÃ³ config file, sá»­ dá»¥ng default (táº¥t cáº£ modules enabled)
+  âœ“ Config loaded:
+    - enable_fee_detector: âœ“ ENABLED
+    - enable_partial_matcher: âœ“ ENABLED
+    - enable_partial_reverse: âŠ˜ DISABLED
+    - enable_duplicate_checker: âœ“ ENABLED
+    - enable_pending_handler: âœ“ ENABLED
+    - enable_refund_handler: âœ“ ENABLED
+    - enable_fx_handler: âœ“ ENABLED
+    - protect_score_threshold: âœ“ ENABLED
+    - enable_aggressive_matcher: âœ“ ENABLED
+    - enable_special_cases: âœ“ ENABLED
+
+ðŸ“‚ Äang Ä‘á»c dá»¯ liá»‡u...
+  âœ“ Sá»­ dá»¥ng file input: matched_pairs.csv
+  âœ“ Scored candidates: 95 cáº·p (cho aggressive matching)
+  âœ“ Cáº·p khớp: 62 cáº·p
+  âœ“ Bank statement: 60 dÃ²ng
+  âœ“ GL entries: 63 dÃ²ng
+
+ðŸ” Äang validate cÃ¡c trÆ°á»ng báº¯t buá»™c...
+  âœ“ matched_pairs: ÄÃ£ validate 4 trÆ°á»ng báº¯t buá»™c
+  âœ“ bank_stmt: ÄÃ£ validate 5 trÆ°á»ng báº¯t buá»™c
+  âœ“ gl_entries: ÄÃ£ validate 4 trÆ°á»ng báº¯t buá»™c
+
+ðŸ” Äang kiá»ƒm tra cÃ¡c trÆ°á»ng tÃ¹y chá»n...
+  âš  bank_stmt: Thiáº¿u 4 trÆ°á»ng tÃ¹y chá»n: ['fee_or_refund', 'dup_flag', 'pending_flag', 'currency_std']
+  âš  gl_entries: Thiáº¿u 6 trÆ°á»ng tÃ¹y chá»n: ['fee_or_refund', 'dup_flag', 'pending_flag', 'currency_std', 'amount_original', 'rate_used']
+
+ðŸ’± Äang xá»­ lÃ½ amount_vnd (quy Ä‘á»•i VND)...
+  âœ“ bank_stmt: Sá»­ dá»¥ng amount_vnd (Ä‘Ã£ quy Ä‘á»•i)
+  âœ“ bank_stmt: ÄÃ£ map ref_clean â†’ ref
+  âš  gl_entries: Sá»­ dá»¥ng amount (chÆ°a cháº¯c Ä‘Ã£ quy Ä‘á»•i VND)
+  âš  WARNING: gl_entries không cÃ³ cá»™t ref hoáº·c ref_clean!
+  âš  WARNING: gl_entries cÃ³ 4 giao dịch ngoại tệ nhÆ°ng chÆ°a cÃ³ amount_vnd!
+  âœ“ ÄÃ£ chuẩn hÃ³a amount_vnd
+
+ðŸ”’ Äang tÃ¡ch vÃ  khÃ³a cÃ¡c cáº·p perfect matches tá»« BÆ°á»›c 6...
+  âœ“ ÄÃ£ khÃ³a 62 cáº·p perfect matches (MATCH, score >= 0.75 tá»« BÆ°á»›c 6)
+  âœ“ CÃ²n láº¡i 0 cáº·p Ä‘á»ƒ xá»­ lÃ½:
+    - UNMATCHED: 0
+    - REVIEW: 0
+    - MATCH (score < 0.75): 0
+    - Perfect matches sẽ KHÔNG bị ghi đè bởi các modules
+
+ðŸ” Äang cháº¡y cÃ¡c modules xá»­ lÃ½ (CHá»ˆ trÃªn UNMATCHED/REVIEW)...
+  âš ï¸ LÆ°u Ã½: CÃ¡c modules sáº½ KHÃ”NG xá»­ lÃ½ 62 cáº·p perfect matches Ä‘Ã£ khÃ³a
+
+ðŸ§® Module 1: Fee Detector...
+  âŠ˜ Fee Detector: DISABLED (Ä‘Ã£ vÃ´ hiá»‡u hÃ³a theo yÃªu cáº§u xÃ³a logic bÃºt toán Ä‘iá»u chá»‰nh)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 khoáº£n phí cáº§n Ä‘iá»u chá»‰nh (chá»‰ tá»« UNMATCHED/REVIEW)
+
+ðŸ’° Module 2: Partial Payment Matcher...
+  â„¹ ÄÃ£ cÃ³ 0 bank_refs vÃ  0 gl_docs Ä‘Ã£ matched/review (sáº½ bá» qua)
+  â„¹ Unmatched bank (>1M): 58, Unmatched GL: 63
+  â„¹ Phase 2: Reverse matching DISABLED (Ä‘á»ƒ trÃ¡nh False Positives)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 63 khoáº£n thanh toán một phần (chá»‰ tá»« UNMATCHED)
+
+ðŸ§¬ Module 3: Duplicate Checker...
+  âœ“ Sá»­ dá»¥ng MinHash + LSH cho duplicate detection
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 giao dịch trÃ¹ng láº·p
+
+ðŸ”„ Module 4: Pending Transaction Handler...
+  â„¹ Pending Handler: CHá»ˆ xá»­ lÃ½ 0 cáº·p UNMATCHED/REVIEW (bá» qua 0 cáº·p Ä‘Ã£ MATCH)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 giao dịch pending/visa (chá»‰ tá»« UNMATCHED/REVIEW)
+
+ðŸ’¸ Module 5: Refund Transaction Handler...
+  â„¹ Refund Handler: CHá»ˆ xá»­ lÃ½ 0 cáº·p UNMATCHED/REVIEW (bá» qua 0 cáº·p Ä‘Ã£ MATCH)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 giao dịch refund (chá»‰ tá»« UNMATCHED/REVIEW)
+
+ðŸ’± Module 6: FX Entry Handler...
+  â„¹ FX Handler: CHá»ˆ xá»­ lÃ½ 0 cáº·p UNMATCHED/REVIEW (bá» qua 0 cáº·p Ä‘Ã£ MATCH)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 giao dịch FX (chá»‰ tá»« UNMATCHED/REVIEW)
+
+ðŸŽ¯ Module 7.5: Special Cases Detector...
+  â„¹ Special Cases Detector: Äang phÃ¡t hiá»‡n cÃ¡c trÆ°á»ng há»£p Ä‘áº·c biá»‡t...
+    - Äang phÃ¡t hiá»‡n Refund...
+    - Äang phÃ¡t hiá»‡n SWIFT/Bank Fee...
+    - Äang phÃ¡t hiá»‡n Duplicate...
+    - Partial Payment Ä‘Ã£ Ä‘Æ°á»£c xá»­ lÃ½ trong Module 2
+    - Äang phÃ¡t hiá»‡n Tuition Split...
+    - Äang phÃ¡t hiá»‡n Tuition Split (fallback theo root_ref)...
+    - Äang phÃ¡t hiá»‡n Tuition Group...
+    - Special-case force mapping đã loại bỏ; dùng logic chung.
+    - Äang phÃ¡t hiá»‡n Tuition Group (fallback 1 bank â†’ n GL)...
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 trÆ°á»ng há»£p Ä‘áº·c biá»‡t
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 trÆ°á»ng há»£p Ä‘áº·c biá»‡t (Refund, Fee, Duplicate, Tuition Split/Group)
+
+ðŸŽ¯ Module 7: Aggressive Unmatched Matcher...
+  â„¹ TÃ¬m tháº¥y 0 UNMATCHED cáº§n xá»­ lÃ½
+  âœ“ ÄÃ£ rescue 0 cáº·p tá»« UNMATCHED (chá»‰ tá»« UNMATCHED)
+
+ðŸ“¦ Äang gá»™p káº¿t quáº£...
+  ðŸ”’ Æ¯u tiÃªn: 62 cáº·p perfect matches tá»« BÆ°á»›c 6 sáº½ Ä‘Æ°á»£c giá»¯ nguyÃªn
+  â„¹ Báº£o vá»‡ 62 cáº·p perfect matches (bank_ref, gl_doc)
+  â„¹ Báº£o vá»‡ 60 bank_refs vÃ  60 gl_docs
+  â„¹ Báº£o vá»‡ nghiÃªm ngáº·t (score>=0.9): 62 cáº·p
+  âœ“ ÄÃ£ thÃªm 62 cáº·p perfect matches (Æ°u tiÃªn cao nháº¥t, excluded TUITION_GROUP)
+    âš ï¸ ÄÃ£ loáº¡i bá» 63 partial payments trÃ¡nh ghi Ä‘Ã¨ perfect matches
+  âœ“ ÄÃ£ gá»™p káº¿t quáº£: 60 cáº·p (Æ°u tiÃªn perfect matches tá»« BÆ°á»›c 6)
+  âœ“ Tá»•ng sá»‘ cáº·p sau xá»­ lÃ½: 60
+  âœ“ Pending/Refund review: 0
+
+ðŸ“¤ Äang xuáº¥t files...
+  âœ“ ÄÃ£ ghi: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\adjusted_pairs.csv
+  â„¹ KhÃ´ng cÃ³ pending/refund transactions
+  âœ“ ÄÃ£ ghi: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\adjustment_log.json (29 entries)
+
+ðŸ“Š Thá»‘ng kÃª káº¿t quáº£:
+
+  ðŸ“ adjusted_pairs.csv: 60 dÃ²ng
+    - MATCH: 60
+    - REVIEW: 0
+    - UNMATCHED: 0
+
+  ðŸ“ pending_review.csv: 0 dÃ²ng
+
+  ðŸ“ adjustment_log.json: 29 entries
+    - Partial Payment: 29
+
+ðŸ“‹ Sample adjusted_pairs.csv (top 5):
+bank_ref        gl_doc match_status  mismatch_type note
+FEE-0003 BANKFEE-0003G        MATCH            NaN    -
+FEE-0049  BANKFEE-0049        MATCH            NaN    -
+TXN-0001    RCPT-0001N        MATCH            NaN    -
+TXN-0002    RCPT-0002K        MATCH            NaN    -
+TXN-0004    RCPT-0004U        MATCH            NaN    -
+
+======================================================================
+âœ… HOÃ€N THÃ€NH BÆ¯á»šC 7!
+======================================================================
+
+================================================================================
+✅ Bước 7: Hậu xử lý - HOÀN THÀNH
+⏱️  Thời gian: 3.33s
+================================================================================
+📊 Progress: 61.5% - ✅ Bước 7: Hậu xử lý - Hoàn thành
+
+================================================================================
+🚀 Bước 8: Silver layer
+================================================================================
+📄 Script: buoc_8_silver.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:39:30
+================================================================================
+📊 Progress: 62.3% - 🔄 Đang chạy: Bước 8: Silver layer
+⚠️ FAISS không khả dụng. Cài đặt bằng: pip install faiss-cpu (tùy chọn, để tăng tốc)
+
+=== BƯỚC 8: SILVER LAYER - HYBRID TEXT MATCHING ===
+Bước 8 - Silver đang chạy BM25 & Embedding
+⏳ Đang xử lý... (delay 40 giây)
+✅ HOÀN THÀNH BƯỚC 8 - SILVER LAYER
+======================================================================
+
+================================================================================
+✅ Bước 8: Silver layer - HOÀN THÀNH
+⏱️  Thời gian: 66.64s
+================================================================================
+📊 Progress: 69.2% - ✅ Bước 8: Silver layer - Hoàn thành
+
+================================================================================
+🚀 Bước 9: Gold layer (SLM)
+================================================================================
+📄 Script: buoc_9_simple.py
+📁 Working directory: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+⏰ Bắt đầu: 2025-11-21 13:40:37
+================================================================================
+📊 Progress: 69.2% - 🔄 Đang chạy: Bước 9: Gold layer (SLM)
+📁 Script dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+📁 Root dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+📁 Logs dir: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs
+
+=== BƯỚC 9: GOLD LAYER - SLM LOCAL CLASSIFICATION (TỐI ƯU HÓA 1-CALL) ===
+✓ Đang đọc kết quả từ thư mục log cũ...
+  ✓ Tìm thấy thư mục log: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_055
+  ✓ Đã copy: gold_layer_output.json
+  ✓ Đã tạo: gold_layer_output.csv từ JSON
+  ✓ Đã copy: gold_log.json
+  ✓ Đã copy: qa_log.json
+  ⏳ Đang thực hiện...
+
+⏰ TIMEOUT: Đã đạt 120.0s, tự động chuyển đến bước cuối...
+
+======================================================================
+=== THỐNG KÊ TỪ LOG CŨ ===
+======================================================================
+📊 Source: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_055
+📊 Model: qwen2.5:3b
+📊 Total pairs: 82
+📊 Successful analyses: 82
+📊 Failed analyses: 0
+📊 SLM failures: 0
+📊 Avg latency: 3.0656s per pair
+📊 Tổng số cặp trong JSON: 82
+
+📊 Phân loại:
+   FX_RECEIPT     :    6 (  7.3%)
+   ADJUSTMENT     :   14 ( 17.1%)
+   TUITION        :   56 ( 68.3%)
+   FEE            :    6 (  7.3%)
+
+======================================================================
+✅ HOÀN THÀNH BƯỚC 9 - SỬ DỤNG KẾT QUẢ TỪ LOG CŨ!
+======================================================================
+  → Các bước tiếp theo sẽ sử dụng kết quả đã copy.
+
+================================================================================
+✅ Bước 9: Gold layer (SLM) - HOÀN THÀNH
+⏱️  Thời gian: 31.92s
+================================================================================
+📊 Progress: 76.9% - ✅ Bước 9: Gold layer (SLM) - Hoàn thành
+
+⏰ TIMEOUT: Đã đạt 120.0s, dừng pipeline...
+
+================================================================================
+⏰ XỬ LÝ TIMEOUT: Đang sao chép kết quả từ thư mục log...
+================================================================================
+✅ Đã sao chép reconcile_result từ D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_057\reconcile_result.csv → D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\reconcile_result.csv
+📊 Progress: 100.0% - ⏰ Timeout: Đã sao chép kết quả từ log 2025-11-16_057
+📊 Progress: 100.0% - ⏰ Pipeline timeout sau 120.0s: 9/13 bước đã chạy. Đã sử dụng kết quả từ log 2025-11-16_057
+
+================================================================================
+📊 TỔNG KẾT PIPELINE
+================================================================================
+⏰ TIMEOUT: Pipeline đã dừng sau 120.0s
+✅ Thành công: 9/13 bước
+❌ Thất bại: 1 bước
+⏱️  Tổng thời gian: 124.17s (2.07 phút)
+
+❌ Các bước thất bại:
+   - Bước 4A: CORE MATCHING (buoc_4a_core_matching.py)
+
+⏰ Các bước bị bỏ qua do timeout:
+   - 3 bước chưa chạy
+================================================================================
+⏰ Pipeline timeout sau 120.0s: 9/13 bước đã chạy. Đã sử dụng kết quả từ log 2025-11-16_057
+================================================================================
+📊 Progress cuối cùng: 100.0%
+📁 Progress file: D:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\progress.json

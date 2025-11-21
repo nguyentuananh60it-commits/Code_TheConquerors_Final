@@ -1,0 +1,1162 @@
+=== PIPELINE STARTED ===
+Time: 2025-11-16 05:37:30
+Python: python
+Script: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\run_full_pipeline.py
+Working Dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+=======================
+
+
+================================================================================
+ðŸ”¥ CHáº Y TOÃ€N Bá»˜ PIPELINE Tá»ª BÆ¯á»šC 1 Äáº¾N BÆ¯á»šC 12 (AUDIT & MONITORING)
+================================================================================
+ðŸ“ ThÆ° má»¥c script: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+ðŸ“ ThÆ° má»¥c root: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+ðŸ“ ThÆ° má»¥c output: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:31
+================================================================================
+ðŸ“Š Progress: 0.0% - ðŸš€ Khá»Ÿi Ä‘á»™ng pipeline...
+
+================================================================================
+ðŸš€ Bước 1: Phân tích dữ liệu
+================================================================================
+ðŸ“„ Script: Buoc1_phan_tich_du_lieu.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:31
+================================================================================
+ðŸ“Š Progress: 6.9% - ðŸ”„ Äang cháº¡y: Bước 1: Phân tích dữ liệu
+================================================================================
+BƯỚC 1: TẢI DỮ LIỆU & CHUẨN HOÁ
+================================================================================
+📁 Script dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+📁 Root dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+✓ bank_stmt.csv: 88 dòng
+✓ gl_entries.csv: 90 dòng
+✓ fx_rates.csv: 11 dòng
+✓ Input Hash: bafef807
+✓ Nhận diện tiền tệ từ fx_rates.csv: ['EUR', 'USD', 'VND']
+✓ Báo cáo DQ đã lưu: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\DQ_report.csv
+
+BẢNG KPI:
+------------------------------------------------------------
+Data Completeness (%)              :   99.07%
+Currency Consistency (%)           :  100.00%
+Negative Rate (%)                  :    7.87%
+Pending Flag (%)                   :    3.41%
+✓ File audit đã lưu: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\DQ_audit.json
+
+Vẽ biểu đồ...
+✓ Biểu đồ tròn loại giao dịch: {'Học phí': 55, 'Thanh toán khác': 15, 'Khác': 10, 'Phí ngân hàng': 6, 'Hoàn tiền': 2}
+✓ Biểu đồ tròn tiền tệ: {'VND': 47, 'USD': 27, 'EUR': 14}
+✓ Biểu đồ đã được tạo thành công.
+
+================================================================================
+PHÂN TÍCH HOÀN TẤT
+================================================================================
+Hash đầu vào: bafef807
+Các file output được lưu tại thư mục: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+ - DQ_report.csv
+ - DQ_audit.json
+ - amount_histogram.png
+ - txn_timeline.png
+ - txn_type_pie_chart.png
+ - currency_pie_chart.png
+ - cumulative_zigzag.png
+
+================================================================================
+âœ… Bước 1: Phân tích dữ liệu - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 5.17s
+================================================================================
+ðŸ“Š Progress: 7.7% - âœ… Bước 1: Phân tích dữ liệu - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 2: Chuẩn hóa dữ liệu
+================================================================================
+ðŸ“„ Script: buoc_2_chuan_hoa_du_lieu.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:36
+================================================================================
+ðŸ“Š Progress: 13.8% - ðŸ”„ Äang cháº¡y: Bước 2: Chuẩn hóa dữ liệu
+==========================================================================================
+BƯỚC 2: CHUẨN HÓA MÔ TẢ & TRÍCH 'REF' (PHIÊN BẢN SỬA)
+==========================================================================================
+📁 Data dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+
+✓ Đang tải dữ liệu...
+✓ Đã tải 88 dòng bank_stmt, 90 dòng gl_entries
+
+✓ Đang chuẩn hóa dữ liệu...
+✓ Đang chuẩn hóa cột txn_date...
+✓ Đã chuẩn hóa 88/88 ngày thành công
+✓ Tất cả ngày đã được chuẩn hóa thành công
+✓ Đang chuẩn hóa GL entries...
+✓ Đã lưu file chuẩn hóa: output/bank_clean.csv
+✓ Đã lưu file chuẩn hóa: output/gl_clean.csv
+
+✓ Ghi audit log...
+✓ Audit log đã lưu: output/clean_audit.json
+{
+  "run_id": "2025-11-16_clean11",
+  "input_file": "bank_stmt.csv",
+  "input_hash": "5b630b92",
+  "total_rows": 88,
+  "ref_extracted": 88,
+  "chars_removed": 0,
+  "transliteration_applied": 0,
+  "ner_classified": 85,
+  "model_version": "SLM_v1.0_local",
+  "pipeline_stage": "Gold_B2_Normalize",
+  "created_at": "2025-11-16T11:37:37.069382"
+}
+
+📊 Tổng giao dịch: 88
+📊 Phân bố loại tiền:
+currency
+VND    47
+USD    27
+EUR    14
+📊 Phân loại giao dịch (NER):
+txn_type_ner
+payment    70
+refund      8
+fee         7
+other       3
+
+📋 Mẫu dữ liệu đầu tiên:
+  txn_date  amount  amount_abs sign_flag currency ref_clean root_ref txn_category partner partner_clean                   desc_clean                 desc_no_accent suffix_type txn_type_ner                                                                          explain_note
+2025-03-01 8500000     8500000  POSITIVE      VND   TXN-01A  TXN-01A      TUITION Unknown       unknown aof tuition fee nguyen van a AOF TUITION FEE - Nguyen Van A           -      payment transliterated + lowercase + keep_ascii + ref_detect + ner_classify + date_normalized
+2025-03-02 9000000     9000000  POSITIVE      VND   TXN-02B  TXN-02B      TUITION Unknown       unknown     aof tuition fee le thi b     AOF TUITION FEE - Le Thi B           -      payment transliterated + lowercase + keep_ascii + ref_detect + ner_classify + date_normalized
+2025-03-03 -150000      150000  NEGATIVE      VND    FEE-01   FEE-01          FEE Unknown       unknown         bank fee monthly mar           BANK FEE MONTHLY MAR           -          fee transliterated + lowercase + keep_ascii + ref_detect + ner_classify + date_normalized
+
+✅ HOÀN THÀNH BƯỚC 2 – SỬA LỖI (transliteration trước khi strip, fix date parsing)
+
+================================================================================
+âœ… Bước 2: Chuẩn hóa dữ liệu - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 0.74s
+================================================================================
+ðŸ“Š Progress: 15.4% - âœ… Bước 2: Chuẩn hóa dữ liệu - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 3: Chính sách FX
+================================================================================
+ðŸ“„ Script: buoc_3_chinh_sach_fx.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:37
+================================================================================
+ðŸ“Š Progress: 20.8% - ðŸ”„ Äang cháº¡y: Bước 3: Chính sách FX
+📁 Data dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+================================================================================
+BƯỚC 3: CHÍNH SÁCH FX (USD/EUR→VND) — nearest-rate
+================================================================================
+
+✓ Đang tải dữ liệu...
+✓ Đã đọc 88 dòng từ file giao dịch
+✓ Đã đọc 11 dòng từ fx_rates.csv
+
+================================================================================
+BƯỚC 1: CHUẨN BỊ DỮ LIỆU TỶ GIÁ
+================================================================================
+✓ Khoảng tỷ giá: 2025-01-01 → 2025-05-31
+✓ USD_VND: 24,500 → 24,700
+✓ EUR_VND: 26,800 → 27,300
+
+================================================================================
+BƯỚC 2: QUY ĐỔI USD/EUR → VND
+================================================================================
+✓ Phát hiện các loại tiền tệ: VND, USD, EUR
+✓ Đã quy đổi 27 giao dịch USD → VND
+  - Pending FX: 26 giao dịch
+✓ Đã quy đổi 14 giao dịch EUR → VND
+  - Pending FX: 14 giao dịch
+
+✓ Tổng kết:
+  - Tổng giao dịch: 88
+  - VND: 47
+  - USD: 27
+  - EUR: 14
+  - Pending FX: 40
+  - Forward fallback: 22
+  - Missing FX rate: 0
+
+================================================================================
+BƯỚC 3: TẠO FILE OUTPUT
+================================================================================
+✓ Đã lưu: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\bank_fx.csv
+
+================================================================================
+TẠO FILE FX_POLICY_LOG.JSON
+================================================================================
+✓ File FX policy log đã lưu: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\fx_policy_log.json
+
+Nội dung fx_policy_log.json:
+{
+  "run_id": "2025-11-16_fx11",
+  "input_hash": "fb2774e",
+  "total_rows": 88,
+  "fx_rows": 41,
+  "vnd_rows": 47,
+  "usd_converted": 27,
+  "eur_converted": 14,
+  "pending_fx_count": 40,
+  "forward_fallback_count": 22,
+  "missing_rate_count": 0,
+  "fx_dates_used": [
+    "2025-02-28",
+    "2025-03-15",
+    "2025-03-31",
+    "2025-04-15",
+    "2025-04-30",
+    "2025-05-15",
+    "2025-05-31"
+  ],
+  "fx_rate_range": {
+    "USD_VND": {
+      "min": 24500.0,
+      "max": 24700.0,
+      "avg": 24600.0
+    },
+    "EUR_VND": {
+      "min": 26800.0,
+      "max": 27300.0,
+      "avg": 27050.0
+    }
+  },
+  "pending_fx_reason": "use nearest available rate (either before or after txn_date)",
+  "created_at": "2025-11-16T11:37:38.001174"
+}
+
+================================================================================
+MẪU DỮ LIỆU ĐẦU RA
+================================================================================
+  txn_date  amount_original  amount_abs sign_flag currency  ref_clean   root_ref txn_category partner partner_clean                        desc_clean  rate_used fx_direction fx_days_diff  amount_vnd  flag_FX  pending_fx  fx_fallback_forward                                                                                    fx_explain
+2025-03-01          8500000     8500000  POSITIVE      VND    TXN-01A    TXN-01A      TUITION Unknown       unknown      aof tuition fee nguyen van a        1.0       native            0     8500000    False       False                False                                                                    VND - no conversion needed
+2025-03-02          9000000     9000000  POSITIVE      VND    TXN-02B    TXN-02B      TUITION Unknown       unknown          aof tuition fee le thi b        1.0       native            0     9000000    False       False                False                                                                    VND - no conversion needed
+2025-03-03          -150000      150000  NEGATIVE      VND     FEE-01     FEE-01          FEE Unknown       unknown              bank fee monthly mar        1.0       native            0     -150000    False       False                False                                                                    VND - no conversion needed
+2025-03-04             8575        8575  POSITIVE      USD USDTXN-03C USDTXN-03C   FX_RECEIPT Unknown       unknown incoming usd payment amazon batch    24580.0     backward            4   210773500    False        True                False USD→VND @ 24,580 on 2025-02-28 (pending: no official rate on 2025-03-04) [backward] | Δdays=4
+2025-03-05          7350000     7350000  POSITIVE      VND    TXN-04D    TXN-04D      TUITION Unknown       unknown       aof tuition fee pham quoc d        1.0       native            0     7350000    False       False                False                                                                    VND - no conversion needed
+
+================================================================================
+BƯỚC 4: MẪU DỮ LIỆU FX
+================================================================================
+
+📊 Giao dịch FX (10 dòng đầu):
+  txn_date  amount_original currency  rate_used  amount_vnd  pending_fx
+2025-03-04             8575      USD    24580.0   210773500        True
+2025-03-06             1200      USD    24580.0    29496000        True
+2025-03-10              200      EUR    27050.0     5410000        True
+2025-03-12              250      EUR    27050.0     6762500        True
+2025-03-14             4902      USD    24600.0   120589200        True
+2025-03-17              800      USD    24600.0    19680000        True
+2025-03-21              200      EUR    27050.0     5410000        True
+2025-03-24            19600      USD    24620.0   482552000        True
+2025-03-27             7350      USD    24620.0   180957000        True
+2025-03-28            13550      EUR    27100.0   367205000        True
+
+📊 FX Explain (3 dòng đầu):
+  1. USD→VND @ 24,580 on 2025-02-28 (pending: no official rate on 2025-03-04) [backward] | Δdays=4
+  2. USD→VND @ 24,580 on 2025-02-28 (pending: no official rate on 2025-03-06) [backward] | Δdays=6
+  3. EUR→VND @ 27,050 on 2025-03-15 (pending: no official rate on 2025-03-10) [forward] | Δdays=5
+
+================================================================================
+BƯỚC 5: THỐNG KÊ
+================================================================================
+
+📊 Phân bố theo loại tiền tệ:
+  - VND: 47 (53.4%)
+  - USD: 27 (30.7%)
+  - EUR: 14 (15.9%)
+
+📊 Giao dịch USD:
+  - Tổng USD: 177,733.00
+  - Tổng VND: 4,380,099,960
+  - Tỷ giá trung bình: 24,642
+  - Tỷ giá min: 24,580
+  - Tỷ giá max: 24,700
+  - Pending FX: 26
+
+📊 Giao dịch EUR:
+  - Tổng EUR: 101,400.00
+  - Tổng VND: 2,755,619,500
+  - Tỷ giá trung bình: 27,161
+  - Tỷ giá min: 27,050
+  - Tỷ giá max: 27,300
+  - Pending FX: 14
+
+📊 Giao dịch có chênh lệch tỷ giá >0.6%: 3
+📊 Giao dịch pending FX (không có tỷ giá chính thức): 40
+
+⚠️ Danh sách giao dịch pending FX:
+  txn_date currency  amount_original  rate_used                                                                                    fx_explain
+2025-03-04      USD             8575    24580.0 USD→VND @ 24,580 on 2025-02-28 (pending: no official rate on 2025-03-04) [backward] | Δdays=4
+2025-03-06      USD             1200    24580.0 USD→VND @ 24,580 on 2025-02-28 (pending: no official rate on 2025-03-06) [backward] | Δdays=6
+2025-03-10      EUR              200    27050.0  EUR→VND @ 27,050 on 2025-03-15 (pending: no official rate on 2025-03-10) [forward] | Δdays=5
+2025-03-12      EUR              250    27050.0  EUR→VND @ 27,050 on 2025-03-15 (pending: no official rate on 2025-03-12) [forward] | Δdays=3
+2025-03-14      USD             4902    24600.0  USD→VND @ 24,600 on 2025-03-15 (pending: no official rate on 2025-03-14) [forward] | Δdays=1
+
+================================================================================
+✓ BƯỚC 3 HOÀN TẤT!
+================================================================================
+
+File output:
+  - C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output/bank_fx.csv
+  - C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output/fx_policy_log.json
+
+================================================================================
+âœ… Bước 3: Chính sách FX - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 0.91s
+================================================================================
+ðŸ“Š Progress: 23.1% - âœ… Bước 3: Chính sách FX - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 4A: CORE MATCHING
+================================================================================
+ðŸ“„ Script: buoc_4a_core_matching.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:38
+================================================================================
+ðŸ“Š Progress: 27.7% - ðŸ”„ Äang cháº¡y: Bước 4A: CORE MATCHING
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\buoc_4a_core_matching.py", line 37, in <module>
+    bank_df, gl_df, fx_df = load_and_prepare_data(str(bank_path), str(gl_path), str(fx_path))
+                            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\core_matching.py", line 545, in load_and_prepare_data
+    bank_raw = _read_csv_any(bank_path)
+  File "C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\core_matching.py", line 541, in _read_csv_any
+    return pd.read_csv(Path(path), encoding="utf-8")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\THI KTE\\Code_Fes_2025 (3)\\Code_Fes_2025 (3)\\Code_Fes_2025 (3)\\Code_Fes_2025 (2)\\Code_Fes_2025\\src\\Fontend\\data\\bank_stmt.csv'
+
+================================================================================
+âŒ Bước 4A: CORE MATCHING - THáº¤T Báº I
+â±ï¸  Thá»i gian: 0.83s
+ðŸ“ Lá»—i: Exit code: 1
+================================================================================
+ðŸ“Š Progress: 27.7% - âš ï¸ Bước 4A: CORE MATCHING - Tháº¥t báº¡i (exit code: 1)
+
+âš ï¸  BÆ°á»›c 'Bước 4A: CORE MATCHING' tháº¥t báº¡i. Tiáº¿p tá»¥c vá»›i cÃ¡c bÆ°á»›c tiáº¿p theo...
+
+================================================================================
+ðŸš€ Bước 4: Sinh viên ứng
+================================================================================
+ðŸ“„ Script: buoc_4_sinh_vien_ung.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:38
+================================================================================
+ðŸ“Š Progress: 34.6% - ðŸ”„ Äang cháº¡y: Bước 4: Sinh viên ứng
+📁 Root dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+
+=== BƯỚC 4: SINH ỨNG VIÊN (OUTPUT CHI TIẾT) ===
+✓ Đã tải:
+   - Bank: 88 dòng
+   - GL: 90 dòng (nguồn: gl_clean.csv)
+   - FX Rates: 11 dòng
+✓ Hỗ trợ các loại tiền tệ: USD, EUR → VND
+
+✓ Đang xử lý split/group payments...
+✓ Đã tìm thấy 19 split/group payment candidates (Split: 18, Group: 1)
+ℹ️ Giữ lại 4 ứng viên split/group với Δamount_pct cao để xử lý đặc biệt
+✓ Đã ghi high confidence candidates: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\high_confidence_candidates.csv (127 cặp)
+✓ Đã ghi low confidence candidates: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\low_confidence_candidates.csv (35 cặp)
+✓ Đã ghi top 1 candidates per bank_ref: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\top1_candidates.csv (84 cặp)
+
+✓ Đã tìm thấy 234 cặp ứng viên.
+✓ Đã ghi file: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\candidate_pairs.csv
+✓ Đã ghi metadata: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\candidate.json
+
+Xem trước kết quả:
+  bank_ref     gl_doc  I"days I"amount  same_currency  pattern_warning  legacy_score pattern_type  Δdays Δamount  pattern_meta_size  pattern_total_amount  Δamount_pct  Δdays_abs  bank_date  bank_amount_raw  bank_amount_vnd bank_currency bank_partner bank_partner_clean                        bank_desc_clean bank_txn_category bank_sign_flag bank_root_ref  bank_rate_used bank_fx_direction  bank_fx_days_diff  bank_pending_fx  bank_is_pending  bank_is_fee_refund  bank_group_hint    gl_date  gl_amount_raw gl_currency    gl_partner gl_partner_clean gl_desc_clean gl_txn_category gl_sign_flag gl_doc_root  gl_amount_vnd  priority_score  is_tight_match  is_high_confidence
+EURTXN-08H RCPTFX-H10     NaN      NaN           True            False       -108.15       EURTXN      0   0.18%                NaN                   NaN         0.18          0 2025-03-10          5410000          5410000           EUR      Unknown            unknown     incoming eur payment paypal payout        FX_RECEIPT       POSITIVE    EURTXN-08H         27050.0           forward                  5             True            False               False            False 2025-03-10        5400000         VND Paypal Europe    paypal europe                    FX_RECEIPT     POSITIVE          10      5400000.0          1.0000            True                True
+EURTXN-08H RCPTFX-H21     NaN      NaN           True            False         32.76       EURTXN     11   0.28%                NaN                   NaN         0.28         11 2025-03-10          5410000          5410000           EUR      Unknown            unknown     incoming eur payment paypal payout        FX_RECEIPT       POSITIVE    EURTXN-08H         27050.0           forward                  5             True            False               False            False 2025-03-21        5425000         VND       Uber Bv          uber bv                    FX_RECEIPT     POSITIVE          21      5425000.0          0.7765           False               False
+EURTXN-08H RCPTFX-H12     NaN      NaN           True            False        118.52       EURTXN      2  19.85%                NaN                   NaN        19.85          2 2025-03-10          5410000          5410000           EUR      Unknown            unknown     incoming eur payment paypal payout        FX_RECEIPT       POSITIVE    EURTXN-08H         27050.0           forward                  5             True            False               False            False 2025-03-12        6750000         VND         Apple            apple                    FX_RECEIPT     POSITIVE          12      6750000.0          0.7719           False               False
+EURTXN-10J RCPTFX-H12     NaN      NaN           True            False       -108.15       EURTXN      0   0.18%                NaN                   NaN         0.18          0 2025-03-12          6762500          6762500           EUR      Unknown            unknown                 refund eur apple store        FX_RECEIPT       POSITIVE    EURTXN-10J         27050.0           forward                  3             True            False                True            False 2025-03-12        6750000         VND         Apple            apple                    FX_RECEIPT     POSITIVE          12      6750000.0          1.0000            True                True
+EURTXN-10J RCPTFX-H21     NaN      NaN           True            False        217.78       EURTXN      9  19.78%                NaN                   NaN        19.78          9 2025-03-12          6762500          6762500           EUR      Unknown            unknown                 refund eur apple store        FX_RECEIPT       POSITIVE    EURTXN-10J         27050.0           forward                  3             True            False                True            False 2025-03-21        5425000         VND       Uber Bv          uber bv                    FX_RECEIPT     POSITIVE          21      5425000.0          0.5627           False               False
+EURTXN-18R RCPTFX-H21     NaN      NaN           True            False       -107.24       EURTXN      0   0.28%                NaN                   NaN         0.28          0 2025-03-21          5410000          5410000           EUR      Unknown            unknown       incoming eur payment uber refund        FX_RECEIPT       POSITIVE    EURTXN-18R         27050.0          backward                  6             True            False                True            False 2025-03-21        5425000         VND       Uber Bv          uber bv                    FX_RECEIPT     POSITIVE          21      5425000.0          1.0000            True                True
+EURTXN-18R RCPTFX-H10     NaN      NaN           True            False         31.85       EURTXN    -11   0.18%                NaN                   NaN         0.18         11 2025-03-21          5410000          5410000           EUR      Unknown            unknown       incoming eur payment uber refund        FX_RECEIPT       POSITIVE    EURTXN-18R         27050.0          backward                  6             True            False                True            False 2025-03-10        5400000         VND Paypal Europe    paypal europe                    FX_RECEIPT     POSITIVE          10      5400000.0          0.7778           False               False
+EURTXN-18R RCPTFX-H12     NaN      NaN           True            False        218.52       EURTXN     -9  19.85%                NaN                   NaN        19.85          9 2025-03-21          5410000          5410000           EUR      Unknown            unknown       incoming eur payment uber refund        FX_RECEIPT       POSITIVE    EURTXN-18R         27050.0          backward                  6             True            False                True            False 2025-03-12        6750000         VND         Apple            apple                    FX_RECEIPT     POSITIVE          12      6750000.0          0.5619           False               False
+EURTXN-25Y RCPTFX-H29     NaN      NaN           True            False          2.88       EURTXN      1   9.29%                NaN                   NaN         9.29          1 2025-03-28        367205000        367205000           EUR      Unknown            unknown incoming eur tuition refund dinh hai n        FX_RECEIPT       POSITIVE    EURTXN-25Y         27100.0           forward                  3             True            False                True            False 2025-03-29      333100000         VND    Dinh Hai N       dinh hai n                    FX_RECEIPT     POSITIVE          29    333100000.0          0.9339           False                True
+EURTXN-25Y RCPTFX-H52     NaN      NaN           True            False        216.51       EURTXN     25   3.65%                NaN                   NaN         3.65         25 2025-03-28        367205000        367205000           EUR      Unknown            unknown incoming eur tuition refund dinh hai n        FX_RECEIPT       POSITIVE    EURTXN-25Y         27100.0           forward                  3             True            False                True            False 2025-04-22      353800000         VND    Tuition Ss       tuition ss                    FX_RECEIPT     POSITIVE          52    353800000.0          0.7344           False               False
+
+================================================================================
+âœ… Bước 4: Sinh viên ứng - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 1.87s
+================================================================================
+ðŸ“Š Progress: 38.5% - âœ… Bước 4: Sinh viên ứng - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 5: Chấm điểm
+================================================================================
+ðŸ“„ Script: buoc_5_cham_diem_v2.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:40
+================================================================================
+ðŸ“Š Progress: 41.5% - ðŸ”„ Äang cháº¡y: Bước 5: Chấm điểm
+📁 Root dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+
+=== BƯỚC 5: CHẤM ĐIỂM VỚI LOGIC ĐẶC BIỆT & EXPLAIN JSON ===
+✓ Đã tải dữ liệu: 234 cặp ứng viên
+   - Amount columns (after chuẩn hoá): bank_vnd / gl_vnd ready
+   - Sample bank amount: 5410000
+   - Sample GL amount: 5400000.0
+✓ Phát hiện:
+   - Pending/Visa/Card: 4 cặp
+   - Fee/Refund: 150 cặp
+   - Opposite sign: 19 cặp
+
+⚙️ Đang tính features cho 234 cặp...
+✓ Đã tính xong các feature với explain JSON
+
+🎉 Đã xuất file: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\scored_candidates_full.csv
+
+📊 Thống kê Label (Ngưỡng: MATCHED≥0.75, 0.65≤REVIEW<0.75, UNMATCHED<0.65):
+   UNMATCHED   :  118 ( 50.4%)
+   MATCHED     :   83 ( 35.5%)
+   REVIEW      :   33 ( 14.1%)
+
+📈 Phân phối Score:
+   Min:    0.200
+   Q25:    0.405
+   Median: 0.635
+   Q75:    0.944
+   Max:    1.000
+
+📋 Top 10 cặp có Score cao nhất:
+   bank_ref     gl_doc  f_amt  f_date  f_text  f_ref  f_partner  Score match_label
+EURTXN-38LL RCPTFX-H43    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+      FE-04    ADJ-H39    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+      FE-06    ADJ-H50    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+    TXN-07G   RCPT-H09    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+    TXN-13M   RCPT-H15    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+    TXN-09I   RCPT-H11    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+    TXN-22V   RCPT-H25    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+    TXN-20T   RCPT-H23    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+    TXN-19S   RCPT-H22    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+    TXN-16P   RCPT-H19    1.0     1.0     1.0    1.0        1.0    1.0     MATCHED
+
+✓ Đã xuất log: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\scored_log.json
+
+================================================================================
+âœ… Bước 5: Chấm điểm - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 0.99s
+================================================================================
+ðŸ“Š Progress: 46.2% - âœ… Bước 5: Chấm điểm - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 6: Ghép cặp tối ưu
+================================================================================
+ðŸ“„ Script: buoc_6_gan_cap_toi_uu.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:41
+================================================================================
+ðŸ“Š Progress: 48.5% - ðŸ”„ Äang cháº¡y: Bước 6: Ghép cặp tối ưu
+✅ Đã đọc tệp: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\scored_candidates_full.csv (dòng: 234)
+✅ Đã đọc 87 bank_ref từ bank_stmt.csv
+✅ Còn lại 234 cặp hợp lệ để xử lý
+✅ Đã áp dụng penalties & metadata boosts (priority, exact id, pending)
+✅ Sau khi lọc rỗng: 234 cặp hợp lệ (đã loại bỏ 0 cặp rỗng)
+  ✓ TUITION_SPLIT: 2 bank_refs (TXN-83B, TXN-83A) → RCPT-H83
+  ✓ Đã tách 2 split/group matches khỏi Hungarian matrix
+✅ Thuật toán Hungarian thực thi xong. Số cặp gán: 82
+  ✓ Đang thêm lại 2 split/group matches vào kết quả...
+✅ Chỉ thêm bank_refs có trong scored candidates: 82
+   Assigned: 84, Missing: 0
+
+🎉 Hoàn tất! Kết quả lưu tại: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\matched_pairs.csv
+   Algorithm used: Hungarian
+   Total rows: 84 (mỗi bank_ref chỉ xuất hiện 1 lần)
+
+📊 Thống kê kết quả:
+
+   Tổng số cặp: 84
+   • MATCHED:     79 ( 94.0%)
+   • REVIEW:       0 (  0.0%)
+   • UNMATCHED:    5 (  6.0%)
+✅ Đã xuất log với summary: assign_matrix.json
+
+   MATCHED Score: Min=0.807, Max=1.000, Mean=0.994
+
+📋 Top 5 MATCHED:
+   EURTXN-08H <-> RCPTFX-H10: Score=1.000
+   EURTXN-10J <-> RCPTFX-H12: Score=1.000
+   EURTXN-18R <-> RCPTFX-H21: Score=1.000
+   EURTXN-38LL <-> RCPTFX-H43: Score=1.000
+   EURTXN-43QQ <-> RCPTFX-H49: Score=1.000
+
+📋 Top 5 REVIEW:
+   (Không có)
+
+📋 Top 5 UNMATCHED (có score):
+
+================================================================================
+âœ… Bước 6: Ghép cặp tối ưu - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 1.82s
+================================================================================
+ðŸ“Š Progress: 53.8% - âœ… Bước 6: Ghép cặp tối ưu - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 7: Hậu xử lý
+================================================================================
+ðŸ“„ Script: buoc_7_hau_xu_ly_v2.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:43
+================================================================================
+ðŸ“Š Progress: 55.4% - ðŸ”„ Äang cháº¡y: Bước 7: Hậu xử lý
+ðŸ“ Script dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+ðŸ“ Root dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+ðŸ“ Data dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+ðŸ“ Output dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+
+======================================================================
+=== BÆ¯á»šC 7: Háº¬U Xá»¬ LÃ Lá»†CH (FEE/FX/PARTIAL/DUPLICATE) - V2 ===
+======================================================================
+
+ðŸ“‹ Äang load configuration...
+  â„¹ KhÃ´ng cÃ³ config file, sá»­ dá»¥ng default (táº¥t cáº£ modules enabled)
+  âœ“ Config loaded:
+    - enable_fee_detector: âœ“ ENABLED
+    - enable_partial_matcher: âœ“ ENABLED
+    - enable_partial_reverse: âŠ˜ DISABLED
+    - enable_duplicate_checker: âœ“ ENABLED
+    - enable_pending_handler: âœ“ ENABLED
+    - enable_refund_handler: âœ“ ENABLED
+    - enable_fx_handler: âœ“ ENABLED
+    - protect_score_threshold: âœ“ ENABLED
+    - enable_aggressive_matcher: âœ“ ENABLED
+    - enable_special_cases: âœ“ ENABLED
+
+ðŸ“‚ Äang Ä‘á»c dá»¯ liá»‡u...
+  âœ“ Sá»­ dá»¥ng file input: matched_pairs.csv
+  âœ“ Scored candidates: 234 cáº·p (cho aggressive matching)
+  âœ“ Cáº·p khớp: 84 cáº·p
+  âœ“ Bank statement: 88 dÃ²ng
+  âœ“ GL entries: 90 dÃ²ng
+
+ðŸ” Äang validate cÃ¡c trÆ°á»ng báº¯t buá»™c...
+  âœ“ matched_pairs: ÄÃ£ validate 4 trÆ°á»ng báº¯t buá»™c
+  âœ“ bank_stmt: ÄÃ£ validate 5 trÆ°á»ng báº¯t buá»™c
+  âœ“ gl_entries: ÄÃ£ validate 4 trÆ°á»ng báº¯t buá»™c
+
+ðŸ” Äang kiá»ƒm tra cÃ¡c trÆ°á»ng tÃ¹y chá»n...
+  âš  bank_stmt: Thiáº¿u 4 trÆ°á»ng tÃ¹y chá»n: ['fee_or_refund', 'dup_flag', 'pending_flag', 'currency_std']
+  âš  gl_entries: Thiáº¿u 6 trÆ°á»ng tÃ¹y chá»n: ['fee_or_refund', 'dup_flag', 'pending_flag', 'currency_std', 'amount_original', 'rate_used']
+
+ðŸ’± Äang xá»­ lÃ½ amount_vnd (quy Ä‘á»•i VND)...
+  âœ“ bank_stmt: Sá»­ dá»¥ng amount_vnd (Ä‘Ã£ quy Ä‘á»•i)
+  âœ“ bank_stmt: ÄÃ£ map ref_clean â†’ ref
+  âš  gl_entries: Sá»­ dá»¥ng amount (chÆ°a cháº¯c Ä‘Ã£ quy Ä‘á»•i VND)
+  âš  WARNING: gl_entries không cÃ³ cá»™t ref hoáº·c ref_clean!
+  âœ“ ÄÃ£ chuẩn hÃ³a amount_vnd
+
+ðŸ”’ Äang tÃ¡ch vÃ  khÃ³a cÃ¡c cáº·p perfect matches tá»« BÆ°á»›c 6...
+  âœ“ ÄÃ£ khÃ³a 79 cáº·p perfect matches (MATCH, score >= 0.75 tá»« BÆ°á»›c 6)
+  âœ“ CÃ²n láº¡i 5 cáº·p Ä‘á»ƒ xá»­ lÃ½:
+    - UNMATCHED: 5
+    - REVIEW: 0
+    - MATCH (score < 0.75): 0
+    - Perfect matches sẽ KHÔNG bị ghi đè bởi các modules
+
+ðŸ” Äang cháº¡y cÃ¡c modules xá»­ lÃ½ (CHá»ˆ trÃªn UNMATCHED/REVIEW)...
+  âš ï¸ LÆ°u Ã½: CÃ¡c modules sáº½ KHÃ”NG xá»­ lÃ½ 79 cáº·p perfect matches Ä‘Ã£ khÃ³a
+
+ðŸ§® Module 1: Fee Detector...
+  âŠ˜ Fee Detector: DISABLED (Ä‘Ã£ vÃ´ hiá»‡u hÃ³a theo yÃªu cáº§u xÃ³a logic bÃºt toán Ä‘iá»u chá»‰nh)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 khoáº£n phí cáº§n Ä‘iá»u chá»‰nh (chá»‰ tá»« UNMATCHED/REVIEW)
+
+ðŸ’° Module 2: Partial Payment Matcher...
+  â„¹ ÄÃ£ cÃ³ 0 bank_refs vÃ  0 gl_docs Ä‘Ã£ matched/review (sáº½ bá» qua)
+  â„¹ Unmatched bank (>1M): 79, Unmatched GL: 90
+  â„¹ Phase 2: Reverse matching DISABLED (Ä‘á»ƒ trÃ¡nh False Positives)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 63 khoáº£n thanh toán một phần (chá»‰ tá»« UNMATCHED)
+
+ðŸ§¬ Module 3: Duplicate Checker...
+  âš  KhÃ´ng cÃ³ datasketch, sá»­ dá»¥ng phÆ°Æ¡ng phÃ¡p Ä‘Æ¡n giáº£n
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 giao dịch trÃ¹ng láº·p
+
+ðŸ”„ Module 4: Pending Transaction Handler...
+  â„¹ Pending Handler: CHá»ˆ xá»­ lÃ½ 5 cáº·p UNMATCHED/REVIEW (bá» qua 0 cáº·p Ä‘Ã£ MATCH)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 1 giao dịch pending/visa (chá»‰ tá»« UNMATCHED/REVIEW)
+
+ðŸ’¸ Module 5: Refund Transaction Handler...
+  â„¹ Refund Handler: CHá»ˆ xá»­ lÃ½ 5 cáº·p UNMATCHED/REVIEW (bá» qua 0 cáº·p Ä‘Ã£ MATCH)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 0 giao dịch refund (chá»‰ tá»« UNMATCHED/REVIEW)
+
+ðŸ’± Module 6: FX Entry Handler...
+  â„¹ FX Handler: CHá»ˆ xá»­ lÃ½ 5 cáº·p UNMATCHED/REVIEW (bá» qua 0 cáº·p Ä‘Ã£ MATCH)
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 1 giao dịch FX (chá»‰ tá»« UNMATCHED/REVIEW)
+
+ðŸŽ¯ Module 7.5: Special Cases Detector...
+  â„¹ Special Cases Detector: Äang phÃ¡t hiá»‡n cÃ¡c trÆ°á»ng há»£p Ä‘áº·c biá»‡t...
+    - Äang phÃ¡t hiá»‡n Refund...
+    - Äang phÃ¡t hiá»‡n SWIFT/Bank Fee...
+    - Äang phÃ¡t hiá»‡n Duplicate...
+    - Partial Payment Ä‘Ã£ Ä‘Æ°á»£c xá»­ lÃ½ trong Module 2
+    - Äang phÃ¡t hiá»‡n Tuition Split...
+    - Äang phÃ¡t hiá»‡n Tuition Split (fallback theo root_ref)...
+    - Äang phÃ¡t hiá»‡n Tuition Group...
+    - Special-case force mapping đã loại bỏ; dùng logic chung.
+    - Äang phÃ¡t hiá»‡n Tuition Group (fallback 1 bank â†’ n GL)...
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 4 trÆ°á»ng há»£p Ä‘áº·c biá»‡t
+  âœ“ ÄÃ£ phÃ¡t hiá»‡n 4 trÆ°á»ng há»£p Ä‘áº·c biá»‡t (Refund, Fee, Duplicate, Tuition Split/Group)
+
+ðŸŽ¯ Module 7: Aggressive Unmatched Matcher...
+  â„¹ TÃ¬m tháº¥y 5 UNMATCHED cáº§n xá»­ lÃ½
+  âœ“ Rescued 2 pairs from UNMATCHED
+  âœ“ ÄÃ£ rescue 2 cáº·p tá»« UNMATCHED (chá»‰ tá»« UNMATCHED)
+
+ðŸ“¦ Äang gá»™p káº¿t quáº£...
+  ðŸ”’ Æ¯u tiÃªn: 79 cáº·p perfect matches tá»« BÆ°á»›c 6 sáº½ Ä‘Æ°á»£c giá»¯ nguyÃªn
+  â„¹ Báº£o vá»‡ 79 cáº·p perfect matches (bank_ref, gl_doc)
+  â„¹ Báº£o vá»‡ 79 bank_refs vÃ  78 gl_docs
+  â„¹ Báº£o vá»‡ nghiÃªm ngáº·t (score>=0.9): 77 cáº·p
+  âœ“ ÄÃ£ thÃªm 78 cáº·p perfect matches (Æ°u tiÃªn cao nháº¥t, excluded TUITION_GROUP)
+  âœ“ ÄÃ£ thÃªm 1 cáº·p UNMATCHED/REVIEW chÆ°a Ä‘Æ°á»£c xá»­ lÃ½ bá»Ÿi modules
+    âš ï¸ ÄÃ£ loáº¡i bá» 61 partial payments trÃ¡nh ghi Ä‘Ã¨ perfect matches
+  âœ“ ÄÃ£ gá»™p káº¿t quáº£: 85 cáº·p (Æ°u tiÃªn perfect matches tá»« BÆ°á»›c 6)
+  âœ“ Tá»•ng sá»‘ cáº·p sau xá»­ lÃ½: 85
+  âœ“ Pending/Refund review: 1
+
+ðŸ“¤ Äang xuáº¥t files...
+  âœ“ ÄÃ£ ghi: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\adjusted_pairs.csv
+  âœ“ ÄÃ£ ghi: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\pending_review.csv
+  âœ“ ÄÃ£ ghi: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\adjustment_log.json (36 entries)
+
+ðŸ“Š Thá»‘ng kÃª káº¿t quáº£:
+
+  ðŸ“ adjusted_pairs.csv: 85 dÃ²ng
+    - MATCH: 84
+    - REVIEW: 0
+    - UNMATCHED: 1
+
+  ðŸ“ pending_review.csv: 1 dÃ²ng
+    - Visa: 1
+
+  ðŸ“ adjustment_log.json: 36 entries
+    - Partial Payment: 30
+    - Visa: 1
+    - FX Entry: 1
+    - Tuition Split: 1
+    - Tuition Group: 1
+    - Near Match: 2
+
+ðŸ“‹ Sample adjusted_pairs.csv (top 5):
+    bank_ref     gl_doc match_status   mismatch_type                                                                note
+USDTXN-57EE1 RCPTFX-H37        MATCH Partial Payment Partial: 2 GL parts (total 199,200,000 â‰ˆ 199,376,100, diff 0.09%)
+USDTXN-65MM1 RCPTFX-H37        MATCH Partial Payment Partial: 2 GL parts (total 199,200,000 â‰ˆ 199,537,800, diff 0.17%)
+     TXN-84A   RCPT-H84        MATCH   Tuition Group         Tuition Group fallback: 1 bank â†’ multiple GL (diff 0.00%)
+     TXN-84A   RCPT-H85        MATCH   Tuition Group         Tuition Group fallback: 1 bank â†’ multiple GL (diff 0.00%)
+     TXN-83A   RCPT-H83        MATCH   Tuition Split       Tuition Split (root TXN-83): 2 bank â†’ RCPT-H83 (diff 0.00%)
+
+ðŸ“‹ Sample pending_review.csv (top 5):
+   bank_ref  gl_doc match_status mismatch_type                                   note
+USDTXN-32FF ADJ-H03       REVIEW          Visa Visa transaction - needs manual review
+
+======================================================================
+âœ… HOÃ€N THÃ€NH BÆ¯á»šC 7!
+======================================================================
+
+================================================================================
+âœ… Bước 7: Hậu xử lý - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 1.11s
+================================================================================
+ðŸ“Š Progress: 61.5% - âœ… Bước 7: Hậu xử lý - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 8: Silver layer
+================================================================================
+ðŸ“„ Script: buoc_8_silver.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:37:44
+================================================================================
+ðŸ“Š Progress: 62.3% - ðŸ”„ Äang cháº¡y: Bước 8: Silver layer
+
+=== BƯỚC 8: SILVER LAYER - HYBRID TEXT MATCHING ===
+✓ Đang kiểm tra cache...
+  → Cache không hợp lệ hoặc chưa có, sẽ xử lý dữ liệu mới...
+✓ Đang tải dữ liệu...
+  ℹ UNMATCHED: 6 bank, 10 GL
+  ℹ MATCHED: 81 bank, 80 GL
+  ℹ Total bank_refs trong bank_df: 88
+  ℹ Total bank_refs đã matched: 81
+  ℹ Total bank_refs unmatched: 6
+✓ Dữ liệu chưa khớp: 6 bank vs 10 GL
+
+✓ Đang tải mô hình embedding...
+  → Chế độ: OFFLINE (chỉ dùng cache, không kết nối internet)
+  → Thử load model chính từ cache: intfloat/multilingual-e5-small...
+  → Model có trong cache, đang load từ cache (OFFLINE MODE)...
+  ✓ Đã load intfloat/multilingual-e5-small từ cache thành công (dim: 384)
+  ✓ Đã load model chính: intfloat/multilingual-e5-small
+
+✓ Đang load mô hình fallback từ cache: sentence-transformers/all-MiniLM-L6-v2...
+  → Model có trong cache, đang load từ cache (OFFLINE MODE)...
+  ✓ Đã load sentence-transformers/all-MiniLM-L6-v2 từ cache thành công (dim: 384)
+  ✓ Đã load fallback model: sentence-transformers/all-MiniLM-L6-v2
+  → Đang tính BM25 scores (raw + normalized)...
+... Đang tính điểm BM25 ...
+  ✓ BM25 scores: Min=0.0000, Max=1.8871, Mean=0.0412
+  → BM25 normalized stats: min=0.0000, max=1.0000, mean=0.0219
+  → BM25 raw stats: min=0.0000, max=1.8871
+... Đang tính Embedding (sử dụng intfloat/multilingual-e5-small) ...
+  → Đang tải embeddings từ cache...
+  ✓ Đã tải embeddings từ cache (shape: (6, 384), (10, 384))
+  ℹ️ Corpus nhỏ (10), sử dụng numpy dot product
+... Đang kiểm tra mô tả nhiễu và áp dụng fallback MiniLM ...
+  ✓ Fallback MiniLM used: 4/6 queries
+
+✓ Đang tính hybrid scores với adaptive weights (vectorized)...
+  ✓ Adaptive weights used: 6/6 queries
+  ✓ Avg latency: 0.0138s per query
+
+✓ Đang tải ground truth...
+  ⚠️ Không đọc được answer_key: 'utf-8' codec can't decode byte 0xa1 in position 11: invalid start byte
+  ✓ Đã load 81 ground truth từ adjusted_pairs.csv
+✓ Đang xử lý 6 queries...
+  ℹ Recall@3 before (từ Bước 7): 0.00% (0/6)
+
+✓ Đang lưu kết quả...
+  ✓ Đã ghi: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\silver_candidates.csv
+  ✓ Đã ghi: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\textmatch_log.json
+  ✓ Đã ghi: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\silver_log.json
+
+======================================================================
+=== THỐNG KÊ KẾT QUẢ ===
+======================================================================
+
+📊 Tổng số cặp ứng viên: 18
+📊 Số lượng bank refs (UNMATCHED rescored): 6
+📊 Điểm f_text trung bình: 0.5776
+📊 Điểm BM25 trung bình: 0.0729
+📊 Điểm Embedding trung bình: 0.7459
+
+📈 Recall@3 (sau Silver Layer): 0.00%
+📈 Recall@3 (trước - Bước 7): 0.00%
+📈 Tăng: +0.0%
+
+✅ Trong ground truth: 0/0
+✅ Adaptive weights used: 6/6
+✅ MiniLM fallback used: 4/6
+✅ Alias suggestions: 7
+
+🎯 Model đang dùng: intfloat/multilingual-e5-small
+🎯 Fallback: sentence-transformers/all-MiniLM-L6-v2
+🎯 Avg latency: 0.0138s/query
+
+======================================================================
+=== MẪU KẾT QUẢ (TOP 10) ===
+======================================================================
+   bank_ref     gl_doc  f_text  bm25_score  embed_score  Rank                                           reason_flag
+EURTXN-33GG RCPTFX-H36  0.7646      0.3115       0.9156     1 HIGH_SIMILARITY|STRONG_SEMANTIC_MATCH|SPECIAL_KEYWORD
+EURTXN-33GG RCPTFX-H68  0.7145      0.0000       0.9527     2                 STRONG_SEMANTIC_MATCH|SPECIAL_KEYWORD
+EURTXN-33GG RCPTFX-H64  0.7050      0.0000       0.9400     3                 STRONG_SEMANTIC_MATCH|SPECIAL_KEYWORD
+   PEND-01A    ADJ-H01  0.4333      0.0000       0.5777     1                                       SPECIAL_KEYWORD
+   PEND-01A    ADJ-H02  0.4257      0.0000       0.5676     2                                       SPECIAL_KEYWORD
+   PEND-01A RCPTFX-H36  0.4235      0.0000       0.5647     3                                       SPECIAL_KEYWORD
+   PEND-02B    ADJ-H01  0.4922      0.0000       0.6563     1                                       SPECIAL_KEYWORD
+   PEND-02B    ADJ-H02  0.4777      0.0000       0.6370     2                                       SPECIAL_KEYWORD
+   PEND-02B RCPTFX-H36  0.4343      0.0000       0.5790     3                                       SPECIAL_KEYWORD
+   PEND-03C    ADJ-H01  0.5448      0.0000       0.7264     1                 STRONG_SEMANTIC_MATCH|SPECIAL_KEYWORD
+
+======================================================================
+=== ALIAS SUGGESTIONS (TOP 5) ===
+======================================================================
+1. "USD REFUND FEE - VISA" ≈ "-" (similarity: 0.914)
+2. "AOF TUITION FEE - Phan Bao GG" ≈ "Visa Refund" (similarity: 0.916)
+3. "AOF TUITION FEE - Phan Bao GG" ≈ "Tuition GG1" (similarity: 0.953)
+4. "AOF TUITION FEE - Phan Bao GG" ≈ "Tuition DD1" (similarity: 0.940)
+5. "USD TUITION REFUND - GG1" ≈ "Visa Refund" (similarity: 0.942)
+
+======================================================================
+✅ HOÀN THÀNH BƯỚC 8!
+======================================================================
+
+================================================================================
+âœ… Bước 8: Silver layer - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 18.72s
+================================================================================
+ðŸ“Š Progress: 69.2% - âœ… Bước 8: Silver layer - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 9: Gold layer (SLM)
+================================================================================
+ðŸ“„ Script: buoc_9_simple.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:38:03
+================================================================================
+ðŸ“Š Progress: 69.2% - ðŸ”„ Äang cháº¡y: Bước 9: Gold layer (SLM)
+📁 Script dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+📁 Root dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+
+=== BƯỚC 9: GOLD LAYER - SLM LOCAL CLASSIFICATION (TỐI ƯU HÓA 1-CALL) ===
+
+✓ Đang kiểm tra cache...
+  → Input checksum: c0248fc38789ed4c...
+  → Output file exists: False
+  → Log file exists: True
+    ⚠️ Output file không tồn tại: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\gold_layer_output.csv
+  → Cache không hợp lệ hoặc chưa có, sẽ xử lý dữ liệu mới...
+
+✓ Kiểm tra Ollama server và model...
+✅ Model qwen2.5:3b đã có sẵn
+✅ Ollama đang chạy với model: qwen2.5:3b (JSON Mode: OK)
+✓ Đang đọc dữ liệu...
+   - Sau khi lọc: 85 cặp có đầy đủ bank_ref và gl_doc
+✓ Đã đọc:
+   - 88 giao dịch từ bank_fx.csv
+   - 90 bút toán từ gl_entries.csv
+   - 85 cặp từ adjusted_pairs.csv
+   - 82 cặp sẽ xử lý (có đầy đủ bank_ref và gl_doc)
+   - Các cột có sẵn: ['bank_ref', 'gl_doc', 'match_score', 'match_status', 'mismatch_type', 'note', 'match_type', 'explanation', '_priority']...
+   - Sample bank_ref: EURTXN-08H
+   - Sample gl_doc: RCPTFX-H10
+   - Phân bố theo status:
+     + MATCH: 81 cặp
+     + UNMATCHED: 1 cặp
+   - Tổng số cặp sẽ xử lý qua SLM: 82 cặp
+
+✓ Bắt đầu phân loại và sinh explanation (ASYNC - 20 requests đồng thời)...
+🚀 Đang xử lý 82 requests (batch size: 10, concurrent: 25)...
+Processing:   0%|                                                          | 0/82 [00:00<?, ?pair/s]Processing:  12%|█████▉                                           | 10/82 [00:33<04:02,  3.37s/pair]Processing:  12%|██▎                | 10/82 [00:33<04:02,  3.37s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  24%|████▋              | 20/82 [01:03<03:14,  3.14s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  24%|████▋              | 20/82 [01:03<03:14,  3.14s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  37%|██████▉            | 30/82 [01:31<02:36,  3.01s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  37%|██████▉            | 30/82 [01:31<02:36,  3.01s/pair, Speed=0.3 req/s, Batch=0.4/s]Processing:  49%|█████████▎         | 40/82 [02:01<02:04,  2.97s/pair, Speed=0.3 req/s, Batch=0.4/s]Processing:  49%|█████████▎         | 40/82 [02:01<02:04,  2.97s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  61%|███████████▌       | 50/82 [02:29<01:33,  2.93s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  61%|███████████▌       | 50/82 [02:29<01:33,  2.93s/pair, Speed=0.3 req/s, Batch=0.4/s]Processing:  73%|█████████████▉     | 60/82 [02:59<01:04,  2.94s/pair, Speed=0.3 req/s, Batch=0.4/s]Processing:  73%|█████████████▉     | 60/82 [02:59<01:04,  2.94s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  85%|████████████████▏  | 70/82 [03:31<00:36,  3.04s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  85%|████████████████▏  | 70/82 [03:31<00:36,  3.04s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  98%|██████████████████▌| 80/82 [04:04<00:06,  3.13s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing:  98%|██████████████████▌| 80/82 [04:04<00:06,  3.13s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing: 100%|███████████████████| 82/82 [04:10<00:00,  3.09s/pair, Speed=0.3 req/s, Batch=0.3/s]Processing: 100%|███████████████████| 82/82 [04:10<00:00,  3.09s/pair, Speed=0.3 req/s, Batch=0.4/s]Processing: 100%|███████████████████| 82/82 [04:10<00:00,  3.05s/pair, Speed=0.3 req/s, Batch=0.4/s]
+
+✓ Đã lưu 82 kết quả vào C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\gold_layer_output.json
+✓ Đã lưu CSV vào C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\gold_layer_output.csv
+✓ Đã lưu log vào C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\gold_log.json
+✓ Đã lưu QA log vào C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\qa_log.json
+
+======================================================================
+=== THỐNG KÊ PHÂN LOẠI ===
+======================================================================
+   TUITION        :   55 ( 67.1%)
+   ADJUSTMENT     :   12 ( 14.6%)
+   FX_RECEIPT     :    8 (  9.8%)
+   FEE            :    7 (  8.5%)
+
+📊 Tổng số cặp phân loại: 82
+📊 Thành công: 82
+📊 Thất bại (lỗi code/data): 0
+📊 SLM failures (JSON/Call): 0
+📊 Avg latency: 3.0527s per pair
+📊 Total time: 250.84s
+📊 Using SLM: Yes (ASYNC - 20 concurrent)
+📊 Explanation sources:
+   - Từ SLM: 82 (100.0%)
+   - Từ fallback (keyword matching): 0 (0.0%)
+
+======================================================================
+=== THỐNG KÊ QA STATUS (Rule-based) ===
+======================================================================
+   MATCH          :   71 ( 86.6%)
+   UNMATCHED      :    9 ( 11.0%)
+   REVIEW         :    2 (  2.4%)
+
+======================================================================
+=== MẪU KẾT QUẢ (TOP 5) ===
+======================================================================
+
+1. EURTXN-08H → RCPTFX-H10
+   Type: FX_RECEIPT
+   Score: 1.0000
+   Status: MATCH
+   Explanation: EUR Paypal payout: quy đổi theo 27,050, số tiền khớp 100%, lệch ngày 1 ngày → khớp chính xác. Điểm khớp 1.00: mô tả và số tiền khớp hoàn toàn.
+   Partner: Paypal Europe → Paypal
+
+2. EURTXN-10J → RCPTFX-H12
+   Type: ADJUSTMENT
+   Score: 1.0000
+   Status: MATCH
+   Explanation: EUR refund Apple: số tiền và mô tả khớp hoàn toàn, quy đổi tỷ giá chính xác theo 27,050.0; không có chênh lệch ngày.
+
+3. EURTXN-18R → RCPTFX-H21
+   Type: ADJUSTMENT
+   Score: 1.0000
+   Status: MATCH
+   Explanation: EUR refund: số tiền khớp 100%, mô tả trùng khớp 'incoming eur payment uber refund', chênh lệch tỷ giá nhẹ nhưng vẫn trong ngưỡng chấp nhận được.
+   Partner: Uber BV → Uber
+
+4. EURTXN-25Y → RCPTFX-H29
+   Type: ADJUSTMENT
+   Score: 0.9339
+   Status: UNMATCHED
+   Explanation: EUR refund: số tiền và mô tả khớp hoàn toàn, lệch tỷ giá nhẹ trong ngưỡng; không cần kiểm tra chứng từ.
+
+5. EURTXN-38LL → RCPTFX-H43
+   Type: TUITION
+   Score: 1.0000
+   Status: MATCH
+   Explanation: Học phí Nguyễn Văn A: số tiền và mô tả trùng khớp 100%, cộng ngày giao dịch, lệch tỷ giá nhẹ nhưng vẫn trong ngưỡng 0.3%. Điểm khớp 0.99: khớp chính xác theo mô tả và người nộp.
+
+======================================================================
+✅ HOÀN THÀNH BƯỚC 9 - TỐI ƯU HÓA ASYNC (20 concurrent requests)!
+======================================================================
+
+================================================================================
+âœ… Bước 9: Gold layer (SLM) - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 252.22s
+================================================================================
+ðŸ“Š Progress: 76.9% - âœ… Bước 9: Gold layer (SLM) - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 10: KPI
+================================================================================
+ðŸ“„ Script: buoc_10_KPI.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:42:15
+================================================================================
+  - Removed stale file: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\gold_layer_output.csv
+ðŸ“Š Progress: 76.2% - ðŸ”„ Äang cháº¡y: Bước 10: KPI
+📁 Script dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src
+📁 Root dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+
+======================================================================
+=== BƯỚC 10: KPI & ĐO LƯỜNG (bao gồm GHÉP bởi Gold Layer) ===
+======================================================================
+
+✓ Đang đọc dữ liệu...
+  - 85 cặp từ adjusted_pairs.csv
+  - 18 cặp từ silver_candidates.csv
+  - 82 cặp từ gold_layer_output.json
+  - 82 QA entries từ qa_log.json
+  - 85 ground truth từ answer_key_sample.csv
+  - Baseline KPI từ kpi_baseline.json
+  ✓ Đã lưu adjusted_pairs_with_gold.csv (added: 0, updated: 0)
+  ✓ Gold augmentation: added=0, updated=0
+
+✓ Tính Core Metrics...
+  - Auto-match rate: 98.82% (84/85)
+  - Precision: 96.43% (TP=81, FP=3)
+  - Recall: 93.10% (TP=81, FN=6)
+  - False Positive Rate: 3.57%
+  - Latency (500 rows): 2.30s (estimated)
+
+✓ Tính Silver Metrics...
+  - Matched pairs (Recall@3=1.0): 82/85
+  - Unmatched pairs (from silver): 6/85
+  - Recall@3 (overall): 96.47% (88/85 covered)
+  - Candidate Diversity: 3.00 candidates/transaction
+
+✓ Tính Gold Metrics...
+  - Acceptance Rate: 90.00% (estimated, 2 REVIEW cases)
+  - Explanation Consistency: 39.02% (32/82)
+  - QA Answer Accuracy: 0.00% (0/82)
+
+✓ Tính Operational Metrics...
+  - Throughput: 217.39 transactions/sec (estimated)
+
+✓ Tính Automation Health Score...
+  - Automation Health Score: 95.70%
+
+✓ Tính Δ-Change KPI...
+
+BẢNG SO SÁNH HIỆU SUẤT TRƯỚC-SAU:
+----------------------------------------------------------------------------------------------------
+Metric                      Baseline    Current   Δ-Change        % Đánh giá            
+----------------------------------------------------------------------------------------------------
+Auto-match rate                0.894      0.988     +0.094   +10.5% ✨ Cải thiện rõ rệt & Đạt KPI
+Precision                      0.974      0.964     -0.009    -1.0% ℹ️ Ổn định          
+Recall                         0.861      0.931     +0.071    +8.2% ✅ Cải thiện & Đạt KPI
+False Positive Rate            0.026      0.036     +0.009   +35.7% ℹ️ Ổn định          
+Latency_500rows                2.300      2.300     +0.000    +0.0% ℹ️ Ổn định          
+Recall@3                       0.894      0.965     +0.071    +7.9% ✅ Cải thiện & Đạt KPI
+Candidate Diversity            3.000      3.000     +0.000    +0.0% ℹ️ Ổn định          
+Acceptance Rate                0.900      0.900     +0.000    +0.0% ℹ️ Ổn định          
+Explanation Consistency        1.000      0.390     -0.610   -61.0% ⚠️ Cần cải thiện    
+QA Answer Accuracy             0.000      0.000     +0.000    +0.0% ⚠️ Cần cải thiện    
+Throughput                   217.390    217.390     +0.000    +0.0% ℹ️ Ổn định          
+----------------------------------------------------------------------------------------------------
+
+PHÂN TÍCH TÁC ĐỘNG:
+
+✨ Cải thiện đáng kể:
+  • Auto-match rate: Sau khi áp dụng hybrid BM25 + embedding
+  • Recall: Tăng nhờ mở rộng text matching patterns
+  • Recall@3: Cải tiến tokenizer + stemming
+
+⚠️ Cần tập trung cải thiện:
+  • Explanation Consistency: Chưa đạt KPI mục tiêu (0.95)
+  • QA Answer Accuracy: Chưa đạt KPI mục tiêu (0.9)
+
+✓ Lưu kết quả...
+  - Đã lưu C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\kpi_log.csv
+  - Đã lưu C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\kpi_delta.csv
+  - Đã lưu C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\kpi_summary.json
+
+======================================================================
+=== TỔNG KẾT KPI ===
+======================================================================
+
+🎯 Automation Health Score: 95.70%
+
+📊 Tổng số KPI: 14
+   ✅ Đạt: 10 (71.4%)
+   ⚠️ Chưa đạt: 4 (28.6%)
+   ✅ Auto-match rate: 98.82%
+   ✅ Recall@3: 96.47%
+   ✅ Acceptance Rate: 90.00%
+
+======================================================================
+✅ HOÀN THÀNH BƯỚC 10 - KPI & ĐO LƯỜNG (với Gold augmentation)!
+======================================================================
+
+================================================================================
+âœ… Bước 10: KPI - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 1.01s
+================================================================================
+ðŸ“Š Progress: 84.6% - âœ… Bước 10: KPI - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 11: Tổng hợp kết quả & Validation
+================================================================================
+ðŸ“„ Script: buoc_11_tong_hop_ket_qua_v2.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:42:16
+================================================================================
+  - Removed stale file: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\adjusted_pairs_with_gold.csv
+ðŸ“Š Progress: 83.1% - ðŸ”„ Äang cháº¡y: Bước 11: Tổng hợp kết quả & Validation
+======================================================================
+=== BƯỚC 11: TỔNG HỢP KẾT QUẢ CUỐI CÙNG ===
+======================================================================
+✓ Đã lưu 95 dòng vào C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\reconcile_result.csv
+C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\src\buoc_11_tong_hop_ket_qua_v2.py:1158: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "generated_at": datetime.utcnow().isoformat() + "Z",
+✓ Đã ghi reconcile_summary.json
+  - Tổng bank_ref: 86
+  - MATCH: 85 | REVIEW: 0 | UNMATCHED: 1
+  - Auto-match rate: 98.84%
+  - Precision vs key: 96.47% | Recall vs key: 96.47%
+======================================================================
+HOÀN THÀNH BƯỚC 11
+======================================================================
+
+================================================================================
+âœ… Bước 11: Tổng hợp kết quả & Validation - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 0.76s
+================================================================================
+ðŸ“Š Progress: 92.3% - âœ… Bước 11: Tổng hợp kết quả & Validation - HoÃ n thÃ nh
+
+================================================================================
+ðŸš€ Bước 12: Audit & Monitoring
+================================================================================
+ðŸ“„ Script: buoc_12_audit_monitoring.py
+ðŸ“ Working directory: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+â° Báº¯t Ä‘áº§u: 2025-11-16 11:42:17
+================================================================================
+ðŸ“Š Progress: 90.0% - ðŸ”„ Äang cháº¡y: Bước 12: Audit & Monitoring
+
+======================================================================
+=== BƯỚC 12: AUDIT & MONITORING ===
+======================================================================
+
+📁 Base dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025
+📁 Data dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\Fontend\data
+📁 Output dir: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output
+✓ Đang khởi tạo Audit & Monitoring...
+  → Run ID: 2025-11-16_044
+  → Thư mục: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_044
+
+✓ Đang tính input hash...
+  → Combined hash: bd9ebc8aff3c2d4d...
+  → bank_stmt.csv: 5b630b92512265ae...
+  → gl_entries.csv: 0ad56ac5121b4940...
+  → fx_rates.csv: 8f2e961e5dfbc612...
+
+✓ Đang đọc KPI...
+  → Đã đọc 20 chỉ số KPI
+  → Auto-match rate: 98.8%
+  → Precision: 96.4%
+  → Recall: 93.1%
+
+✓ Đang phát hiện model và pipeline stage...
+  → Model: intfloat/multilingual-e5-small
+  → Pipeline Stage: Gold
+  → Thresholds: Match=0.75, Review=0.65
+
+✓ Đang kiểm tra drift...
+  → Đã tìm thấy baseline KPI
+  ✓ Không có drift so với baseline
+
+✓ Đang tạo audit log...
+  → Đã lưu: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_044\audit_log.json
+
+✓ Đang copy các file kết quả...
+  → Đã copy: reconcile_result.csv
+  → Đã copy: kpi_log.csv
+  → Đã copy: reconcile_summary.json
+
+✓ Đang tạo QA summary...
+  → Đã lưu: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_044\qa_summary.json
+  → Review pairs: 0
+
+======================================================================
+=== TỔNG KẾT AUDIT & MONITORING ===
+======================================================================
+
+✅ Run ID: 2025-11-16_044
+✅ Thư mục: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_044
+✅ Model: intfloat/multilingual-e5-small
+✅ Pipeline Stage: Gold
+✅ Auto-match rate: 98.8%
+✅ Precision: 96.4%
+✅ Recall: 93.1%
+✅ Latency: 2.30s
+✅ Drift alert: KHÔNG
+
+📁 Files đã tạo:
+  - C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_044/audit_log.json
+  - C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_044/reconcile_result.csv
+  - C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_044/kpi_log.csv
+  - C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_044/qa_summary.json
+
+======================================================================
+✅ HOÀN THÀNH BƯỚC 12: AUDIT & MONITORING!
+======================================================================
+
+
+================================================================================
+âœ… Bước 12: Audit & Monitoring - HOÃ€N THÃ€NH
+â±ï¸  Thá»i gian: 0.95s
+================================================================================
+ðŸ“Š Progress: 100.0% - âœ… Bước 12: Audit & Monitoring - HoÃ n thÃ nh
+ðŸ“Š Progress: 92.3% - âš ï¸ Pipeline hoÃ n thÃ nh: 12/13 bÆ°á»›c thÃ nh cÃ´ng
+
+================================================================================
+ðŸ“Š Tá»”NG Káº¾T PIPELINE
+================================================================================
+âœ… ThÃ nh cÃ´ng: 12/13 bÆ°á»›c
+âŒ Tháº¥t báº¡i: 1 bÆ°á»›c
+â±ï¸  Tá»•ng thá»i gian: 287.48s (4.79 phÃºt)
+
+âŒ CÃ¡c bÆ°á»›c tháº¥t báº¡i:
+   - Bước 4A: CORE MATCHING (buoc_4a_core_matching.py)
+================================================================================
+âš ï¸ Pipeline hoÃ n thÃ nh: 12/13 bÆ°á»›c thÃ nh cÃ´ng
+================================================================================
+ðŸ“Š Progress cuá»‘i cÃ¹ng: 92.3076923076923%
+ðŸ“ Progress file: C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\progress.json
+  âœ… Restored latest reconcile_result from C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\logs\2025-11-16_044\reconcile_result.csv â†’ C:\xampp\htdocs\Code_Fes_2025 (3) final\Code_Fes_2025 (3)\Code_Fes_2025 (3)\Code_Fes_2025 (2)\Code_Fes_2025\output\reconcile_result.csv

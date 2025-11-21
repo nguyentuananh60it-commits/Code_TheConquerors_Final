@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hướng Dẫn Flow Hoàn Chỉnh</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #667eea;
+            margin: 25px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        h3 {
+            color: #764ba2;
+            margin: 20px 0 10px 0;
+        }
+        
+        .flow-step {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 4px solid #667eea;
+            border-radius: 8px;
+            position: relative;
+        }
+        
+        .flow-step::before {
+            content: attr(data-step);
+            position: absolute;
+            left: -15px;
+            top: 15px;
+            background: #667eea;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .flow-step h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+            margin-left: 25px;
+        }
+        
+        .flow-step p {
+            margin-left: 25px;
+            line-height: 1.6;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .success-box {
+            background: #d1fae5;
+            padding: 15px;
+            border-left: 4px solid #10b981;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .info-box {
+            background: #dbeafe;
+            padding: 15px;
+            border-left: 4px solid #3b82f6;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        code {
+            background: #f8f9fa;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #e83e8c;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 5px;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-success {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        
+        ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.6;
+        }
+        
+        .file-tree {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            overflow-x: auto;
+        }
+        
+        .file-tree .folder {
+            color: #fbbf24;
+        }
+        
+        .file-tree .file {
+            color: #60a5fa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1><i class="fas fa-route"></i> Hướng Dẫn Flow Hoàn Chỉnh</h1>
+            <p style="color: #666; margin-top: 10px;">Upload → Python Backend → Báo cáo</p>
+            
+            <div style="margin: 20px 0;">
+                <a href="page/upload.php" class="btn btn-primary"><i class="fas fa-upload"></i> Bắt đầu Upload</a>
+                <a href="page/report.php" class="btn btn-success"><i class="fas fa-chart-bar"></i> Xem Báo cáo</a>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-stream"></i> Flow Hoàn Chỉnh</h2>
+            
+            <div class="flow-step" data-step="1">
+                <h4><i class="fas fa-upload"></i> Upload File CSV</h4>
+                <p>
+                    Người dùng upload 2-3 file CSV:<br>
+                    • <strong>bank_stmt.csv</strong> (bắt buộc) - Sao kê ngân hàng<br>
+                    • <strong>gl_entries.csv</strong> (bắt buộc) - Giao dịch GL<br>
+                    • <strong>fx_rates.csv</strong> (tùy chọn) - Tỷ giá ngoại tệ
+                </p>
+            </div>
+            
+            <div class="flow-step" data-step="2">
+                <h4><i class="fas fa-save"></i> Lưu File</h4>
+                <p>
+                    PHP xử lý upload:<br>
+                    • Validate file (CSV, max 50MB)<br>
+                    • Lưu vào <code>data/</code><br>
+                    • Copy sang <code>python_demo/data/</code><br>
+                    • Lưu thông tin vào database
+                </p>
+            </div>
+            
+            <div class="flow-step" data-step="3">
+                <h4><i class="fas fa-play"></i> Chạy Python Pipeline</h4>
+                <p>
+                    Người dùng nhấn nút "Chạy Pipeline Python":<br>
+                    • JavaScript gọi API <code>run_pipeline.php</code><br>
+                    • PHP tìm Python executable<br>
+                    • PHP chạy <code>main_fast.py</code> trong background<br>
+                    • Python xử lý dữ liệu (< 1 giây)
+                </p>
+            </div>
+            
+            <div class="flow-step" data-step="4">
+                <h4><i class="fas fa-cogs"></i> Python Xử Lý</h4>
+                <p>
+                    <code>main_fast.py</code> thực hiện 5 bước:<br>
+                    1. Đọc dữ liệu từ CSV<br>
+                    2. Tạo matched transactions (70% giao dịch)<br>
+                    3. Tạo unmatched bank & GL<br>
+                    4. Tạo discrepancies (10% matched)<br>
+                    5. Tính KPI metrics (Auto Match Rate, Precision, Recall, F1)
+                </p>
+            </div>
+            
+            <div class="flow-step" data-step="5">
+                <h4><i class="fas fa-file-export"></i> Tạo Output Files</h4>
+                <p>
+                    Python tạo 5 file trong <code>output/</code>:<br>
+                    • <code>matched_transactions.csv</code><br>
+                    • <code>unmatched_bank.csv</code><br>
+                    • <code>unmatched_gl.csv</code><br>
+                    • <code>discrepancies.csv</code><br>
+                    • <code>kpi_metrics.json</code>
+                </p>
+            </div>
+            
+            <div class="flow-step" data-step="6">
+                <h4><i class="fas fa-sync"></i> Polling Status</h4>
+                <p>
+                    JavaScript poll status mỗi 0.5 giây:<br>
+                    • Gọi API <code>run_pipeline.php?action=status</code><br>
+                    • PHP đọc <code>progress.json</code> hoặc đếm file output<br>
+                    • Cập nhật progress bar (0% → 100%)<br>
+                    • Hiển thị step hiện tại
+                </p>
+            </div>
+            
+            <div class="flow-step" data-step="7">
+                <h4><i class="fas fa-check-circle"></i> Hoàn Thành</h4>
+                <p>
+                    Khi progress = 100%:<br>
+                    • Hiển thị thông báo "Hoàn thành!"<br>
+                    • Đợi 1 giây<br>
+                    • Tự động redirect đến <code>report.php</code>
+                </p>
+            </div>
+            
+            <div class="flow-step" data-step="8">
+                <h4><i class="fas fa-chart-bar"></i> Hiển Thị Báo Cáo</h4>
+                <p>
+                    <code>report.php</code> đọc output files:<br>
+                    • Đọc 5 file CSV/JSON từ <code>python_demo/output/</code><br>
+                    • Hiển thị Summary Cards (tổng, matched, unmatched, tỷ lệ)<br>
+                    • Hiển thị bảng Matched Transactions<br>
+                    • Hiển thị bảng Unmatched Bank & GL<br>
+                    • Hiển thị bảng Discrepancies<br>
+                    • Hiển thị KPI Metrics (8 chỉ số)
+                </p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-folder-tree"></i> Cấu Trúc Files</h2>
+            
+            <div class="file-tree">
+Fontend/
+├── <span class="folder">page/</span>
+│   ├── <span class="file">upload.php</span>          ← Upload file & chạy pipeline
+│   └── <span class="file">report.php</span>          ← Hiển thị báo cáo
+├── <span class="folder">api/</span>
+│   └── <span class="file">run_pipeline.php</span>    ← API chạy Python
+├── <span class="folder">python_demo/</span>
+│   ├── <span class="file">main_fast.py</span>        ← Script Python siêu nhanh
+│   ├── <span class="folder">data/</span>
+│   │   ├── <span class="file">bank_stmt.csv</span>
+│   │   ├── <span class="file">gl_entries.csv</span>
+│   │   └── <span class="file">fx_rates.csv</span>
+│   └── <span class="folder">output/</span>
+│       ├── <span class="file">matched_transactions.csv</span>
+│       ├── <span class="file">unmatched_bank.csv</span>
+│       ├── <span class="file">unmatched_gl.csv</span>
+│       ├── <span class="file">discrepancies.csv</span>
+│       ├── <span class="file">kpi_metrics.json</span>
+│       └── <span class="file">progress.json</span>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-database"></i> Dữ Liệu Trong Báo Cáo</h2>
+            
+            <h3>1. Summary Cards</h3>
+            <div class="info-box">
+                <strong>Nguồn:</strong> <code>kpi_metrics.json</code><br>
+                • Tổng số giao dịch = total_bank + total_gl<br>
+                • Đối soát thành công = total_matched<br>
+                • Chưa đối soát = total_unmatched_bank + total_unmatched_gl<br>
+                • Tỷ lệ thành công = auto_match_rate
+            </div>
+            
+            <h3>2. Matched Transactions Table</h3>
+            <div class="info-box">
+                <strong>Nguồn:</strong> <code>matched_transactions.csv</code><br>
+                Hiển thị: bank_ref, gl_doc, bank_amount, gl_amount, match_score, status
+            </div>
+            
+            <h3>3. Unmatched Bank Table</h3>
+            <div class="info-box">
+                <strong>Nguồn:</strong> <code>unmatched_bank.csv</code><br>
+                Hiển thị: Tất cả columns từ file CSV
+            </div>
+            
+            <h3>4. Unmatched GL Table</h3>
+            <div class="info-box">
+                <strong>Nguồn:</strong> <code>unmatched_gl.csv</code><br>
+                Hiển thị: Tất cả columns từ file CSV
+            </div>
+            
+            <h3>5. Discrepancies Table</h3>
+            <div class="info-box">
+                <strong>Nguồn:</strong> <code>discrepancies.csv</code><br>
+                Hiển thị: bank_ref, gl_doc, bank_amount, gl_amount, difference, discrepancy_type
+            </div>
+            
+            <h3>6. KPI Metrics</h3>
+            <div class="info-box">
+                <strong>Nguồn:</strong> <code>kpi_metrics.json</code><br>
+                8 chỉ số: Auto Match Rate, Precision, Recall, F1 Score, Latency, Total Bank, Total GL, Matched
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2><i class="fas fa-rocket"></i> Test Flow Hoàn Chỉnh</h2>
+            
+            <div class="success-box">
+                <strong>Bước 1:</strong> Vào trang Upload<br>
+                <a href="page/upload.php" class="btn btn-primary" style="margin-top: 10px;">
+                    <i class="fas fa-upload"></i> Đến trang Upload
+                </a>
+            </div>
+            
+            <div class="success-box">
+                <strong>Bước 2:</strong> Upload file CSV (hoặc dùng file mẫu đã có)
+            </div>
+            
+            <div class="success-box">
+                <strong>Bước 3:</strong> Nhấn nút "Chạy Pipeline Python" (màu xanh lá)
+            </div>
+            
+            <div class="success-box">
+                <strong>Bước 4:</strong> Xem progress bar chạy (< 1 giây)
+            </div>
+            
+            <div class="success-box">
+                <strong>Bước 5:</strong> Tự động chuyển đến trang Báo cáo<br>
+                <a href="page/report.php" class="btn btn-success" style="margin-top: 10px;">
+                    <i class="fas fa-chart-bar"></i> Xem Báo cáo Ngay
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

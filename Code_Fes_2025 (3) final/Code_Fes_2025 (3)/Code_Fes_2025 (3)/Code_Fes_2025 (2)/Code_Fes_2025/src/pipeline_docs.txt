@@ -1,0 +1,280 @@
+# TÀI LIỆU HỆ THỐNG PIPELINE - 12 BƯỚC XỬ LÝ ĐỐI SOÁT NGÂN HÀNG - GL
+
+## TỔNG QUAN
+Hệ thống Pipeline gồm 12 bước xử lý dữ liệu để đối soát giao dịch ngân hàng với bút toán GL (General Ledger). 
+Mục tiêu: Tự động khớp và phân loại các giao dịch ngân hàng với bút toán GL một cách chính xác.
+
+---
+
+## BƯỚC 1: PHÂN TÍCH DỮ LIỆU (DATA QUALITY)
+**File:** Buoc1_phan_tich_du_lieu.py
+**Đầu vào:** bank_stmt.csv, gl_entries.csv
+**Đầu ra:** DQ_report.csv, clean_audit.json
+
+**Mục tiêu:** 
+- Kiểm tra chất lượng dữ liệu đầu vào
+- Phát hiện dữ liệu thiếu, sai định dạng, trùng lặp
+- Tạo báo cáo Data Quality
+
+**Các thao tác:**
+- Kiểm tra missing values, duplicates
+- Validate định dạng ngày tháng, số tiền
+- Phát hiện outliers và bất thường
+- Tạo báo cáo thống kê
+
+---
+
+## BƯỚC 2: CHUẨN HÓA DỮ LIỆU (DATA NORMALIZATION)
+**File:** buoc_2_chuan_hoa_du_lieu.py
+**Đầu vào:** bank_stmt.csv, gl_entries.csv
+**Đầu ra:** bank_clean.csv, gl_clean.csv
+
+**Mục tiêu:**
+- Chuẩn hóa format dữ liệu
+- Làm sạch text (mô tả, đối tác)
+- Chuẩn hóa mã tham chiếu, số tiền
+
+**Các thao tác:**
+- Làm sạch text: loại bỏ ký tự đặc biệt, chuẩn hóa khoảng trắng
+- Chuẩn hóa tên đối tác (partner normalization)
+- Chuyển đổi số tiền về VND
+- Tạo mã tham chiếu chuẩn (ref_clean)
+
+---
+
+## BƯỚC 3: CHÍNH SÁCH FX (FOREIGN EXCHANGE)
+**File:** buoc_3_chinh_sach_fx.py
+**Đầu vào:** bank_clean.csv, fx_rates.csv (optional)
+**Đầu ra:** bank_fx.csv, fx_policy_log.json
+
+**Mục tiêu:**
+- Xử lý giao dịch ngoại tệ
+- Áp dụng tỷ giá hối đoái
+- Chuyển đổi về VND
+
+**Các thao tác:**
+- Nhận diện giao dịch ngoại tệ (USD, EUR, etc.)
+- Áp dụng tỷ giá từ file fx_rates.csv hoặc mặc định
+- Tính toán số tiền VND tương đương
+- Ghi log các quyết định FX
+
+---
+
+## BƯỚC 4A: CORE MATCHING (Khớp cơ bản)
+**File:** buoc_4a_core_matching.py
+**Đầu vào:** bank_fx.csv, gl_clean.csv
+**Đầu ra:** candidate_pairs.csv, assign_matrix.json
+
+**Mục tiêu:**
+- Tìm các cặp khớp cơ bản (exact match)
+- Khớp theo mã tham chiếu, số tiền, ngày tháng
+- Tạo danh sách ứng viên ban đầu
+
+**Các thao tác:**
+- Exact match: bank_ref = gl_doc, amount = amount
+- Fuzzy match: tương đồng mã tham chiếu
+- Date matching: khớp theo phạm vi ngày
+- Tạo ma trận khớp (assignment matrix)
+
+---
+
+## BƯỚC 4: SINH VIÊN ỨNG VIÊN (CANDIDATE GENERATION)
+**File:** buoc_4_sinh_vien_ung.py
+**Đầu vào:** candidate_pairs.csv, bank_fx.csv, gl_clean.csv
+**Đầu ra:** candidate.json
+
+**Mục tiêu:**
+- Mở rộng danh sách ứng viên
+- Tìm các cặp tiềm năng dựa trên nhiều tiêu chí
+- Tối ưu hóa không gian tìm kiếm
+
+**Các thao tác:**
+- Text similarity matching
+- Partner matching
+- Amount range matching
+- Time window matching
+- Ranking candidates
+
+---
+
+## BƯỚC 5: CHẤM ĐIỂM (SCORING)
+**File:** buoc_5_cham_diem_v2.py
+**Đầu vào:** candidate_pairs.csv, candidate.json
+**Đầu ra:** scored_candidates_full.csv, scored_log.json
+
+**Mục tiêu:**
+- Tính điểm khớp cho từng cặp ứng viên
+- Sử dụng nhiều thuộc tính: amount, date, partner, text
+- Tạo điểm tổng hợp (composite score)
+
+**Các thao tác:**
+- Amount score: độ khớp số tiền
+- Date score: độ khớp ngày tháng
+- Partner score: độ khớp đối tác
+- Text score: độ tương đồng mô tả
+- Composite score: kết hợp các điểm
+
+---
+
+## BƯỚC 6: GHÉP CẶP TỐI ƯU (OPTIMAL MATCHING)
+**File:** buoc_6_gan_cap_toi_uu.py
+**Đầu vào:** scored_candidates_full.csv
+**Đầu ra:** matched_pairs.csv, high_confidence_candidates.csv, low_confidence_candidates.csv
+
+**Mục tiêu:**
+- Chọn cặp khớp tốt nhất cho mỗi giao dịch
+- Áp dụng thuật toán tối ưu (Hungarian algorithm)
+- Phân loại theo độ tin cậy
+
+**Các thao tác:**
+- One-to-one matching: mỗi bank_ref chỉ khớp với 1 gl_doc
+- Threshold filtering: loại bỏ điểm thấp
+- Confidence classification: HIGH, MEDIUM, LOW
+- Tạo danh sách matched và pending
+
+---
+
+## BƯỚC 7: HẬU XỬ LÝ (POST-PROCESSING)
+**File:** buoc_7_hau_xu_ly_v2.py
+**Đầu vào:** matched_pairs.csv
+**Đầu ra:** adjusted_pairs.csv, adjustment_log.json
+
+**Mục tiêu:**
+- Điều chỉnh các cặp đã khớp
+- Xử lý các trường hợp đặc biệt (partial payment, split, group)
+- Tạo explanation tự động
+
+**Các thao tác:**
+- Partial payment detection
+- Tuition split/group handling
+- Amount discrepancy adjustment
+- Explanation generation
+- Match status finalization (MATCH, REVIEW, UNMATCHED)
+
+---
+
+## BƯỚC 8: SILVER LAYER (HYBRID TEXT MATCHING)
+**File:** buoc_8_silver.py
+**Đầu vào:** adjusted_pairs.csv (unmatched), bank_stmt.csv, gl_entries.csv
+**Đầu ra:** silver_candidates.csv, textmatch_log.json
+
+**Mục tiêu:**
+- Tìm các cặp khớp bị bỏ sót ở các bước trước
+- Sử dụng hybrid matching: BM25 + Embedding
+- Tăng Recall cho các giao dịch unmatched
+
+**Các thao tác:**
+- BM25 keyword matching (từ khóa)
+- Embedding semantic matching (ngữ nghĩa)
+- Hybrid scoring: f_text = 0.4 * BM25 + 0.6 * Embedding
+- Adaptive weights cho fee/refund/pending
+- Top-K candidate selection
+
+---
+
+## BƯỚC 9: GOLD LAYER (SLM - SMALL LANGUAGE MODEL)
+**File:** buoc_9_simple.py
+**Đầu vào:** silver_candidates.csv, adjusted_pairs.csv
+**Đầu ra:** gold_layer_output.json, gold_log.json, qa_log.json
+
+**Mục tiêu:**
+- Sử dụng SLM (Ollama/Qwen2) để phân loại và tạo explanation
+- Normalize tên đối tác
+- Phân loại transaction type (TUITION, FEE, SERVICE, etc.)
+- Tạo explanation tự nhiên
+- QA analysis
+
+**Các thao tác:**
+- Partner normalization via SLM
+- Transaction classification
+- Natural language explanation generation
+- QA question-answering
+- Fallback to rule-based nếu SLM fail
+
+---
+
+## BƯỚC 10: KPI & ĐO LƯỜNG
+**File:** buoc_10_KPI.py
+**Đầu vào:** adjusted_pairs.csv, silver_candidates.csv, gold_layer_output.json, answer_key_sample.csv
+**Đầu ra:** kpi_log.csv, kpi_summary.json, kpi_delta.csv, kpi_report.txt
+
+**Mục tiêu:**
+- Tính toán các chỉ số KPI
+- So sánh với baseline
+- Tạo báo cáo hiệu suất
+
+**Các chỉ số:**
+- Core Metrics: Auto-match rate, Precision, Recall, False Positive Rate, Latency
+- Silver Metrics: Recall@3, MRR@3, Candidate Diversity
+- Gold Metrics: Acceptance Rate, Explanation Consistency, QA Answer Accuracy
+- Operational Metrics: Throughput
+- Automation Health Score
+
+---
+
+## BƯỚC 11: TỔNG HỢP KẾT QUẢ
+**File:** buoc_11_tong_hop_ket_qua_v2.py
+**Đầu vào:** adjusted_pairs.csv, gold_layer_output.csv, bank_fx.csv, gl_clean.csv
+**Đầu ra:** reconcile_result.csv, reconcile_summary.json
+
+**Mục tiêu:**
+- Gộp kết quả từ tất cả các bước
+- Chuẩn hóa format cuối cùng
+- Bổ sung GL-only rows (bút toán không có bank tương ứng)
+- Tạo file output cuối cùng
+
+**Các thao tác:**
+- Merge CORE + GOLD + GL_ONLY rows
+- Infer match_type và business_type
+- Generate explanation nếu thiếu
+- Sort và format cuối cùng
+- Compute basic KPI
+
+---
+
+## BƯỚC 12: AUDIT & MONITORING
+**File:** buoc_12_audit_monitoring.py
+**Đầu vào:** reconcile_result.csv, các file output từ các bước trước
+**Đầu ra:** audit_log.json, drift_report.json
+
+**Mục tiêu:**
+- Audit trail cho mỗi run
+- Phát hiện data drift
+- Monitoring performance
+- Lưu lịch sử runs
+
+**Các thao tác:**
+- Input data hashing
+- KPI tracking qua các runs
+- Drift detection (sự thay đổi bất thường)
+- Audit log generation
+- Historical comparison
+
+---
+
+## CÁC TRẠNG THÁI MATCH
+- **MATCH**: Tự động khớp với độ tin cậy cao
+- **REVIEW**: Cần xem xét thủ công
+- **UNMATCHED**: Không khớp được
+
+## CÁC LOẠI GIAO DỊCH (MATCH_TYPE)
+- **TUITION**: Học phí
+- **TUITION_SPLIT**: Học phí được chia nhỏ
+- **TUITION_GROUP**: Nhóm giao dịch học phí
+- **SALARY**: Trả lương
+- **FEE**: Phí giao dịch
+- **ADJUSTMENT**: Điều chỉnh
+- **FX_RECEIPT**: Giao dịch ngoại tệ
+- **SERVICE**: Dịch vụ
+- **REFUND**: Hoàn tiền
+- **PENDING_VISA**: Giao dịch chờ xử lý visa
+- **OTHER**: Khác
+- **GL_ONLY**: Chỉ có GL, không có bank tương ứng
+
+## CÁC FILE OUTPUT QUAN TRỌNG
+- **reconcile_result.csv**: File kết quả cuối cùng (Bước 11)
+- **kpi_log.csv**: Log KPI (Bước 10)
+- **gold_layer_output.json**: Kết quả từ SLM (Bước 9)
+- **silver_candidates.csv**: Ứng viên từ Silver layer (Bước 8)
+- **adjusted_pairs.csv**: Các cặp sau hậu xử lý (Bước 7)
+

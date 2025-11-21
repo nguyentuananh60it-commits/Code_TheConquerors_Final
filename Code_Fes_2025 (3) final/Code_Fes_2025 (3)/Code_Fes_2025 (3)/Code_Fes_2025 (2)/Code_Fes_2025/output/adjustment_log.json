@@ -1,0 +1,292 @@
+[
+  {
+    "bank_ref": "TXN-0001",
+    "linked_ref": "RCPT-0017T,RCPT-0013D",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 10,000,000 â‰ˆ 10,000,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.545362"
+  },
+  {
+    "bank_ref": "TXN-0002",
+    "linked_ref": "RFND-0008A,RCPT-0010Q",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,800,000 â‰ˆ 9,800,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.545521"
+  },
+  {
+    "bank_ref": "TXN-0004",
+    "linked_ref": "RCPT-0023Q,RCPT-0005P",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 12,000,000 â‰ˆ 12,000,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.545648"
+  },
+  {
+    "bank_ref": "TXN-0005",
+    "linked_ref": "RCPT-0020J,RCPT-0039,RCPT-0017T",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "3 GL parts combined: 8,000,000 â‰ˆ 8,000,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.545773"
+  },
+  {
+    "bank_ref": "USDTXN-0006",
+    "linked_ref": "RCPT-0013D,RCPT-0023Q",
+    "type": "Partial Payment",
+    "Î”amount": 38500.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 11,000,000 â‰ˆ 11,038,500",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.545923"
+  },
+  {
+    "bank_ref": "USDTXN-0007",
+    "linked_ref": "RCPT-0013D,RCPT-0017T",
+    "type": "Partial Payment",
+    "Î”amount": 57300.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 10,000,000 â‰ˆ 10,057,300",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.546062"
+  },
+  {
+    "bank_ref": "TXN-0009",
+    "linked_ref": "RCPT-0020J,RFND-0008A,RCPT-0017T",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "3 GL parts combined: 7,500,000 â‰ˆ 7,500,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.546189"
+  },
+  {
+    "bank_ref": "TXN-0012",
+    "linked_ref": "RCPT-0013D,RCPT-0005P",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 15,000,000 â‰ˆ 15,000,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.546571"
+  },
+  {
+    "bank_ref": "TXN-0013",
+    "linked_ref": "RCPT-0017T,RCPT-0023Q",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 7,000,000 â‰ˆ 7,000,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.546640"
+  },
+  {
+    "bank_ref": "TXN-0014",
+    "linked_ref": "RFND-0035,RCPT-0013D",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 8,500,000 â‰ˆ 8,500,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.546723"
+  },
+  {
+    "bank_ref": "TXN-0015",
+    "linked_ref": "RCPT-0040,RCPT-0020J,RCPT-0017T",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "3 GL parts combined: 8,200,000 â‰ˆ 8,200,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.546819"
+  },
+  {
+    "bank_ref": "TXN-0016",
+    "linked_ref": "RFND-0008A,RCPT-0013D",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,000,000 â‰ˆ 9,000,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.546932"
+  },
+  {
+    "bank_ref": "TXN-0021",
+    "linked_ref": "RCPT-0040,RCPT-0020J,RCPT-0017T",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "3 GL parts combined: 8,200,000 â‰ˆ 8,200,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.547352"
+  },
+  {
+    "bank_ref": "TXN-0022",
+    "linked_ref": "RFND-0035,RCPT-0013D",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 8,500,000 â‰ˆ 8,500,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.547446"
+  },
+  {
+    "bank_ref": "TXN-0023",
+    "linked_ref": "RFND-0008A,RFND-0036",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 4,000,000 â‰ˆ 4,000,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.547503"
+  },
+  {
+    "bank_ref": "TXN-0024",
+    "linked_ref": "RCPT-0020J,RCPT-0013D",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,500,000 â‰ˆ 9,500,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.547589"
+  },
+  {
+    "bank_ref": "TXN-0026",
+    "linked_ref": "RFND-0035,RCPT-0019K",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,400,000 â‰ˆ 9,400,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.547808"
+  },
+  {
+    "bank_ref": "TXN-0029",
+    "linked_ref": "RCPT-0013D,RFND-0008A",
+    "type": "Partial Payment",
+    "Î”amount": 50000.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,000,000 â‰ˆ 9,050,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.548097"
+  },
+  {
+    "bank_ref": "USDTXN-0033",
+    "linked_ref": "RFND-0035,RCPT-0019K",
+    "type": "Partial Payment",
+    "Î”amount": 33000.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,400,000 â‰ˆ 9,367,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.548463"
+  },
+  {
+    "bank_ref": "USDTXN-0034",
+    "linked_ref": "RCPT-0040,RFND-0008A,RCPT-0023Q",
+    "type": "Partial Payment",
+    "Î”amount": 72500.0,
+    "Î”days": null,
+    "note": "3 GL parts combined: 8,700,000 â‰ˆ 8,627,500",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.548631"
+  },
+  {
+    "bank_ref": "TXN-0037",
+    "linked_ref": "RFND-0008A,RCPT-0010Q",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,800,000 â‰ˆ 9,800,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.548806"
+  },
+  {
+    "bank_ref": "TXN-0038",
+    "linked_ref": "RCPT-0040,RCPT-0009W",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 10,200,000 â‰ˆ 10,200,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.548908"
+  },
+  {
+    "bank_ref": "TXN-0044",
+    "linked_ref": "RFND-0035,RCPT-0019K",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,400,000 â‰ˆ 9,400,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.549328"
+  },
+  {
+    "bank_ref": "TXN-0047",
+    "linked_ref": "RFND-0035,RCPT-0010Q",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,300,000 â‰ˆ 9,300,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.549647"
+  },
+  {
+    "bank_ref": "TXN-0048",
+    "linked_ref": "RFND-0035,RCPT-0019K",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,400,000 â‰ˆ 9,400,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.549781"
+  },
+  {
+    "bank_ref": "TXN-0051",
+    "linked_ref": "RFND-0008A,RCPT-0013D",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,000,000 â‰ˆ 9,000,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.549959"
+  },
+  {
+    "bank_ref": "TXN-0055",
+    "linked_ref": "RFND-0035,RCPT-0010Q",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,300,000 â‰ˆ 9,300,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.550416"
+  },
+  {
+    "bank_ref": "TXN-0056",
+    "linked_ref": "RFND-0035,RCPT-0019K",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,400,000 â‰ˆ 9,400,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.550579"
+  },
+  {
+    "bank_ref": "TXN-0058",
+    "linked_ref": "RCPT-0020J,RCPT-0013D",
+    "type": "Partial Payment",
+    "Î”amount": 0.0,
+    "Î”days": null,
+    "note": "2 GL parts combined: 9,500,000 â‰ˆ 9,500,000",
+    "detected_by": "partial_matcher_v2",
+    "timestamp": "2025-11-21T13:39:28.550804"
+  }
+]

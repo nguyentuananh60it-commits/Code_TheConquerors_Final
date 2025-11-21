@@ -1,0 +1,96 @@
+﻿bank_ref,gl_doc,match_score,match_status,mismatch_type,note,match_type,explanation,_priority,business_type,qa_status,f_text,source
+EURTXN-08H,RCPTFX-H10,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-10J,RCPTFX-H12,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-18R,RCPTFX-H21,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-25Y,RCPTFX-H29,0.9339,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 0.93",93,FX_RECEIPT,,,CORE
+EURTXN-38LL,RCPTFX-H43,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-43QQ,RCPTFX-H49,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-45SS,RCPTFX-H52,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-50XX,RCPTFX-H57,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-53AA1,RCPTFX-H61,0.9635,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 0.96",96,FX_RECEIPT,,,CORE
+EURTXN-56DD1,RCPTFX-H65,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-60HH1,RCPTFX-H69,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-64LL1,RCPTFX-H76,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+EURTXN-85A,RCPTFX-H86,1.0,MATCH,,-,FX_RECEIPT,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+FE-02,ADJ-H18,1.0,MATCH,,-,FEE,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FEE,,,CORE
+FE-03,ADJ-H26,1.0,MATCH,,-,FEE,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FEE,,,CORE
+FE-04,ADJ-H39,1.0,MATCH,,-,FEE,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FEE,,,CORE
+FE-05,ADJ-H45,1.0,MATCH,,-,FEE,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FEE,,,CORE
+FE-06,ADJ-H50,1.0,MATCH,,-,FEE,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FEE,,,CORE
+FE-07,ADJ-H60,1.0,MATCH,,-,FEE,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FEE,,,CORE
+FE-08,ADJ-H67,1.0,MATCH,,-,FEE,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FEE,,,CORE
+FE-09,ADJ-H72,1.0,MATCH,,-,FEE,"Khác: không khớp danh mục chuẩn, điểm khớp 1.00",100,FEE,,,CORE
+FEE-01,BANKFEE-H03,1.0,MATCH,,-,FEE,"Phí giao dịch: -, điểm khớp 1.00",100,FEE,,,CORE
+SRV-01A,RCPT-H74,1.0,MATCH,,-,SERVICE,"Dịch vụ: -, điểm khớp 1.00",100,SERVICE,,,CORE
+SRV-02B,RCPT-H75,1.0,MATCH,,-,SERVICE,"Dịch vụ: -, điểm khớp 1.00",100,SERVICE,,,CORE
+TXN-01A,RCPT-H01,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-02B,RCPT-H02,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-04D,RCPT-H05,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-06F,RCPT-H07,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-06F-R,ADJ-H08,1.0,MATCH,,-,REFUND,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,REFUND,,,CORE
+TXN-07G,RCPT-H09,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-09I,RCPT-H11,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-11K,RCPT-H13,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-13M,RCPT-H15,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-14N,RCPT-H16,1.0,MATCH,,-,TUITION_GROUP,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-16P,RCPT-H19,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-17Q,RCPT-H20,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-19S,RCPT-H22,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-20T,RCPT-H23,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-22V,RCPT-H25,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-23W,RCPT-H27,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-26Z,RCPT-H30,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-27AA,RCPT-H31,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-29CC,RCPT-H33,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-31EE,RCPT-H35,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-34HH,RCPT-H38,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-36JJ,RCPT-H41,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-39MM,RCPT-H44,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-42PP,RCPT-H48,1.0,MATCH,,-,TUITION_GROUP,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-44RR,RCPT-H51,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-47UU,RCPT-H54,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-49WW,RCPT-H56,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-54BB1,RCPT-H62,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-58FF1,RCPT-H66,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-61II1,RCPT-H70,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-62JJ1,RCPT-H71,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-63KK1,RCPT-H73,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-66NN1,RCPT-H78,1.0,MATCH,,-,TUITION,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 1.00",100,TUITION,,,CORE
+TXN-83A,RCPT-H83,0.88,MATCH,Tuition Split,Tuition Split (root TXN-83): 2 bank → RCPT-H83 (diff 0.00%),TUITION_SPLIT,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 0.88",88,TUITION,,,CORE
+TXN-83A,RCPT-H83,0.8075,MATCH,,-,TUITION_SPLIT,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 0.81",80,TUITION,,,CORE
+TXN-83B,RCPT-H83,0.88,MATCH,Tuition Split,Tuition Split (root TXN-83): 2 bank → RCPT-H83 (diff 0.00%),TUITION_SPLIT,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 0.88",88,TUITION,,,CORE
+TXN-83B,RCPT-H83,0.8075,MATCH,,-,TUITION_SPLIT,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 0.81",80,TUITION,,,CORE
+TXN-84A,RCPT-H84,0.82,MATCH,Tuition Group,Tuition Group fallback: 1 bank → multiple GL (diff 0.00%),TUITION_GROUP,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 0.82",82,TUITION,,,CORE
+TXN-84A,RCPT-H85,0.82,MATCH,Tuition Group,Tuition Group fallback: 1 bank → multiple GL (diff 0.00%),TUITION_GROUP,"Há»c phí: mô tả chứa từ khóa liên quan, Ä‘iá»ƒm khớp 0.82",82,TUITION,,,CORE
+USDTXN-03C,RCPTFX-H04,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-05E,RCPTFX-H06,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-12L,RCPTFX-H14,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-15O,RCPTFX-H17,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-21U,RCPTFX-H24,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-24X,RCPTFX-H28,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-28BB,RCPTFX-H32,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-30DD,RCPTFX-H34,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-35II,RCPTFX-H40,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-37KK,RCPTFX-H42,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-40NN,RCPTFX-H46,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-41OO,RCPTFX-H47,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-46TT,RCPTFX-H53,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-48VV,RCPTFX-H55,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-51YY,RCPTFX-H58,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-52ZZ,RCPTFX-H59,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-55CC1,RCPTFX-H63,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-57EE1,RCPTFX-H37,0.999116744685045,MATCH,Partial Payment,"Partial: 2 GL parts (total 199,200,000 ≈ 199,376,100, diff 0.09%)",FX_RECEIPT,"Giao dch FX: Partial: 2 GL parts (total 199,200,000 ≈ 199,376,100, diff 0.09%), im khp 1.00",99,FX_RECEIPT,,,CORE
+USDTXN-65MM1,RCPTFX-H37,0.9983070876796276,MATCH,Partial Payment,"Partial: 2 GL parts (total 199,200,000 ≈ 199,537,800, diff 0.17%)",FX_RECEIPT,"Giao dch FX: Partial: 2 GL parts (total 199,200,000 ≈ 199,537,800, diff 0.17%), im khp 1.00",99,FX_RECEIPT,,,CORE
+USDTXN-67OO1,RCPTFX-H79,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-67OO1,RCPTFX-H79,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+USDTXN-86A,RCPTFX-H87,1.0,MATCH,,-,FX_RECEIPT,"Giao dịch FX: -, điểm khớp 1.00",100,FX_RECEIPT,,,CORE
+,ADJ-H01,0.0,UNMATCHED,GL_ONLY,,GL_ONLY_ADJUSTMENT,Bút toán điều chỉnh không có giao dịch ngân hàng tương ứng.,0,GL_ONLY_ADJUSTMENT,,,GL_ONLY
+,ADJ-H02,0.0,UNMATCHED,GL_ONLY,,GL_ONLY_ADJUSTMENT,Bút toán điều chỉnh không có giao dịch ngân hàng tương ứng.,0,GL_ONLY_ADJUSTMENT,,,GL_ONLY
+,ADJ-H80,0.0,UNMATCHED,GL_ONLY,,GL_ONLY_ADJUSTMENT,Bút toán điều chỉnh không có giao dịch ngân hàng tương ứng.,0,GL_ONLY_ADJUSTMENT,,,GL_ONLY
+,ADJ-H81,0.0,UNMATCHED,GL_ONLY,,GL_ONLY_ADJUSTMENT,Bút toán điều chỉnh không có giao dịch ngân hàng tương ứng.,0,GL_ONLY_ADJUSTMENT,,,GL_ONLY
+,RCPT-H82,0.0,UNMATCHED,GL_ONLY,,GL_ONLY_RECEIPT,Bút toán receipt không có giao dịch ngân hàng tương ứng.,0,GL_ONLY_RECEIPT,,,GL_ONLY
+,RCPTFX-H36,0.0,UNMATCHED,GL_ONLY,,GL_ONLY_RECEIPT_FX,Bút toán receipt FX không có giao dịch ngân hàng tương ứng.,0,GL_ONLY_RECEIPT_FX,,,GL_ONLY
+,RCPTFX-H64,0.0,UNMATCHED,GL_ONLY,,GL_ONLY_RECEIPT_FX,Bút toán receipt FX không có giao dịch ngân hàng tương ứng.,0,GL_ONLY_RECEIPT_FX,,,GL_ONLY
+,RCPTFX-H68,0.0,UNMATCHED,GL_ONLY,,GL_ONLY_RECEIPT_FX,Bút toán receipt FX không có giao dịch ngân hàng tương ứng.,0,GL_ONLY_RECEIPT_FX,,,GL_ONLY
+,RCPTFX-H77,0.0,UNMATCHED,GL_ONLY,,GL_ONLY_RECEIPT_FX,Bút toán receipt FX không có giao dịch ngân hàng tương ứng.,0,GL_ONLY_RECEIPT_FX,,,GL_ONLY
+USDTXN-32FF,ADJ-H03,0.0,UNMATCHED,,-,PENDING_VISA,,0,PENDING_VISA,,,CORE

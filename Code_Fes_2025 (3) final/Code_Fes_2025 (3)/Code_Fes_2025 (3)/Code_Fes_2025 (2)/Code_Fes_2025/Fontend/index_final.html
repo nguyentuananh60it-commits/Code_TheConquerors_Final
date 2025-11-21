@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Conquerors - Smart Bank Reconcile AI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+        
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            transition: all 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+        }
+        
+        .card-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .card h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+        
+        .card p {
+            color: #7f8c8d;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin: 5px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-secondary {
+            background: #ecf0f1;
+            color: #2c3e50;
+        }
+        
+        .btn-secondary:hover {
+            background: #bdc3c7;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 10px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #2c3e50;
+        }
+        
+        .feature-list li i {
+            color: #10b981;
+            font-size: 18px;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+        
+        .status-complete {
+            background: #d1fae5;
+            color: #065f46;
+        }
+        
+        .status-new {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        
+        .big-card {
+            grid-column: 1 / -1;
+        }
+        
+        .accounts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .account-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid;
+        }
+        
+        .account-box.admin {
+            border-color: #e74c3c;
+        }
+        
+        .account-box.manager {
+            border-color: #f39c12;
+        }
+        
+        .account-box.user {
+            border-color: #3498db;
+        }
+        
+        .account-box h3 {
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .account-box code {
+            background: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏆 The Conquerors</h1>
+            <p>Smart Bank-GL Reconcile AI System</p>
+            <p style="font-size: 14px; margin-top: 10px;">Hệ thống đối soát thông minh với AI</p>
+        </div>
+        
+        <div class="grid">
+            <!-- Card 1: Đăng nhập -->
+            <div class="card">
+                <div class="card-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <i class="fas fa-sign-in-alt"></i>
+                </div>
+                <h2>Đăng nhập hệ thống</h2>
+                <p>Truy cập vào hệ thống với tài khoản của bạn. Hỗ trợ 3 cấp độ phân quyền: Admin, Manager, User.</p>
+                <a href="login.php" class="btn btn-primary">
+                    <i class="fas fa-sign-in-alt"></i> Đăng nhập
+                </a>
+            </div>
+            
+            <!-- Card 2: Phân quyền -->
+            <div class="card">
+                <div class="card-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h2>Hệ thống phân quyền <span class="status-badge status-complete">✅ Hoàn thành</span></h2>
+                <p>Xem chi tiết ma trận phân quyền và test với 3 tài khoản khác nhau.</p>
+                <a href="demo_phan_quyen.html" class="btn btn-primary">
+                    <i class="fas fa-shield-alt"></i> Xem Demo
+                </a>
+                <a href="HUONG_DAN_PHAN_QUYEN.md" class="btn btn-secondary">
+                    <i class="fas fa-book"></i> Tài liệu
+                </a>
+            </div>
+            
+            <!-- Card 3: Quên mật khẩu -->
+            <div class="card">
+                <div class="card-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <i class="fas fa-key"></i>
+                </div>
+                <h2>Quên mật khẩu <span class="status-badge status-complete">✅ OTP Email</span></h2>
+                <p>Khôi phục mật khẩu qua email với mã OTP 6 số. Hỗ trợ Gmail SMTP.</p>
+                <a href="forgot_password.php" class="btn btn-primary">
+                    <i class="fas fa-key"></i> Quên mật khẩu
+                </a>
+                <a href="setup_email.php" class="btn btn-secondary">
+                    <i class="fas fa-cog"></i> Cấu hình Email
+                </a>
+            </div>
+            
+            <!-- Card 4: Cập nhật Database -->
+            <div class="card">
+                <div class="card-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h2>Cập nhật Database</h2>
+                <p>Kiểm tra và cập nhật cấu trúc database, thêm cột role, email, reset_token.</p>
+                <a href="update_roles.php" class="btn btn-primary">
+                    <i class="fas fa-database"></i> Cập nhật Role
+                </a>
+                <a href="check_and_update_db.php" class="btn btn-secondary">
+                    <i class="fas fa-check"></i> Kiểm tra DB
+                </a>
+            </div>
+
+            <!-- Card 5: FX Rates -->
+            <div class="card">
+                <div class="card-icon" style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);">
+                    <i class="fas fa-exchange-alt"></i>
+                </div>
+                <h2>FX Rates <span class="status-badge status-new">✨ Mới</span></h2>
+                <p>Upload file tỷ giá ngoại tệ để tự động quy đổi các giao dịch ngoại tệ về VND.</p>
+                <a href="fx_rates_guide.html" class="btn btn-primary">
+                    <i class="fas fa-book"></i> Hướng dẫn
+                </a>
+                <a href="data/fx_rates_sample.csv" class="btn btn-secondary" download>
+                    <i class="fas fa-download"></i> File mẫu
+                </a>
+            </div>
+        </div>
+        
+        <!-- Big Card: Tài khoản test -->
+        <div class="card big-card">
+            <h2><i class="fas fa-users"></i> Tài khoản Test</h2>
+            <p>Sử dụng các tài khoản sau để test hệ thống phân quyền:</p>
+            
+            <div class="accounts">
+                <div class="account-box admin">
+                    <h3><i class="fas fa-user-shield"></i> Admin</h3>
+                    <p><strong>Username:</strong> <code>admin</code></p>
+                    <p><strong>Password:</strong> <code>admin</code></p>
+                    <p><strong>Email:</strong> <code>admin@theconquerors.com</code></p>
+                    <p style="margin-top: 10px; font-size: 13px; color: #7f8c8d;">
+                        ✅ Toàn quyền truy cập
+                    </p>
+                </div>
+                
+                <div class="account-box manager">
+                    <h3><i class="fas fa-user-tie"></i> Manager (Giám đốc)</h3>
+                    <p><strong>Username:</strong> <code>giamdoc</code></p>
+                    <p><strong>Password:</strong> <code>1111</code></p>
+                    <p><strong>Email:</strong> <code>giamdoc@theconquerors.com</code></p>
+                    <p style="margin-top: 10px; font-size: 13px; color: #7f8c8d;">
+                        ❌ Không upload, không quản lý user
+                    </p>
+                </div>
+                
+                <div class="account-box user">
+                    <h3><i class="fas fa-user"></i> User</h3>
+                    <p><strong>Username:</strong> <code>user1</code></p>
+                    <p><strong>Password:</strong> <code>1234</code></p>
+                    <p><strong>Email:</strong> <code>user1@theconquerors.com</code></p>
+                    <p style="margin-top: 10px; font-size: 13px; color: #7f8c8d;">
+                        ✅ Upload file, xem báo cáo của mình
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Big Card: Tính năng -->
+        <div class="card big-card">
+            <h2><i class="fas fa-star"></i> Tính năng đã hoàn thành</h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 20px;">
+                <div>
+                    <h3 style="color: #667eea; margin-bottom: 15px;">
+                        <i class="fas fa-check-circle"></i> Core Features
+                    </h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Dashboard với thống kê</li>
+                        <li><i class="fas fa-check"></i> Upload CSV files</li>
+                        <li><i class="fas fa-check"></i> Upload FX Rates (Tỷ giá)</li>
+                        <li><i class="fas fa-check"></i> Báo cáo đối soát</li>
+                        <li><i class="fas fa-check"></i> Lịch sử xử lý</li>
+                        <li><i class="fas fa-check"></i> AI Chat Assistant</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 style="color: #667eea; margin-bottom: 15px;">
+                        <i class="fas fa-shield-alt"></i> Security & Auth
+                    </h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Đăng nhập bảo mật</li>
+                        <li><i class="fas fa-check"></i> Phân quyền 3 cấp</li>
+                        <li><i class="fas fa-check"></i> Quên mật khẩu OTP</li>
+                        <li><i class="fas fa-check"></i> Email verification</li>
+                        <li><i class="fas fa-check"></i> Session management</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 style="color: #667eea; margin-bottom: 15px;">
+                        <i class="fas fa-cog"></i> Admin Features
+                    </h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Quản lý người dùng</li>
+                        <li><i class="fas fa-check"></i> Phân quyền chi tiết</li>
+                        <li><i class="fas fa-check"></i> Cấu hình email</li>
+                        <li><i class="fas fa-check"></i> Database management</li>
+                        <li><i class="fas fa-check"></i> System monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p style="font-size: 18px; margin-bottom: 10px;">
+                <strong>🏆 The Conquerors Team</strong>
+            </p>
+            <p style="font-size: 14px; opacity: 0.8;">
+                Smart Bank-GL Reconcile AI System | 2025
+            </p>
+            <p style="font-size: 12px; margin-top: 20px; opacity: 0.7;">
+                Developed with ❤️ using PHP, MySQL, JavaScript, Python AI
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,61 @@
+txn_date,amount_original,amount_abs,sign_flag,currency,ref_clean,root_ref,txn_category,partner,partner_clean,desc_clean,rate_used,fx_direction,fx_days_diff,amount_vnd,flag_FX,pending_fx,fx_fallback_forward,fx_explain
+2025-01-05,10000000,10000000,POSITIVE,VND,TXN-0001,TXN-0001,TUITION,Unknown,unknown,payment for student a,1.0,native,0,10000000,False,False,False,VND - no conversion needed
+2025-01-06,9800000,9800000,POSITIVE,VND,TXN-0002,TXN-0002,TUITION,Unknown,unknown,tuition fee for student b,1.0,native,0,9800000,False,False,False,VND - no conversion needed
+2025-01-06,55000,55000,POSITIVE,VND,FEE-0003,FEE-0003,FEE,Unknown,unknown,monthly bank fee january,1.0,native,0,55000,False,False,False,VND - no conversion needed
+2025-01-07,12000000,12000000,POSITIVE,VND,TXN-0004,TXN-0004,TUITION,Unknown,unknown,tuition payment from student nguyen van a,1.0,native,0,12000000,False,False,False,VND - no conversion needed
+2025-01-08,8000000,8000000,POSITIVE,VND,TXN-0005,TXN-0005,TUITION,Unknown,unknown,payment for aof course def of student c,1.0,native,0,8000000,False,False,False,VND - no conversion needed
+2025-01-08,450,450,POSITIVE,USD,USDTXN-0006,USDTXN-0006,FX_RECEIPT,Unknown,unknown,payment from overseas student 01,24530.0,backward,0,11038500,False,False,False,"USD→VND @ 24,530 on 2025-01-08 [backward] | Δdays=0"
+2025-01-08,410,410,POSITIVE,USD,USDTXN-0007,USDTXN-0007,FX_RECEIPT,Unknown,unknown,tuition usd payment for class int 01 of student 01,24530.0,backward,0,10057300,False,False,False,"USD→VND @ 24,530 on 2025-01-08 [backward] | Δdays=0"
+2025-01-09,-2000000,2000000,NEGATIVE,VND,TXN-0008,TXN-0008,REFUND,Unknown,unknown,refund for cancelled course,1.0,native,0,-2000000,False,False,False,VND - no conversion needed
+2025-01-10,7500000,7500000,POSITIVE,VND,TXN-0009,TXN-0009,TUITION,Unknown,unknown,tuition student d,1.0,native,0,7500000,False,False,False,VND - no conversion needed
+2025-01-11,7800000,7800000,POSITIVE,VND,TXN-0010,TXN-0010,TUITION,Unknown,unknown,payment for program cba,1.0,native,0,7800000,False,False,False,VND - no conversion needed
+2025-01-11,8100000,8100000,POSITIVE,VND,TXN-0011,TXN-0011,TUITION,Unknown,unknown,payment received for student 23456,1.0,native,0,8100000,False,False,False,VND - no conversion needed
+2025-01-12,15000000,15000000,POSITIVE,VND,TXN-0012,TXN-0012,TUITION,Unknown,unknown,corporate tuition payment cty a,1.0,native,0,15000000,False,False,False,VND - no conversion needed
+2025-01-12,7000000,7000000,POSITIVE,VND,TXN-0013,TXN-0013,TUITION_SPLIT,Unknown,unknown,corporate tuition partial cty a,1.0,native,0,7000000,False,False,False,VND - no conversion needed
+2025-01-13,8500000,8500000,POSITIVE,VND,TXN-0014,TXN-0014,TUITION,Unknown,unknown,semester fee spring aof of student e,1.0,native,0,8500000,False,False,False,VND - no conversion needed
+2025-01-13,8200000,8200000,POSITIVE,VND,TXN-0015,TXN-0015,TUITION,Unknown,unknown,semester fee student f,1.0,native,0,8200000,False,False,False,VND - no conversion needed
+2025-01-14,9000000,9000000,POSITIVE,VND,TXN-0016,TXN-0016,TUITION,Unknown,unknown,tuition transfer student b,1.0,native,0,9000000,False,False,False,VND - no conversion needed
+2025-01-14,3000000,3000000,POSITIVE,VND,TXN-0017,TXN-0017,TUITION,Unknown,unknown,online payment visa card,1.0,native,0,3000000,False,False,False,VND - no conversion needed
+2025-01-15,7800000,7800000,POSITIVE,VND,TXN-0018,TXN-0018,TUITION,Unknown,unknown,payment for aof accounting class of g,1.0,native,0,7800000,False,False,False,VND - no conversion needed
+2025-01-15,7900000,7900000,POSITIVE,VND,TXN-0019,TXN-0019,TUITION,Unknown,unknown,payment for tuition by cty c,1.0,native,0,7900000,False,False,False,VND - no conversion needed
+2025-01-15,2500000,2500000,POSITIVE,VND,TXN-0020,TXN-0020,TUITION,Unknown,unknown,accommodation fee dorm a,1.0,native,0,2500000,False,False,False,VND - no conversion needed
+2025-01-16,8200000,8200000,POSITIVE,VND,TXN-0021,TXN-0021,TUITION,Unknown,unknown,payment for course marketing a1 of h,1.0,native,0,8200000,False,False,False,VND - no conversion needed
+2025-01-16,8500000,8500000,POSITIVE,VND,TXN-0022,TXN-0022,TUITION,Unknown,unknown,payment for tuition aof of student i,1.0,native,0,8500000,False,False,False,VND - no conversion needed
+2025-01-16,4000000,4000000,POSITIVE,VND,TXN-0023,TXN-0023,TUITION,Unknown,unknown,semester fee spring 2025 of student j,1.0,native,0,4000000,False,False,False,VND - no conversion needed
+2025-01-17,9500000,9500000,POSITIVE,VND,TXN-0024,TXN-0024,TUITION,Unknown,unknown,tuition transfer student c,1.0,native,0,9500000,False,False,False,VND - no conversion needed
+2025-01-17,9600000,9600000,POSITIVE,VND,TXN-0025,TXN-0025,TUITION,Unknown,unknown,tuition received for course d,1.0,native,0,9600000,False,False,False,VND - no conversion needed
+2025-01-17,9400000,9400000,POSITIVE,VND,TXN-0026,TXN-0026,TUITION,Unknown,unknown,tuition received student e,1.0,native,0,9400000,False,False,False,VND - no conversion needed
+2025-01-18,8800000,8800000,POSITIVE,VND,TXN-0027,TXN-0027,TUITION,Unknown,unknown,tuition for finance program,1.0,native,0,8800000,False,False,False,VND - no conversion needed
+2025-01-18,9100000,9100000,POSITIVE,VND,TXN-0028,TXN-0028,TUITION,Unknown,unknown,tuition transfer for bba program,1.0,native,0,9100000,False,False,False,VND - no conversion needed
+2025-01-18,9050000,9050000,POSITIVE,VND,TXN-0029,TXN-0029,TUITION,Unknown,unknown,discounted tuition transfer of student h,1.0,native,0,9050000,False,False,False,VND - no conversion needed
+2025-01-19,8700000,8700000,POSITIVE,VND,TXN-0030,TXN-0030,TUITION,Unknown,unknown,payment for accounting tuition of student k,1.0,native,0,8700000,False,False,False,VND - no conversion needed
+2025-01-19,9200000,9200000,POSITIVE,VND,TXN-0031,TXN-0031,TUITION,Unknown,unknown,tuition payment semester 2 student l,1.0,native,0,9200000,False,False,False,VND - no conversion needed
+2025-01-19,8900000,8900000,POSITIVE,VND,TXN-0032,TXN-0032,TUITION,Unknown,unknown,payment for course aof student m,1.0,native,0,8900000,False,False,False,VND - no conversion needed
+2025-01-20,380,380,POSITIVE,USD,USDTXN-0033,USDTXN-0033,FX_RECEIPT,Unknown,unknown,overseas tuition transfer usd from student 03,24650.0,backward,0,9367000,False,False,False,"USD→VND @ 24,650 on 2025-01-20 [backward] | Δdays=0"
+2025-01-20,350,350,POSITIVE,USD,USDTXN-0034,USDTXN-0034,FX_RECEIPT,Unknown,unknown,foreign student payment usd from student 04,24650.0,backward,0,8627500,False,False,False,"USD→VND @ 24,650 on 2025-01-20 [backward] | Δdays=0"
+2025-01-21,-1500000,1500000,NEGATIVE,VND,TXN-0035,TXN-0035,REFUND,Unknown,unknown,refund for dropped semester of student n,1.0,native,0,-1500000,False,False,False,VND - no conversion needed
+2025-01-21,-2000000,2000000,NEGATIVE,VND,TXN-0036,TXN-0036,REFUND,Unknown,unknown,refund due to overpayment of student o,1.0,native,0,-2000000,False,False,False,VND - no conversion needed
+2025-01-22,9800000,9800000,POSITIVE,VND,TXN-0037,TXN-0037,TUITION,Unknown,unknown,payment from student f,1.0,native,0,9800000,False,False,False,VND - no conversion needed
+2025-01-22,10200000,10200000,POSITIVE,VND,TXN-0038,TXN-0038,TUITION,Unknown,unknown,payment from student g,1.0,native,0,10200000,False,False,False,VND - no conversion needed
+2025-01-22,2500000,2500000,POSITIVE,VND,TXN-0039,TXN-0039,TUITION,Unknown,unknown,corporate fee cty d,1.0,native,0,2500000,False,False,False,VND - no conversion needed
+2025-01-23,2700000,2700000,POSITIVE,VND,TXN-0040,TXN-0040,TUITION,Unknown,unknown,corporate fee cty e,1.0,native,0,2700000,False,False,False,VND - no conversion needed
+2025-01-23,8700000,8700000,POSITIVE,VND,TXN-0041,TXN-0041,TUITION,Unknown,unknown,payment for aof course h from student p,1.0,native,0,8700000,False,False,False,VND - no conversion needed
+2025-01-23,8800000,8800000,POSITIVE,VND,TXN-0042,TXN-0042,TUITION,Unknown,unknown,payment for class zxy from student q,1.0,native,0,8800000,False,False,False,VND - no conversion needed
+2025-01-23,9100000,9100000,POSITIVE,VND,TXN-0043,TXN-0043,TUITION,Unknown,unknown,tuition transfer 12345 from student r,1.0,native,0,9100000,False,False,False,VND - no conversion needed
+2025-01-24,9400000,9400000,POSITIVE,VND,TXN-0044,TXN-0044,TUITION,Unknown,unknown,payment from student x,1.0,native,0,9400000,False,False,False,VND - no conversion needed
+2025-01-24,8900000,8900000,POSITIVE,VND,TXN-0045,TXN-0045,TUITION,Unknown,unknown,tuition for finance major,1.0,native,0,8900000,False,False,False,VND - no conversion needed
+2025-01-24,9100000,9100000,POSITIVE,VND,TXN-0046,TXN-0046,TUITION,Unknown,unknown,tuition transfer student y,1.0,native,0,9100000,False,False,False,VND - no conversion needed
+2025-01-25,9300000,9300000,POSITIVE,VND,TXN-0047,TXN-0047,TUITION,Unknown,unknown,payment for program k,1.0,native,0,9300000,False,False,False,VND - no conversion needed
+2025-01-25,9400000,9400000,POSITIVE,VND,TXN-0048,TXN-0048,TUITION,Unknown,unknown,payment for tuition l,1.0,native,0,9400000,False,False,False,VND - no conversion needed
+2025-01-25,55000,55000,POSITIVE,VND,FEE-0049,FEE-0049,FEE,Unknown,unknown,service charge adjustment,1.0,native,0,55000,False,False,False,VND - no conversion needed
+2025-01-26,8700000,8700000,POSITIVE,VND,TXN-0050,TXN-0050,TUITION,Unknown,unknown,payment for semester m,1.0,native,0,8700000,False,False,False,VND - no conversion needed
+2025-01-26,9000000,9000000,POSITIVE,VND,TXN-0051,TXN-0051,TUITION,Unknown,unknown,tuition transfer semester m,1.0,native,0,9000000,False,False,False,VND - no conversion needed
+2025-01-26,9200000,9200000,POSITIVE,VND,TXN-0052,TXN-0052,TUITION,Unknown,unknown,payment tuition cty g,1.0,native,0,9200000,False,False,False,VND - no conversion needed
+2025-01-27,8800000,8800000,POSITIVE,VND,TXN-0053,TXN-0053,TUITION,Unknown,unknown,payment for aof class o,1.0,native,0,8800000,False,False,False,VND - no conversion needed
+2025-01-27,9100000,9100000,POSITIVE,VND,TXN-0054,TXN-0054,TUITION,Unknown,unknown,payment for student p,1.0,native,0,9100000,False,False,False,VND - no conversion needed
+2025-01-27,9300000,9300000,POSITIVE,VND,TXN-0055,TXN-0055,TUITION,Unknown,unknown,payment for course q,1.0,native,0,9300000,False,False,False,VND - no conversion needed
+2025-01-28,9400000,9400000,POSITIVE,VND,TXN-0056,TXN-0056,TUITION,Unknown,unknown,payment for accounting class from student r,1.0,native,0,9400000,False,False,False,VND - no conversion needed
+2025-01-28,9600000,9600000,POSITIVE,VND,TXN-0057,TXN-0057,TUITION,Unknown,unknown,payment for course r from student s,1.0,native,0,9600000,False,False,False,VND - no conversion needed
+2025-01-28,9500000,9500000,POSITIVE,VND,TXN-0058,TXN-0058,TUITION,Unknown,unknown,payment for tuition s of student t,1.0,native,0,9500000,False,False,False,VND - no conversion needed
+2025-01-29,9200000,9200000,POSITIVE,VND,TXN-0059,TXN-0059,TUITION,Unknown,unknown,payment for aof t class from student u,1.0,native,0,9200000,False,False,False,VND - no conversion needed
+2025-01-29,8700000,8700000,POSITIVE,VND,TXN-0060,TXN-0060,TUITION,Unknown,unknown,tuition transfer for u of student v,1.0,native,0,8700000,False,False,False,VND - no conversion needed

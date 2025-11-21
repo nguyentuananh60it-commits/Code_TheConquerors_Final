@@ -1,0 +1,501 @@
+{
+  "algorithm": "Hungarian",
+  "timestamp": "2025-11-21T13:39:26.858723",
+  "total_banks": 60,
+  "total_gls": 60,
+  "summary": {
+    "total_pairs": 62,
+    "matched": 62,
+    "review": 0,
+    "unmatched": 0,
+    "matched_pct": 100.0,
+    "review_pct": 0.0,
+    "unmatched_pct": 0.0
+  },
+  "top_3_candidates_per_bank": {
+    "FEE-0003": [
+      {
+        "gl_doc": "BANKFEE-0003G",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "BANKFEE-0049",
+        "score": 0.8
+      }
+    ],
+    "FEE-0049": [
+      {
+        "gl_doc": "BANKFEE-0049",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "BANKFEE-0003G",
+        "score": 0.8
+      }
+    ],
+    "TXN-0001": [
+      {
+        "gl_doc": "RCPT-0001N",
+        "score": 1.0
+      }
+    ],
+    "TXN-0002": [
+      {
+        "gl_doc": "RCPT-0002K",
+        "score": 1.0
+      }
+    ],
+    "TXN-0004": [
+      {
+        "gl_doc": "RCPT-0004U",
+        "score": 1.0
+      }
+    ],
+    "TXN-0005": [
+      {
+        "gl_doc": "RCPT-0005P",
+        "score": 1.0
+      }
+    ],
+    "TXN-0008": [
+      {
+        "gl_doc": "RFND-0008A",
+        "score": 1.0
+      }
+    ],
+    "TXN-0009": [
+      {
+        "gl_doc": "RCPT-0009W",
+        "score": 1.0
+      }
+    ],
+    "TXN-0010": [
+      {
+        "gl_doc": "RCPT-0010Q",
+        "score": 1.0
+      }
+    ],
+    "TXN-0011": [
+      {
+        "gl_doc": "RCPT-0011L",
+        "score": 1.0
+      }
+    ],
+    "TXN-0012": [
+      {
+        "gl_doc": "RCPT-0012E",
+        "score": 1.0
+      }
+    ],
+    "TXN-0013": [
+      {
+        "gl_doc": "RCPT-0013D",
+        "score": 1.0
+      }
+    ],
+    "TXN-0014": [
+      {
+        "gl_doc": "RCPT-0014S",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0022L",
+        "score": 0.96
+      }
+    ],
+    "TXN-0015": [
+      {
+        "gl_doc": "RCPT-0015G",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0021Y",
+        "score": 0.96
+      }
+    ],
+    "TXN-0016": [
+      {
+        "gl_doc": "RCPT-0016V",
+        "score": 1.0
+      }
+    ],
+    "TXN-0017": [
+      {
+        "gl_doc": "RCPT-0017T",
+        "score": 1.0
+      }
+    ],
+    "TXN-0018": [
+      {
+        "gl_doc": "RCPT-0018O",
+        "score": 1.0
+      }
+    ],
+    "TXN-0019": [
+      {
+        "gl_doc": "RCPT-0019K",
+        "score": 1.0
+      }
+    ],
+    "TXN-0020": [
+      {
+        "gl_doc": "RCPT-0020J",
+        "score": 1.0
+      }
+    ],
+    "TXN-0021": [
+      {
+        "gl_doc": "RCPT-0021Y",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0015G",
+        "score": 0.96
+      }
+    ],
+    "TXN-0022": [
+      {
+        "gl_doc": "RCPT-0022L",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0014S",
+        "score": 0.96
+      }
+    ],
+    "TXN-0023": [
+      {
+        "gl_doc": "RCPT-0023Q",
+        "score": 1.0
+      }
+    ],
+    "TXN-0024": [
+      {
+        "gl_doc": "RCPT-0024Z",
+        "score": 1.0
+      }
+    ],
+    "TXN-0025": [
+      {
+        "gl_doc": "RCPT-0025D",
+        "score": 1.0
+      }
+    ],
+    "TXN-0026": [
+      {
+        "gl_doc": "RCPT-0026W",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPTFX-0033",
+        "score": 0.96
+      }
+    ],
+    "TXN-0027": [
+      {
+        "gl_doc": "RCPT-0027Z",
+        "score": 1.0
+      }
+    ],
+    "TXN-0028": [
+      {
+        "gl_doc": "RCPT-0028Q",
+        "score": 1.0
+      }
+    ],
+    "TXN-0029": [
+      {
+        "gl_doc": "RCPT-0029W",
+        "score": 1.0
+      }
+    ],
+    "TXN-0030": [
+      {
+        "gl_doc": "RCPT-0030",
+        "score": 1.0
+      }
+    ],
+    "TXN-0031": [
+      {
+        "gl_doc": "RCPT-0031",
+        "score": 1.0
+      }
+    ],
+    "TXN-0032": [
+      {
+        "gl_doc": "RCPT-0032",
+        "score": 1.0
+      }
+    ],
+    "TXN-0035": [
+      {
+        "gl_doc": "RFND-0035",
+        "score": 1.0
+      }
+    ],
+    "TXN-0036": [
+      {
+        "gl_doc": "RFND-0036",
+        "score": 1.0
+      }
+    ],
+    "TXN-0037": [
+      {
+        "gl_doc": "RCPT-0037",
+        "score": 1.0
+      }
+    ],
+    "TXN-0038": [
+      {
+        "gl_doc": "RCPT-0038",
+        "score": 1.0
+      }
+    ],
+    "TXN-0039": [
+      {
+        "gl_doc": "RCPT-0039",
+        "score": 1.0
+      }
+    ],
+    "TXN-0040": [
+      {
+        "gl_doc": "RCPT-0040",
+        "score": 1.0
+      }
+    ],
+    "TXN-0041": [
+      {
+        "gl_doc": "RCPT-0041",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0050",
+        "score": 0.96
+      }
+    ],
+    "TXN-0042": [
+      {
+        "gl_doc": "RCPT-0042",
+        "score": 1.0
+      }
+    ],
+    "TXN-0043": [
+      {
+        "gl_doc": "RCPT-0043",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0046",
+        "score": 1.0
+      }
+    ],
+    "TXN-0044": [
+      {
+        "gl_doc": "RCPT-0044",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0048",
+        "score": 1.0
+      }
+    ],
+    "TXN-0045": [
+      {
+        "gl_doc": "RCPT-0045",
+        "score": 1.0
+      }
+    ],
+    "TXN-0046": [
+      {
+        "gl_doc": "RCPT-0043",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0046",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0054",
+        "score": 0.96
+      }
+    ],
+    "TXN-0047": [
+      {
+        "gl_doc": "RCPT-0047",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0055",
+        "score": 0.99
+      }
+    ],
+    "TXN-0048": [
+      {
+        "gl_doc": "RCPT-0044",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0048",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0056",
+        "score": 0.96
+      }
+    ],
+    "TXN-0050": [
+      {
+        "gl_doc": "RCPT-0050",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0041",
+        "score": 0.96
+      },
+      {
+        "gl_doc": "RCPT-0060",
+        "score": 0.96
+      }
+    ],
+    "TXN-0051": [
+      {
+        "gl_doc": "RCPT-0051",
+        "score": 1.0
+      }
+    ],
+    "TXN-0052": [
+      {
+        "gl_doc": "RCPT-0052",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0059",
+        "score": 0.96
+      }
+    ],
+    "TXN-0053": [
+      {
+        "gl_doc": "RCPT-0053",
+        "score": 1.0
+      }
+    ],
+    "TXN-0054": [
+      {
+        "gl_doc": "RCPT-0054",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0046",
+        "score": 0.96
+      }
+    ],
+    "TXN-0055": [
+      {
+        "gl_doc": "RCPT-0055",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0047",
+        "score": 0.99
+      }
+    ],
+    "TXN-0056": [
+      {
+        "gl_doc": "RCPT-0056",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0048",
+        "score": 0.96
+      }
+    ],
+    "TXN-0057": [
+      {
+        "gl_doc": "RCPT-0057",
+        "score": 1.0
+      }
+    ],
+    "TXN-0058": [
+      {
+        "gl_doc": "RCPT-0058",
+        "score": 1.0
+      }
+    ],
+    "TXN-0059": [
+      {
+        "gl_doc": "RCPT-0059",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0052",
+        "score": 0.96
+      }
+    ],
+    "TXN-0060": [
+      {
+        "gl_doc": "RCPT-0060",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPT-0050",
+        "score": 0.96
+      }
+    ],
+    "USDTXN-0006": [
+      {
+        "gl_doc": "RCPTFX-0006F",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPTFX-0007C",
+        "score": 0.9689
+      },
+      {
+        "gl_doc": "RCPTFX-0033",
+        "score": 0.5907
+      }
+    ],
+    "USDTXN-0007": [
+      {
+        "gl_doc": "RCPTFX-0007C",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPTFX-0006F",
+        "score": 0.9689
+      },
+      {
+        "gl_doc": "RCPTFX-0033",
+        "score": 0.6942
+      }
+    ],
+    "USDTXN-0033": [
+      {
+        "gl_doc": "RCPTFX-0033",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPTFX-0034",
+        "score": 0.9814
+      },
+      {
+        "gl_doc": "RCPTFX-0007C",
+        "score": 0.6942
+      }
+    ],
+    "USDTXN-0034": [
+      {
+        "gl_doc": "RCPTFX-0034",
+        "score": 1.0
+      },
+      {
+        "gl_doc": "RCPTFX-0033",
+        "score": 0.9812
+      },
+      {
+        "gl_doc": "RCPTFX-0007C",
+        "score": 0.6022
+      }
+    ]
+  }
+}

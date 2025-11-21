@@ -1,0 +1,19 @@
+{
+  "scenario": "bank_gl_reconciliation",
+  "run_id": "2025-11-21_133922",
+  "pipeline_stage": "Step 4 - Candidate Generation",
+  "created_at": "2025-11-21T13:39:22.413270Z",
+  "thresholds": {
+    "date_tolerance_days": 3,
+    "amount_tolerance_pct": 0.005,
+    "amount_tolerance_abs": 5000
+  },
+  "summary": {
+    "total_bank_txns": 60,
+    "total_gl_entries": 63,
+    "candidate_pairs_generated": 95,
+    "pairs_removed_date": 0,
+    "pairs_removed_amount": 0
+  },
+  "notes": "Filter logic applied successfully. Candidates ready for Step 5 (Scoring)."
+}

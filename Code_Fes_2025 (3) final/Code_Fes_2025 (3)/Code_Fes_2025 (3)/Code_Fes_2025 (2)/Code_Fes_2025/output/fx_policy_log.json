@@ -1,0 +1,25 @@
+{
+  "run_id": "2025-11-21_fx13",
+  "input_hash": "bb35759",
+  "total_rows": 60,
+  "fx_rows": 4,
+  "vnd_rows": 56,
+  "usd_converted": 4,
+  "eur_converted": 0,
+  "pending_fx_count": 0,
+  "forward_fallback_count": 0,
+  "missing_rate_count": 0,
+  "fx_dates_used": [
+    "2025-01-08",
+    "2025-01-20"
+  ],
+  "fx_rate_range": {
+    "USD_VND": {
+      "min": 24500.0,
+      "max": 24750.0,
+      "avg": 24625.0
+    }
+  },
+  "pending_fx_reason": "use nearest available rate (either before or after txn_date)",
+  "created_at": "2025-11-21T13:39:17.235199"
+}
